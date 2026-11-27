@@ -14,10 +14,19 @@ Placeholders in the template:
   {ct}    the page's App Store campaign tag, from tag_for() in appstore_campaign.py (one tag per page).
 Links in the chrome that point at the page itself get aria-current="page".
 
+Google Play (_ops/config.json -> google_play): while "enabled" is false nothing Play-related is written, and any Play
+badge from an earlier enabled run is removed. When true, every App Store badge on the page (header, sticky download bar,
+footer and every in-page .store-cta) gets Google's official badge for the page's language right after it, both wrapped
+in <span class="store-pair">, and the footer's legal line gets Google's trademark sentence. Every visitor sees both
+badges on every device (owner rule, 2026-11-26). The badge is generic ("Get it on Google Play" in the page's language):
+the Android app's Play title is not final, so nothing names it.
+
 A page without markers (for example one copied from an old version) is migrated: the legacy skip link
 and <header class="site-header">, the <footer class="site-footer"> plus its main.js tag, and the
 theme-color, icon and stylesheet tags in <head> are replaced by marked blocks. Idempotent.
 """
+import html as htmllib
+import json
 import pathlib
 import posixpath
 import re
@@ -29,6 +38,30 @@ sys.path.insert(0, str(ROOT / "_ops"))
 from appstore_campaign import tag_for  # noqa: E402
 
 TEMPLATES = ROOT / "_ops" / "chrome"
+CONFIG_FILE = ROOT / "_ops" / "config.json"
+PLAY = (json.loads(CONFIG_FILE.read_text()).get("google_play") if CONFIG_FILE.exists() else None) or {}
+
+# Google's official badges (play.google.com/intl/en_us/badges, transparent margin trimmed, artwork unmodified):
+# file, width/height ratio, and Google's own words on the badge as the label. The App Store badge stays English.
+PLAY_BADGES = {
+    "en": ("assets/google-play-badge-en.svg", 3.375, "Get it on Google Play"),
+    "fr": ("assets/google-play-badge-fr.png", 646 / 192, "Disponible sur Google Play"),
+    "de": ("assets/google-play-badge-de.png", 646 / 192, "Jetzt bei Google Play"),
+    "es": ("assets/google-play-badge-es.png", 646 / 192, "Disponible en Google Play"),
+}
+PLAY_LEGAL = {
+    "en": "Google Play and the Google Play logo are trademarks of Google LLC.",
+    "fr": "Google Play et le logo Google Play sont des marques de Google LLC.",
+    "de": "Google Play und das Google Play-Logo sind Marken von Google LLC.",
+    "es": "Google Play y el logotipo de Google Play son marcas de Google LLC.",
+}
+# App Store badge class -> (Play link class, Play image class, displayed badge height in px)
+PLAY_SLOTS = {"store-cta": ("store-cta play-cta", "store-badge play-badge", 56),
+              "store-badge-sm": ("store-badge-sm play-badge-sm", "", 40),
+              "sticky-badge": ("sticky-badge sticky-play", "", 40)}
+APPLE_BADGE = r'<a class="(store-cta|store-badge-sm|sticky-badge)" href="(https://apps\.apple\.com/[^"]*)"[^>]*>.*?</a>'
+PLAY_PAIR = re.compile(r'<span class="store-pair">(' + APPLE_BADGE.replace("(store-cta|store-badge-sm|sticky-badge)", "(?:store-cta|store-badge-sm|sticky-badge)").replace("(https://", "(?:https://") +
+                       r')<a class="[^"]*\b(?:play-cta|play-badge-sm|sticky-play)\b[^"]*" href="https://play\.google\.com/[^"]*"[^>]*>.*?</a></span>', re.S)
 BLOCKS = ("head", "header", "footer")
 VIEWPORT = '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">'
 
@@ -118,6 +151,34 @@ def migrate(s, name, rel):
     return s[:m.start()] + f"{start}\n{end}\n" + s[m.end():]
 
 
+def play_link(ct):
+    """The Play listing with the page's campaign tag as the install referrer (Play Console acquisition reports)."""
+    referrer = f"utm_source=getphotocleaner.com&utm_medium=web&utm_campaign={ct}"
+    return PLAY["url"] + "&referrer=" + referrer.replace("=", "%3D").replace("&", "%26")
+
+
+def apply_play(s, rel, lang):
+    """Remove every Google Play badge and trademark line, then add them back when google_play.enabled is true."""
+    s = PLAY_PAIR.sub(lambda m: m.group(1), s)
+    for line in PLAY_LEGAL.values():
+        s = s.replace(" " + line + "</p>", "</p>")
+    if not PLAY.get("enabled"):
+        return s
+    root = "../" * rel.count("/")
+    src, ratio, label = PLAY_BADGES.get(lang, PLAY_BADGES["en"])
+
+    def pair(m):
+        link_class, img_class, h = PLAY_SLOTS[m.group(1)]
+        ct = (re.search(r"[?&](?:amp;)?ct=([A-Za-z0-9_-]+)", m.group(2)) or [None, "web"])[1]
+        img_cls = f' class="{img_class}"' if img_class else ""
+        play = (f'<a class="{link_class}" href="{htmllib.escape(play_link(ct), quote=True)}" aria-label="{label}">'
+                f'<img{img_cls} src="{root}{src}" width="{round(h * ratio)}" height="{h}" alt="{label}"></a>')
+        return f'<span class="store-pair">{m.group(0)}{play}</span>'
+
+    s = re.sub(APPLE_BADGE, pair, s, flags=re.S)
+    return re.sub(r'(<p class="legal">.*?)</p>', lambda m: m.group(1) + " " + PLAY_LEGAL.get(lang, PLAY_LEGAL["en"]) + "</p>", s, count=1, flags=re.S)
+
+
 def sync(s, rel):
     lang = (re.search(r'<html[^>]*\blang="([^"]+)"', s) or [None, "en"])[1].split("-")[0]
     blocks = load_template(lang)
@@ -128,7 +189,7 @@ def sync(s, rel):
             s = migrate(s, name, rel)
         i, j = s.index(start) + len(start), s.index(end)
         s = s[:i] + "\n" + render(blocks[name], rel) + s[j:]
-    return s
+    return apply_play(s, rel, lang)
 
 
 def main():

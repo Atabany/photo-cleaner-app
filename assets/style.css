@@ -458,6 +458,21 @@ tr.ours { background: rgba(148, 89, 245, 0.1); }
   .sticky-cta { justify-content: space-between; }
 }
 
+/* ---------- Google Play beside the App Store (_ops/config.json google_play; off until the Android app is live) ----------
+   sync_chrome.py wraps each App Store badge and its Play badge in .store-pair. Both stay visible on every device and at
+   the same height, App Store first (owner rule, 2026-11-26). Never hide one of them. */
+.store-pair { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+.play-badge-sm img, .sticky-play img { height: 40px; width: auto; display: block; }
+@media (max-width: 760px) {
+  .site-header .wrap:has(.store-pair) { flex-wrap: wrap; row-gap: 8px; padding-top: 8px; padding-bottom: 8px; }
+  .site-header .store-pair { order: 3; flex-basis: 100%; justify-content: center; }
+  .sticky-cta:has(.store-pair) .sticky-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .sticky-cta .store-pair { flex: 1 1 auto; flex-wrap: nowrap; justify-content: center; gap: 8px; min-width: 0; }
+  .sticky-cta .store-pair > a { flex: 0 1 auto; min-width: 0; }
+  .sticky-cta .store-pair img { width: auto; height: auto; max-width: 100%; max-height: 40px; }
+}
+@media (max-width: 389px) { .sticky-cta:has(.store-pair) .sticky-icon { display: none; } }
+
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--line); margin-top: 3rem; padding: 2.4rem 0 2.6rem; font-size: .93rem; background: rgba(5, 7, 18, 0.5); }
 .site-footer .cols { display: grid; gap: 1.6rem 1.2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }

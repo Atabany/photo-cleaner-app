@@ -93,6 +93,11 @@ A page without markers (copied from an old version) is migrated automatically: i
 Localization later: add `_ops/chrome/<lang>.html` with the same block names; the sync picks the
 template from the page's `<html lang>` and falls back to `en.html`.
 
+Google Play badges are part of the same sync: `_ops/config.json` → `google_play.enabled` (false until the Android app is
+live). When true, `sync_chrome.py` pairs every App Store badge with Google's localized badge and adds Google's trademark line;
+when false it writes nothing Play-related. How to switch it on: `_ops/README.md`. The Android app's Play title is not final:
+never write one; the badge stays generic ("Get it on Google Play").
+
 ## Design (the app's 2.2.0 "Sweep" look)
 
 Tokens live at the top of `assets/style.css`: navy `#0B1024` -> `#181742`, one blue -> purple -> pink
@@ -193,3 +198,13 @@ English only.
 - Open content questions found while translating (English pages, not changed): Slidebox is described as available
   although its listing did not load on 8 November; the one-time-purchase page gives Swipewipe "Yes" for similar photos
   and blur detection where the best-apps and Swipewipe pages show "—". Re-check both on the competitors' App Store pages.
+
+## 2026-11-27 — Google Play badge prepared, switched off
+
+Owner: "let's use the swipeanddelete.app and getphotocleaner.com domains to add the android link". The Android app
+(com.atabany.photocleaner) is not on Google Play yet, so the switch is published **off**: no page shows anything new; the only
+page change is `style.css?v=5` (dormant `.store-pair` rules). Implementation copied in spirit from Photo Print's
+`_ops/get_app.py` and TrackExpenses' `google_play` flag; details and the switch-on steps in `_ops/README.md`. Checked with the
+switch on (not published): 373 App Store badges on 77 pages each paired, idempotent, validator OK; true 390 px (en, de), 320 px
+(es) and 1280 px in headless Chrome with no horizontal overflow; the sticky bar fits both badges at 40 px down to 375 px (37 px
+at 320 px). swipeanddelete.app has the same switch and now promotes this app too (owner, 27 November 2026).

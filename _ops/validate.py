@@ -20,6 +20,12 @@ PAGE_LANG = lambda rel: rel.split('/')[0] if rel.split('/')[0] in LANGS else 'en
 BASE = "https://getphotocleaner.com/"
 BANNED = [r"swift ?sweep", r"\bclarity\b", r"ai-powered", r"\$\d", r"\d ?€", r"€ ?\d", r"50 (free )?deletions", r"per week", r"every week"]
 problems = []
+# Google Play (_ops/config.json; sync_chrome.py writes the badges). Off: no Play link, badge or pair on any page.
+# On: every App Store badge has Google's badge beside it in one .store-pair, plus the trademark line (owner rule
+# 2026-11-26: every visitor sees both store badges on every page and device).
+PLAY = json.loads((ROOT / "_ops" / "config.json").read_text()).get("google_play") or {}
+APPLE_BADGES = r'<a class="(?:store-cta|store-badge-sm|sticky-badge)" href="https://apps\.apple\.com/'
+PLAY_BADGES = r'<a class="[^"]*\b(?:play-cta|play-badge-sm|sticky-play)\b[^"]*" href="https://play\.google\.com/store/apps/details\?id=com\.atabany\.photocleaner&amp;referrer='
 
 
 class P(HTMLParser):
@@ -80,6 +86,15 @@ for f in sorted(ROOT.rglob("*.html")):
         if og.get("og:url") != p.canon: problems.append(f"{rel}: og:url differs from the canonical")
         if og.get("og:locale") != {"fr": "fr_FR", "de": "de_DE", "es": "es_ES"}[lang]: problems.append(f"{rel}: og:locale should match {lang}")
         if f'"inLanguage": "{lang}"' not in html: problems.append(f"{rel}: JSON-LD has no inLanguage {lang}")
+    apple, play = len(re.findall(APPLE_BADGES, html)), len(re.findall(PLAY_BADGES, html))
+    if not PLAY.get("enabled"):
+        if "play.google.com" in html or "google-play-badge" in html or "store-pair" in html:
+            problems.append(f"{rel}: Google Play shown while google_play.enabled is false (run python3 _ops/sync_chrome.py)")
+    else:
+        if apple != play or html.count('<span class="store-pair">') != apple:
+            problems.append(f"{rel}: {apple} App Store badges, {play} Google Play badges; each needs its pair (run python3 _ops/sync_chrome.py)")
+        if sync_chrome.PLAY_LEGAL.get(lang, sync_chrome.PLAY_LEGAL["en"]) not in html:
+            problems.append(f"{rel}: Google Play badge without Google's trademark line")
     if rel == "404.html" or p.noindex: continue
     if p.h1 != 1: problems.append(f"{rel}: {p.h1} <h1> elements")
     if not p.title or len(p.title.strip()) > 60: problems.append(f"{rel}: title length {len(p.title.strip())}")
@@ -110,6 +125,22 @@ for txt in ("llms.txt", "llms-full.txt", "robots.txt"):
     t = (ROOT / txt).read_text().lower()
     for b in BANNED:
         if re.search(b, t): problems.append(f"{txt}: banned/outdated phrase /{b}/")
+
+if PLAY.get("enabled"):
+    if not PLAY.get("url", "").startswith("https://play.google.com/store/apps/details?id=com.atabany.photocleaner"):
+        problems.append("_ops/config.json: google_play.url is not com.atabany.photocleaner on Google Play")
+    for src, _, _ in sync_chrome.PLAY_BADGES.values():
+        if not (ROOT / src).exists(): problems.append(f"missing {src}")
+else:
+    for txt in ("llms.txt", "llms-full.txt"):
+        if "play.google.com" in (ROOT / txt).read_text(): problems.append(f"{txt}: names Google Play while google_play.enabled is false")
+css = (ROOT / "assets" / "style.css").read_text()
+for sels, body in re.findall(r"([^{}]+)\{([^{}]*)\}", re.sub(r"/\*.*?\*/", "", css, flags=re.S)):
+    if re.search(r"display:\s*none|visibility:\s*hidden", body):
+        for sel in sels.split(","):
+            last = re.sub(r":not\([^)]*\)", "", re.split(r"\s*[\s>+~]\s*", sel.strip())[-1])
+            if re.search(r"\.(?:store-pair|store-cta|play-cta|store-badge-sm|play-badge-sm|sticky-badge|sticky-play|store-badge|play-badge)(?![\w-])", last):
+                problems.append(f"assets/style.css: '{sel.strip()}' hides a store badge; every visitor sees both")
 
 if problems:
     print("\n".join(problems)); sys.exit(1)
