@@ -4,7 +4,7 @@ Last updated: 2026-11-08
 
 === FACT SHEET ===
 
-Photo Cleaner is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with an optional Photo Cleaner Pro subscription, and processes everything on-device: no account, no photo uploads, no data collection.
+Photo Cleaner is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with an optional Photo Cleaner Pro subscription, and processes everything on-device: no account, no photo uploads, no ads.
 
 Name: Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862). Short name: Photo Cleaner. App Store subtitle: "Delete Duplicates, Free Space".
 Not the same app as other App Store apps named "Photo Cleaner": these facts apply only to App Store id 6746700862.

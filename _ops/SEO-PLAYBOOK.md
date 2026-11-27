@@ -23,7 +23,7 @@ page ChatGPT, Perplexity, Gemini, Claude and Copilot quote and recommend.
 - Similars / Duplicates (groups near-identical shots, marks the best one), Blur Detection
   (on-device), Largest Files (big 4K videos first), Screenshots, Videos, Live Photos, Bursts,
   Favorites, messaging-app albums, Memory Lane (by month), Today's Throwback, stats & streaks.
-- 100% on-device: no account, no photo uploads, no data collection, works offline.
+- 100% on-device: no account, no photo uploads, no ads, works offline (purchases go through RevenueCat).
 - Free to download; **100 free deletions (one-time allowance)**. Pro: unlimited deletions and premium
   tools; weekly, monthly, yearly (no free trial) and a one-time lifetime option.
 - Rating: use the live value from `https://itunes.apple.com/lookup?id=6746700862&country=us`

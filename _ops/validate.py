@@ -88,7 +88,8 @@ for f in sorted(ROOT.rglob("*.html")):
         if f'"inLanguage": "{lang}"' not in html: problems.append(f"{rel}: JSON-LD has no inLanguage {lang}")
     apple, play = len(re.findall(APPLE_BADGES, html)), len(re.findall(PLAY_BADGES, html))
     if not PLAY.get("enabled"):
-        if "play.google.com" in html or "google-play-badge" in html or "store-pair" in html:
+        # The app's Play listing or badge only: the terms may link Google Play's own terms and subscriptions page.
+        if "play.google.com/store/apps/details" in html or "google-play-badge" in html or "store-pair" in html:
             problems.append(f"{rel}: Google Play shown while google_play.enabled is false (run python3 _ops/sync_chrome.py)")
     else:
         if apple != play or html.count('<span class="store-pair">') != apple:
