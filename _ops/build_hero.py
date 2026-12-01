@@ -116,8 +116,19 @@ def card(i, name, kind, mb, s):
             f'<span class="stamp stamp-keep" aria-hidden="true">{HEART}<span>{s["keep"]}</span></span></li>')
 
 
+def nbsp_fr(v):
+    """French puts a no-break space before : ; ? ! (the rest of the site does)."""
+    if isinstance(v, str):
+        return re.sub(r' ([:;?!])', '\u00a0\\1', v)
+    if isinstance(v, dict):
+        return {k: nbsp_fr(x) for k, x in v.items()}
+    if isinstance(v, list):
+        return [nbsp_fr(x) for x in v]
+    return v
+
+
 def hero(lang):
-    s = STRINGS[lang]
+    s = STRINGS[lang] if lang != 'fr' else {k: nbsp_fr(v) for k, v in STRINGS[lang].items()}
     cards = '\n'.join(card(i, n, k, mb, s) for i, (n, k, mb) in enumerate(CARDS))
     chips = ''.join(f'<li>{c}</li>' for c in s['chips'])
     units = f'{s["mb"]}|{s["gb"]}|{s["dec"]}'
@@ -146,7 +157,8 @@ def hero(lang):
     </div>
     <div class="deck-controls" hidden>
       <button class="dbtn dbtn-del" type="button" aria-label="{s["del_"]}">{TRASH}</button>
-      <p class="freed" aria-live="polite"><strong class="freed-n">0 {s["mb"]}</strong> <span>{s["freed"]}</span></p>
+      <p class="freed"><strong class="freed-n">0 {s["mb"]}</strong> <span>{s["freed"]}</span></p>
+      <span class="sr-only" aria-live="polite" data-live></span>
       <button class="dbtn dbtn-keep" type="button" aria-label="{s["keep"]}">{HEART}</button>
     </div>
     <p class="deck-hint" hidden>{s["hint"]}</p>

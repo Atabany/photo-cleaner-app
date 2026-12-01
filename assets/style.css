@@ -174,7 +174,7 @@ a.card:hover { border-color: rgba(255, 255, 255, 0.3); background: var(--card-2)
 /* ---------- Home: hero, mobile first (markup from _ops/build_hero.py) ----------
    Phone order: rating, headline, App Store button, the swipe deck, then the lead and chips (.hero-copy is
    display: contents so its children take part in the hero's flex order). Wide screens: copy left, deck right. */
-.hero { display: flex; flex-direction: column; align-items: flex-start; padding: 1rem 0 .5rem; }
+.hero { display: flex; flex-direction: column; align-items: flex-start; padding: 1rem 0 .5rem; overflow-x: clip; }
 .hero-copy { display: contents; }
 .rating-pill {
   order: 1; display: inline-flex; align-items: center; flex-wrap: wrap; gap: .1rem .45rem;
@@ -196,9 +196,12 @@ a.card:hover { border-color: rgba(255, 255, 255, 0.3); background: var(--card-2)
 .hero h1 .h1-a, .hero h1 .h1-b { display: block; }
 .hero h1 .h1-b { color: rgba(255, 255, 255, .56); }
 .hero-cta { order: 3; display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1rem; margin-top: 1.25rem; }
-.deck-area { order: 4; align-self: stretch; display: grid; justify-items: center; margin-top: 1.5rem; }
-.hero-lead { order: 5; margin: 1.6rem 0 0; font-size: 1.06rem; }
-.hero-chips { order: 6; }
+.deck-area { order: 5; align-self: stretch; display: grid; justify-items: center; margin-top: 1.4rem; }
+.hero-lead { order: 6; margin: 1.6rem 0 0; font-size: 1.06rem; }
+/* Phones: the "free / on-device / no account" chips sit right under the button, inside the first screen. */
+.hero .hero-chips { order: 4; gap: .35rem; margin-top: .8rem; }
+.hero .hero-chips li { padding: .22rem .6rem; font-size: .78rem; gap: .3rem; }
+.hero .hero-chips li::before { width: 5px; height: 5px; }
 .rating { margin: 1.25rem 0 0; color: var(--text-2); font-size: .95rem; line-height: 1.5; }
 .rating strong { color: var(--text); }
 .stars { color: #FFD60A; letter-spacing: .08em; }
@@ -230,6 +233,7 @@ a.card:hover { border-color: rgba(255, 255, 255, 0.3); background: var(--card-2)
 .deck.is-live .dcard { opacity: 1; cursor: grab; transition: transform .38s cubic-bezier(.2, .8, .25, 1), opacity .25s ease; }
 .deck.is-live .dcard.is-deep { opacity: 0; }
 .deck.is-live .dcard.is-dragging { transition: none; cursor: grabbing; }
+.deck.is-live .dcard.is-out { display: none; }
 .deck.is-live .dcard.is-gone { visibility: hidden; pointer-events: none; transition: transform .42s cubic-bezier(.35, .55, .45, 1), visibility 0s linear .42s; }
 .dchip, .dvid {
   position: absolute; display: inline-flex; align-items: center; gap: .3rem;
@@ -292,6 +296,9 @@ a.card:hover { border-color: rgba(255, 255, 255, 0.3); background: var(--card-2)
   .hero h1 { font-size: clamp(3.4rem, 5.6vw, 4.7rem); margin-top: 1rem; }
   .hero-lead { margin-top: 1.3rem; font-size: 1.15rem; max-width: 33em; }
   .hero-cta { margin-top: 1.6rem; }
+  .hero .hero-chips { gap: .5rem; margin-top: 1rem; }
+  .hero .hero-chips li { padding: .35rem .8rem; font-size: .88rem; gap: .4rem; }
+  .hero .hero-chips li::before { width: 6px; height: 6px; }
   .deck-area { grid-column: 2; margin-top: 0; }
   .deck { --w: 340px; }
   .deck-area .deck-controls { width: 340px; }

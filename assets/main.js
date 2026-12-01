@@ -174,6 +174,8 @@
     var freedBox = area.querySelector(".freed");
     var freedEl = area.querySelector(".freed-n");
     var totalEl = deck.querySelector(".freed-total");
+    var live = area.querySelector("[data-live]");
+    var freedWord = deck.getAttribute("data-freed") || "";
     if (!cards.length || !controls || !end || !freedEl) return;
     var u = (deck.getAttribute("data-units") || "MB|GB|.").split("|");
     var pos = 0, freed = 0, shown = 0, lock = false, touched = false, demoTimer = null, demoRuns = 0, raf = 0;
@@ -193,7 +195,7 @@
         var c = cards[i], d = i - pos;
         c.classList.toggle("is-gone", d < 0);
         c.classList.toggle("is-deep", d > 2);
-        if (d >= 0) { c.style.setProperty("--i", Math.min(d, 3)); c.style.transform = ""; stamp(c, 0, 0); }
+        if (d >= 0) { c.classList.remove("is-out"); c.style.setProperty("--i", Math.min(d, 3)); c.style.transform = ""; stamp(c, 0, 0); }
         if (d === 0) c.removeAttribute("aria-hidden"); else c.setAttribute("aria-hidden", "true");
       }
       var done = pos >= cards.length;
@@ -202,7 +204,7 @@
       controls.hidden = done;
       if (hint) hint.hidden = done;
     }
-    function count(target) {
+    function count(target, announce) {
       var from = shown, t0 = 0, dur = reduceMotion.matches ? 0 : 480;
       freed = target;
       if (raf) cancelAnimationFrame(raf);
@@ -211,7 +213,8 @@
         var k = dur ? Math.min(1, (ts - t0) / dur) : 1;
         shown = from + (target - from) * (1 - Math.pow(1 - k, 3));
         freedEl.textContent = fmt(k < 1 ? shown : target);
-        if (k < 1) raf = requestAnimationFrame(step); else { shown = target; raf = 0; }
+        if (k < 1) raf = requestAnimationFrame(step);
+        else { shown = target; raf = 0; if (announce && live) live.textContent = fmt(target) + " " + freedWord; }
       }
       raf = requestAnimationFrame(step);
       freedBox.classList.remove("bump"); void freedBox.offsetWidth; freedBox.classList.add("bump");
@@ -224,11 +227,13 @@
       c.style.transform = "translate(" + (dir * w * 1.6) + "px, -24px) rotate(" + (dir * 26) + "deg)";
       stamp(c, dir, 1);
       if (dir < 0) {
-        count(freed + parseFloat(c.getAttribute("data-mb") || "0"));
+        count(freed + parseFloat(c.getAttribute("data-mb") || "0"), byUser);
         if (byUser && navigator.vibrate) { try { navigator.vibrate(8); } catch (e) {} }
       }
       pos++;
       c.classList.add("is-gone");
+      // Once off screen, a thrown card leaves the layout: its transform would otherwise widen the page on phones.
+      setTimeout(function () { if (c.classList.contains("is-gone")) c.classList.add("is-out"); }, 460);
       setTimeout(function () {
         lock = false;
         layout();
@@ -236,7 +241,7 @@
           if (totalEl) totalEl.textContent = fmt(freed);
           if (byUser && end.contains && document.activeElement && area.contains(document.activeElement)) { end.setAttribute("tabindex", "-1"); end.focus({ preventScroll: true }); }
         }
-      }, 140);
+      }, 90);
       // the cards below move up right away
       for (var i = pos; i < cards.length; i++) cards[i].style.setProperty("--i", Math.min(i - pos, 3));
     }
@@ -296,7 +301,9 @@
       else if (e.key === "ArrowRight") { stopDemo(); fling(1, true); e.preventDefault(); }
     });
     if (again) again.addEventListener("click", function () {
+      if (raf) { cancelAnimationFrame(raf); raf = 0; }
       pos = 0; shown = 0; freed = 0; freedEl.textContent = fmt(0);
+      if (live) live.textContent = "";
       for (var i = 0; i < cards.length; i++) { cards[i].classList.remove("is-gone"); cards[i].style.transform = ""; }
       layout();
       btnDel.focus({ preventScroll: true });

@@ -76,19 +76,18 @@ def refresh():
 
 def fmt(state):
     avg = f"{round(state['average'], 1):.1f}"
+    n = state['count']
     d = datetime.fromisoformat(state['checked'])
+    en_n, fr_n, dot_n = f"{n:,}", f"{n:,}".replace(',', '\u202f'), f"{n:,}".replace(',', '.')
+    c_avg = avg.replace('.', ',')
     return {
-        'en': dict(avg=avg, count=f"{state['count']:,}",
-                   dd=f"{avg}★ on the App Store, from {state['count']:,} ratings worldwide"),
-        'fr': dict(avg=avg.replace('.', ','), count=f"{state['count']:,}".replace(',', ' '),
-                   dd=f"{avg.replace('.', ',')}★ sur l’App Store, sur la base de {state['count']:,} notes dans le monde".replace(',000', ' 000')),
-        'de': dict(avg=avg.replace('.', ','), count=f"{state['count']:,}".replace(',', '.'),
-                   dd=f"{avg.replace('.', ',')}★ im App Store, aus {state['count']:,} Bewertungen weltweit".replace(',000', '.000')),
-        'es': dict(avg=avg.replace('.', ','), count=f"{state['count']:,}".replace(',', '.'),
-                   dd=f"{avg.replace('.', ',')}★ en el App Store, con {state['count']:,} valoraciones en todo el mundo".replace(',000', '.000')),
-        'llms': f"rated {avg} out of 5 from {state['count']:,} ratings across all App Store countries (checked {d.day} {MONTHS['en'][d.month-1]} {d.year})",
-        'llms_full': f"Rating: {avg} out of 5 from {state['count']:,} ratings across all App Store countries (checked {d.day} {MONTHS['en'][d.month-1]} {d.year})",
-        'ld_avg': avg, 'ld_count': str(state['count']),
+        'en': dict(avg=avg, count=en_n, dd=f"{avg}★ on the App Store, from {en_n} ratings worldwide"),
+        'fr': dict(avg=c_avg, count=fr_n, dd=f"{c_avg}★ sur l’App Store, sur la base de {fr_n} notes dans le monde"),
+        'de': dict(avg=c_avg, count=dot_n, dd=f"{c_avg}★ im App Store, aus {dot_n} Bewertungen weltweit"),
+        'es': dict(avg=c_avg, count=dot_n, dd=f"{c_avg}★ en el App Store, con {dot_n} valoraciones en todo el mundo"),
+        'llms': f"rated {avg} out of 5 from {en_n} ratings across all App Store countries (checked {d.day} {MONTHS['en'][d.month-1]} {d.year})",
+        'llms_full': f"Rating: {avg} out of 5 from {en_n} ratings across all App Store countries (checked {d.day} {MONTHS['en'][d.month-1]} {d.year})",
+        'ld_avg': avg, 'ld_count': str(n),
     }
 
 DT = {'en': 'Rating', 'fr': 'Note', 'de': 'Bewertung', 'es': 'Valoración'}
