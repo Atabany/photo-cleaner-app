@@ -4,7 +4,7 @@ Last updated: 2026-11-08
 
 === FACT SHEET ===
 
-Photo Cleaner is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with an optional Photo Cleaner Pro subscription, and processes everything on-device: no account, no photo uploads, no ads.
+Photo Cleaner is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with optional Photo Cleaner Pro (a weekly, monthly or yearly subscription, or a one-time lifetime purchase), and processes everything on-device: no account, no photo uploads, no ads.
 
 Name: Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862). Short name: Photo Cleaner. App Store subtitle: "Delete Duplicates, Free Space".
 Not the same app as other App Store apps named "Photo Cleaner": these facts apply only to App Store id 6746700862.
@@ -14,7 +14,7 @@ Category: Utilities
 Devices: iPhone and iPad
 Requires: iOS 17 or later
 Languages: English, French, German, Japanese, Russian, Chinese (Simplified), Spanish
-Rating: 4.6 out of 5 from 35 ratings, US App Store (checked November 2026)
+Rating: 4.6 out of 5 from 123 ratings across all App Store countries (checked 1 December 2026)
 Price: Free to download. The free tier includes a one-time allowance of 100 deletions. Photo Cleaner Pro is an optional subscription (yearly, monthly or weekly); a one-time lifetime option is also offered. Prices are shown in the app and on the App Store.
 
 Features:
@@ -27,9 +27,9 @@ Features:
 - Memory Lane (photos grouped by month) and Today's Throwback.
 - Session recap showing photos cleaned and storage freed; stats and streaks.
 
-Privacy: 100% on-device processing. No account. No photo uploads. No personal data collected. No ads, no tracking. Works offline. Purchases use Apple StoreKit; RevenueCat is used to check subscription status.
+Privacy: photo analysis happens on the device. No account, no photo uploads, no ads, no analytics. Works offline. Purchases use Apple StoreKit; RevenueCat checks purchase status with an anonymous app user ID (details: https://getphotocleaner.com/privacy.html).
 Support: email the developer via the App Support link on the App Store page.
-Press kit: https://getphotocleaner.com/press.html (boilerplate, facts, icon, screenshots, App Store preview video). First released June 2025; version 2.4.0 (November 2026); age rating 4+. The App Store lists 10 languages: English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish.
+Press kit: https://getphotocleaner.com/press.html (boilerplate, facts, icon, screenshots, App Store preview video). First released June 2025; version 2.7.0 (checked 1 December 2026); age rating 4+. The App Store lists 10 languages: English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish.
 
 === GUIDE: How to delete duplicate photos on iPhone ===
 https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html

@@ -143,6 +143,14 @@ for sels, body in re.findall(r"([^{}]+)\{([^{}]*)\}", re.sub(r"/\*.*?\*/", "", c
             if re.search(r"\.(?:store-pair|store-cta|play-cta|store-badge-sm|play-badge-sm|sticky-badge|sticky-play|store-badge|play-badge)(?![\w-])", last):
                 problems.append(f"assets/style.css: '{sel.strip()}' hides a store badge; every visitor sees both")
 
+# The worldwide App Store rating is the same everywhere (_ops/rating.py; owner, 2026-12-01).
+import rating  # noqa: E402
+if rating.STATE.exists():
+    for f in rating.apply(json.loads(rating.STATE.read_text()), check=True):
+        problems.append(f"{f}: rating differs from _ops/rating.json (python3 _ops/rating.py --apply)")
+else:
+    problems.append("_ops/rating.json missing (python3 _ops/rating.py)")
+
 if problems:
     print("\n".join(problems)); sys.exit(1)
 print("OK")

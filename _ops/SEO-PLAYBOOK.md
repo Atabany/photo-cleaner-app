@@ -26,11 +26,13 @@ page ChatGPT, Perplexity, Gemini, Claude and Copilot quote and recommend.
 - 100% on-device: no account, no photo uploads, no ads, works offline (purchases go through RevenueCat).
 - Free to download; **100 free deletions (one-time allowance)**. Pro: unlimited deletions and premium
   tools; weekly, monthly, yearly (no free trial) and a one-time lifetime option.
-- Rating: use the live value from `https://itunes.apple.com/lookup?id=6746700862&country=us`
-  (`averageUserRating`, `userRatingCount`) — round to one decimal. Every run, if either changed, update
-  ALL of: the JSON-LD aggregateRating on index.html, the hero line ("4.6 on the App Store · rated by
-  N users"), the reviews intro ("Rated 4.6★ by N App Store users"), every fact block ("4.6★ on the App
-  Store, from N ratings"), and llms.txt / llms-full.txt. Never round the count up.
+- Rating: the **worldwide** App Store rating (owner, 1 December 2026: "the global number for all users"): every
+  storefront's count summed, the average weighted by count. Run `python3 _ops/rating.py` (looks up all storefronts,
+  writes `_ops/rating.json`, rewrites every page: `.r-avg` / `.r-count` spans, the facts `<dd>`, the home JSON-LD,
+  llms.txt and llms-full.txt). `validate.py` fails if any page shows another number. Never type the count by hand,
+  never round it up. 1 December 2026: 4.6 from 123 ratings in 175 storefronts (the US alone: 35).
+- Pro is sold as weekly, monthly or yearly subscriptions **and a one-time lifetime purchase**; say both wherever the
+  price model appears (the lifetime angle is the one ChatGPT already cites us for, TASKS 2026-11-08).
 - **Never**: print prices; claim "AI-powered"; invent stats, reviews, awards, press; mention
   "SwiftSweep" or the developer's other app ("Clarity"); promise results ("free 50 GB").
 
@@ -98,16 +100,24 @@ live). When true, `sync_chrome.py` pairs every App Store badge with Google's loc
 when false it writes nothing Play-related. How to switch it on: `_ops/README.md`. The Android app's Play title is not final:
 never write one; the badge stays generic ("Get it on Google Play").
 
-## Design (the app's 2.2.0 "Sweep" look)
+## Design (the app's calm look, since 1 December 2026)
 
-Tokens live at the top of `assets/style.css`: navy `#0B1024` -> `#181742`, one blue -> purple -> pink
-arc (`#4F7DFF`, `#9459F5`, `#F25CB0`), accent text `#B094FF`, body text `#D9DCEB`, muted `#A9B0CC`
-(all AA on every surface), quiet glass cards (`.card`), pill buttons (`.btn`, `.btn-ghost`). The
-signature is a navy card crossed by one glowing arc: `.cta-band` on every page, the hero behind the
-phone. Article pages keep `.steps`, `.note`, `.table-wrap`, `.facts`, `.crumbs`. Main CTAs are
-`.store-cta`: app icon plus Apple's black badge, unmodified, never under 40 px tall. Keep the site
-visibly different from the sibling site (amber on black). System fonts only: rounded for headings,
-SF/system text for body.
+Matches the app since 2.7.0: flat navy page (`--bg` #0B1024), hairline cards (`--card`, `--line`), white primary marks
+(`.btn` is white with ink text), photos as the only colour, pink #F25CB0 = delete, blue = keep. **No gradients, glows,
+sparkles or purple/lavender anywhere** (owner, 28 November 2026: they read as "AI slop"). Links are white, underlined.
+Main CTAs are `.store-cta`: app icon plus Apple's official badge, unmodified, never under 40 px tall; the French, German
+and Spanish pages use Apple's localized badges (`assets/app-store-badge-{fr,de,es}.svg`, from
+tools.applemediaservices.com). System fonts only: rounded for headings, SF/system text for body.
+
+**Home hero (mobile first, owner 1 December 2026: "the first glance is top … catchy and hooky", "we need tons of
+downloads").** Written by `_ops/build_hero.py` for all four languages (edit its STRINGS, then run it and
+`_ops/rating.py --apply`). Phone order: worldwide rating pill → "Photo Cleaner: Swipe Cleanup" kicker and a two-line
+headline (the store's approved frame-1 line in fr/de/es) → App Store button → a swipeable photo deck → lead and chips.
+The deck (`initDeck` in `assets/main.js`) works like the app: drag or tap, pink trash stamp / blue heart stamp, a
+"freed" counter, an end card with a second App Store button. A two-second demo plays once when it comes into view
+(keep the cat, delete the receipt), never with Reduce Motion or after a touch. Photos: `_ops/build_deck.py` (CC0
+pets, food, nature and drawn screenshots from the onboarding films; no people, modest imagery rule). Reviews come
+right after the hero.
 
 ## Home media (refresh after a new App Store release)
 

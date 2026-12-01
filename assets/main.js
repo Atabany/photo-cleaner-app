@@ -4,6 +4,9 @@
 //    poster (the button still lets people play it). Visible pause control (WCAG 2.2.2).
 // 2. Sticky download bar on small screens, shown once the hero has scrolled away. Dismissible.
 // 3. Previous/next buttons for the screenshot strip on pointer devices (the strip scrolls without them).
+// 4. Home hero swipe deck (_ops/build_hero.py): drag the top card or use the buttons, like the app. The counter adds each
+//    card's size when it goes left. One short demo plays when the deck first comes into view (never with Reduce Motion
+//    and never after the visitor has touched it). Without JS the first card shows still.
 (function () {
   "use strict";
   var doc = document.documentElement;
@@ -157,10 +160,171 @@
     update();
   }
 
+
+  function initDeck(deck) {
+    var area = deck.parentNode;
+    var list = deck.querySelector(".deck-cards");
+    var cards = Array.prototype.slice.call(list.children);
+    var controls = area.querySelector(".deck-controls");
+    var hint = area.querySelector(".deck-hint");
+    var end = deck.querySelector(".dend");
+    var again = deck.querySelector(".dagain");
+    var btnDel = area.querySelector(".dbtn-del");
+    var btnKeep = area.querySelector(".dbtn-keep");
+    var freedBox = area.querySelector(".freed");
+    var freedEl = area.querySelector(".freed-n");
+    var totalEl = deck.querySelector(".freed-total");
+    if (!cards.length || !controls || !end || !freedEl) return;
+    var u = (deck.getAttribute("data-units") || "MB|GB|.").split("|");
+    var pos = 0, freed = 0, shown = 0, lock = false, touched = false, demoTimer = null, demoRuns = 0, raf = 0;
+
+    function fmt(mb) {
+      if (mb <= 0) return "0 " + u[0];
+      var big = mb >= 1000, v = big ? mb / 1000 : mb;
+      var s = v < 10 ? v.toFixed(1) : String(Math.round(v));
+      return s.replace(".", u[2]) + " " + (big ? u[1] : u[0]);
+    }
+    function stamp(c, dir, k) {
+      c.querySelector(".stamp-del").style.opacity = dir < 0 ? k : 0;
+      c.querySelector(".stamp-keep").style.opacity = dir > 0 ? k : 0;
+    }
+    function layout() {
+      for (var i = 0; i < cards.length; i++) {
+        var c = cards[i], d = i - pos;
+        c.classList.toggle("is-gone", d < 0);
+        c.classList.toggle("is-deep", d > 2);
+        if (d >= 0) { c.style.setProperty("--i", Math.min(d, 3)); c.style.transform = ""; stamp(c, 0, 0); }
+        if (d === 0) c.removeAttribute("aria-hidden"); else c.setAttribute("aria-hidden", "true");
+      }
+      var done = pos >= cards.length;
+      btnDel.disabled = btnKeep.disabled = done;
+      end.hidden = !done;
+      controls.hidden = done;
+      if (hint) hint.hidden = done;
+    }
+    function count(target) {
+      var from = shown, t0 = 0, dur = reduceMotion.matches ? 0 : 480;
+      freed = target;
+      if (raf) cancelAnimationFrame(raf);
+      function step(ts) {
+        if (!t0) t0 = ts;
+        var k = dur ? Math.min(1, (ts - t0) / dur) : 1;
+        shown = from + (target - from) * (1 - Math.pow(1 - k, 3));
+        freedEl.textContent = fmt(k < 1 ? shown : target);
+        if (k < 1) raf = requestAnimationFrame(step); else { shown = target; raf = 0; }
+      }
+      raf = requestAnimationFrame(step);
+      freedBox.classList.remove("bump"); void freedBox.offsetWidth; freedBox.classList.add("bump");
+    }
+    function fling(dir, byUser) {
+      if (lock || pos >= cards.length) return;
+      lock = true;
+      var c = cards[pos], w = deck.offsetWidth || 300;
+      c.classList.remove("is-dragging");
+      c.style.transform = "translate(" + (dir * w * 1.6) + "px, -24px) rotate(" + (dir * 26) + "deg)";
+      stamp(c, dir, 1);
+      if (dir < 0) {
+        count(freed + parseFloat(c.getAttribute("data-mb") || "0"));
+        if (byUser && navigator.vibrate) { try { navigator.vibrate(8); } catch (e) {} }
+      }
+      pos++;
+      c.classList.add("is-gone");
+      setTimeout(function () {
+        lock = false;
+        layout();
+        if (pos >= cards.length) {
+          if (totalEl) totalEl.textContent = fmt(freed);
+          if (byUser && end.contains && document.activeElement && area.contains(document.activeElement)) { end.setAttribute("tabindex", "-1"); end.focus({ preventScroll: true }); }
+        }
+      }, 140);
+      // the cards below move up right away
+      for (var i = pos; i < cards.length; i++) cards[i].style.setProperty("--i", Math.min(i - pos, 3));
+    }
+    function stopDemo() { touched = true; if (demoTimer) clearTimeout(demoTimer); }
+    function nudge(dir) {
+      var c = cards[pos];
+      if (!c || touched) return;
+      c.style.transform = "translate(" + (dir * 64) + "px, 0) rotate(" + (dir * 5) + "deg)";
+      stamp(c, dir, 0.9);
+      setTimeout(function () { if (cards[pos] === c && !c.classList.contains("is-dragging")) { c.style.transform = ""; stamp(c, 0, 0); } }, 700);
+    }
+    function demo() {
+      if (touched || reduceMotion.matches || demoRuns >= 3 || pos >= cards.length) return;
+      demoRuns++;
+      if (demoRuns === 1) { fling(1, false); demoTimer = setTimeout(function () { if (!touched) fling(-1, false); }, 950); }
+      else nudge(-1);
+      demoTimer = setTimeout(demo, 6500);
+    }
+
+    // Dragging: horizontal moves only; vertical ones stay page scrolls (touch-action: pan-y on the cards).
+    var drag = null;
+    list.addEventListener("pointerdown", function (e) {
+      var c = cards[pos];
+      if (!c || lock || e.button > 0 || !c.contains(e.target)) return;
+      stopDemo();
+      drag = { x: e.clientX, y: e.clientY, t: Date.now(), id: e.pointerId, c: c, dx: 0, axis: null };
+    });
+    list.addEventListener("pointermove", function (e) {
+      if (!drag || e.pointerId !== drag.id) return;
+      var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (!drag.axis) {
+        if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+        drag.axis = Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+        if (drag.axis === "x") { try { drag.c.setPointerCapture(e.pointerId); } catch (err) {} drag.c.classList.add("is-dragging"); drag.t = Date.now(); drag.x0 = dx; }
+      }
+      if (drag.axis !== "x") return;
+      drag.dx = dx;
+      drag.c.style.transform = "translate(" + dx + "px, " + (dy * 0.15) + "px) rotate(" + (dx / 18) + "deg)";
+      stamp(drag.c, dx < 0 ? -1 : 1, Math.min(1, Math.abs(dx) / 90));
+      e.preventDefault();
+    });
+    function up(e) {
+      if (!drag || e.pointerId !== drag.id) return;
+      var d = drag; drag = null;
+      if (d.axis !== "x") return;
+      d.c.classList.remove("is-dragging");
+      var speed = Math.abs(d.dx) / Math.max(1, Date.now() - d.t);
+      if (Math.abs(d.dx) > (deck.offsetWidth || 300) * 0.28 || (speed > 0.6 && Math.abs(d.dx) > 30)) fling(d.dx < 0 ? -1 : 1, true);
+      else { d.c.style.transform = ""; stamp(d.c, 0, 0); }
+    }
+    list.addEventListener("pointerup", up);
+    list.addEventListener("pointercancel", up);
+    btnDel.addEventListener("click", function () { stopDemo(); fling(-1, true); });
+    btnKeep.addEventListener("click", function () { stopDemo(); fling(1, true); });
+    area.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { stopDemo(); fling(-1, true); e.preventDefault(); }
+      else if (e.key === "ArrowRight") { stopDemo(); fling(1, true); e.preventDefault(); }
+    });
+    if (again) again.addEventListener("click", function () {
+      pos = 0; shown = 0; freed = 0; freedEl.textContent = fmt(0);
+      for (var i = 0; i < cards.length; i++) { cards[i].classList.remove("is-gone"); cards[i].style.transform = ""; }
+      layout();
+      btnDel.focus({ preventScroll: true });
+    });
+
+    deck.classList.add("is-live");
+    controls.hidden = false;
+    if (hint) hint.hidden = false;
+    freedEl.textContent = fmt(0);
+    layout();
+    if (hasIO && !reduceMotion.matches) {
+      var started = false;
+      var io = new IntersectionObserver(function (entries) {
+        if (started || !entries[0].isIntersecting) return;
+        started = true; io.disconnect();
+        var go = function () { setTimeout(demo, 1100); };
+        if (document.readyState === "complete") go(); else window.addEventListener("load", go);
+      }, { threshold: 0.55 });
+      io.observe(deck);
+    }
+  }
+
   var strips = document.querySelectorAll(".strip-wrap");
   for (var s = 0; s < strips.length; s++) initStrip(strips[s]);
   var boxes = document.querySelectorAll("[data-video]");
   for (var i = 0; i < boxes.length; i++) initVideo(boxes[i]);
+  var decks = document.querySelectorAll("[data-deck]");
+  for (var dk = 0; dk < decks.length; dk++) initDeck(decks[dk]);
   var bar = document.querySelector(".sticky-cta");
   if (bar) initSticky(bar);
 })();
