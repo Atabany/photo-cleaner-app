@@ -218,3 +218,23 @@ page change is `style.css?v=5` (dormant `.store-pair` rules). Implementation cop
 switch on (not published): 373 App Store badges on 77 pages each paired, idempotent, validator OK; true 390 px (en, de), 320 px
 (es) and 1280 px in headless Chrome with no horizontal overflow; the sticky bar fits both badges at 40 px down to 375 px (37 px
 at 320 px). swipeanddelete.app has the same switch and now promotes this app too (owner, 27 November 2026).
+
+## 2026-12-03 — swipeanddelete.app merged into this site
+
+Owner, 3 December 2026, asked whether swipeanddelete.app should send its visitors and search credit here or keep its own
+design: "do the best". Two official sites for one app split ranking signals and repeated the same guide topics, so
+swipeanddelete.app now only redirects here (its repo `Atabany/swipe-and-delete-site`, map in its `_ops/redirects.json`).
+Four of its guides had real search value and no twin here, so they were rewritten in this site's template, checked
+against the app source and Apple's current iPhone User Guide (iOS 27, 26, 18, 17 editions read 3 December), and published
+in English: `guides/live-photos-storage-iphone.html`, `guides/storage-full-after-deleting-photos-iphone.html` (campaign
+tag `web-g-storage-still-full` via `TAG_OVERRIDES`), `guides/limited-photo-access-iphone.html` and
+`guides/organize-photos-iphone.html`. App facts checked in the source: the Live Photos category under All Categories plays
+the top card's motion (muted); the Trash Bin button reads "Delete N Photos"; Settings tab → Your library → Photo Library
+Access shows Full Access or Limited Access and opens iPhone Settings; onboarding notes "Only the photos you shared" under
+Limited Access; messaging-app cards come from the apps' own albums (WhatsApp, Telegram, Messenger, Instagram). The old
+"personal cleanup plan", "Quick Sweep" and "unlimited swipes" (the deleted Swipe & Delete app) appear nowhere.
+
+Linked from the footer template, the home guide cards, llms files and in-body links on the Recently Deleted, free-up
+storage, large videos, iCloud, duplicates, camera roll and Slidebox pages and Support. No fr/de/es copies yet (a later
+task; until then they carry no hreflang). The other old URLs map to existing pages here (duplicates, screenshots, large
+videos, similar photos, iCloud, camera roll, calculator, best-apps comparison, about, support, privacy, terms, home).

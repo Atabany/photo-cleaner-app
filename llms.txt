@@ -26,6 +26,10 @@ Other App Store apps also use the name "Photo Cleaner". Everything on this site 
 - [Mass delete photos on iPhone](https://getphotocleaner.com/guides/mass-delete-photos-iphone.html): Tap Select and drag across the grid to delete many photos at once, what iCloud Photos does, and how to get the storage back. iOS 17 to 27.
 - [How to delete similar photos on iPhone](https://getphotocleaner.com/guides/delete-similar-photos-iphone.html): Photos has no similar-photo finder; compare near-identical shots by hand or group them and keep the best one in Photo Cleaner.
 - [Delete burst photos on iPhone](https://getphotocleaner.com/guides/delete-burst-photos-iphone.html): Open a burst, tap Select, pick favorites and Keep Only them, or clear the Bursts album; the rest go to Recently Deleted for 30 days. iOS 17 to 26.
+- [Live Photos taking up space on iPhone](https://getphotocleaner.com/guides/live-photos-storage-iphone.html): Why Live Photos use more storage, how to stop new ones (Camera Live Off plus Preserve Settings), why turning Live off on an old photo is not a documented saving, and how to delete old ones. iOS 17 to 27.
+- [iPhone storage still full after deleting photos](https://getphotocleaner.com/guides/storage-full-after-deleting-photos-iphone.html): Seven checks: device vs iCloud storage, Recently Deleted, photos not really deleted, Optimize iPhone Storage, chat app copies, other categories, and a storage screen that has not refreshed.
+- [Limited photo access on iPhone](https://getphotocleaner.com/guides/limited-photo-access-iphone.html): With Limited Access an app sees only the photos you picked; why photos are missing in a cleanup app, how to change the selection in Settings, and how Photo Cleaner shows and handles it.
+- [Organize photos on iPhone](https://getphotocleaner.com/guides/organize-photos-iphone.html): Albums, folders, pinned collections and Favorites without making copies; the difference between Remove from Album, Delete Album and deleting a photo. iOS 17 to 27.
 
 ## Comparisons
 

@@ -17,6 +17,7 @@ TAG_OVERRIDES = {
     "guides/mass-delete-photos-iphone": "web-g-mass-delete",  # the default would be 31 chars
     "press": "web-press",  # press kit (2026-11-08)
     "compare/photo-cleaner-apps-one-time-purchase": "web-c-onetime",  # (2026-11-08)
+    "guides/storage-full-after-deleting-photos-iphone": "web-g-storage-still-full",  # default would be cut at 40 chars (2026-12-03)
 }
 
 

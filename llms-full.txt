@@ -1,6 +1,6 @@
 PHOTO CLEANER: FACT SHEET AND GUIDE SUMMARIES
 Source: https://getphotocleaner.com/
-Last updated: 2026-11-08
+Last updated: 2026-12-03
 
 === FACT SHEET ===
 
@@ -77,6 +77,22 @@ Open the burst in Photos, tap Select, tick the frames to keep, tap Done and choo
 === GUIDE: How to delete similar photos on iPhone ===
 https://getphotocleaner.com/guides/delete-similar-photos-iphone.html
 Photos has no similar-photo finder: the Duplicates album (Utilities, iOS 16+) only lists exact copies. Delete similar shots by opening each cluster, picking the keeper (check faces, sharpness, edits, Favorites), tapping Select on the extra frames and the trash icon; items go to Recently Deleted for 30 days. For bursts use Select, then Done, then keep only your favorites. Photo Cleaner groups exact copies and near-identical shots, marks the best one in each group, and sends the rest to the Trash Bin for review before iOS asks you to confirm. Analysis is on-device. 100 free deletions, one time.
+
+=== GUIDE: Are Live Photos taking up space on your iPhone? ===
+https://getphotocleaner.com/guides/live-photos-storage-iphone.html
+Yes: a Live Photo stores a short video with sound (a paired video resource) alongside the still; Apple publishes no fixed size, so measure Photos in Settings > General > iPhone Storage before and after. Stop new ones: iOS 27 Camera Controls > Live > Off; iOS 26 tap Live until Live Off; iOS 17-18 tap the Live button so a slash appears; then Settings > Camera > Preserve Settings > Live Photo on (on by default). Auto is not Off. Turning Live off on an existing photo (Edit > Live) makes it show as a still and can be reverted; Apple documents no storage saving. Save as Video adds a new video. Delete unwanted ones from Collections > Media Types > Live Photos (iOS 26-27; iOS 18 scroll to Media Types; iOS 17 Albums > Media Types), then empty Recently Deleted. Photo Cleaner has a Live Photos category under All Categories; the top card plays its motion; it keeps or removes whole items and does not convert Live Photos to stills.
+
+=== GUIDE: iPhone storage still full after deleting photos ===
+https://getphotocleaner.com/guides/storage-full-after-deleting-photos-iphone.html
+Seven checks: (1) device storage (Settings > General > iPhone Storage) and iCloud storage are separate; (2) Recently Deleted keeps items 30 days and they still use space: Collections > Recently Deleted (below Utilities) > View Album > Select > delete; (3) items in an app's own bin (Photo Cleaner's Trash Bin), Remove from Album, Hide and Shared Library items contributed by others are not deleted from the device; (4) with Optimize iPhone Storage the phone held space-saving copies, so it gains less than the file size (iOS 27: Settings > [your name] > iCloud > Photos > iPhone Storage); (5) chat apps keep their own copies (WhatsApp: Settings > Storage and Data > Manage Storage; Messages in the iPhone Storage list); (6) apps, messages, downloaded videos, files and the system also use space; (7) the storage screen can take a while to refresh; restart and compare the Photos figure. Photo Cleaner's freed figure is an estimate from file sizes.
+
+=== GUIDE: Limited Photo Access on iPhone ===
+https://getphotocleaner.com/guides/limited-photo-access-iphone.html
+With Limited Access (iOS 14 and later) an app sees only the photos and videos you selected; photos taken later are not added on their own. Missing photos in a cleanup app are usually outside the selection, not deleted, and any duplicate, largest-file or storage result covers only the shared items. Change it in Settings > Privacy & Security > Photos > the app (iOS 18 and later also Settings > Apps > the app > Photos): Full Access, or edit the selected photos. Whole-library scans need Full Access; a focused job works with Limited Access. Photo Cleaner works with either; with Limited Access everything it shows covers only the shared photos. Its Settings tab > Your library > Photo Library Access shows Full Access or Limited Access and opens iPhone Settings. Pro does not change photo access.
+
+=== GUIDE: How to organize photos on iPhone without making copies ===
+https://getphotocleaner.com/guides/organize-photos-iphone.html
+Albums point to photos already in the library, so a photo can be in several albums without a copy; Duplicate makes a real second copy. Create an album: iOS 26-27 Collections > Albums > Add > New Album > Create; iOS 18 Albums > Create > New Album; iOS 17 Albums tab > Add > New Album. Add photos: album > More > Add Photos (iOS 26-27) or the Add button after the last photo (iOS 17-18); from the library Select > More > Add To > Album. Remove from Album keeps the photo in the library; Delete Album keeps its photos; deleting a photo removes it from every album and sends it to Recently Deleted for 30 days. Folders hold albums; pinned collections (iOS 18 and later) and Favorites help; Sort and Filter inside an album. Clean up before organizing: albums do not free storage. Photo Cleaner does not sort photos into albums.
 
 === COMPARISON (checked October 2026; made by the Photo Cleaner developer) ===
 https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html
