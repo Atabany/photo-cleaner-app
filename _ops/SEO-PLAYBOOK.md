@@ -238,3 +238,31 @@ Linked from the footer template, the home guide cards, llms files and in-body li
 storage, large videos, iCloud, duplicates, camera roll and Slidebox pages and Support. No fr/de/es copies yet (a later
 task; until then they carry no hreflang). The other old URLs map to existing pages here (duplicates, screenshots, large
 videos, similar photos, iCloud, camera roll, calculator, best-apps comparison, about, support, privacy, terms, home).
+
+## 2026-12-04 — six new pages: three guides, one comparison, two calculators
+
+Owner: "Let's have some good pages or tools or guides". Topics were picked from a research pass the same day (Google
+autocomplete strings, who ranks now and what those pages lack; evidence of demand, not volume): the WhatsApp guide (ranking
+pages still say "Save to Camera Roll"), the Cleanup alternative (searchers ask "legit", "cost", "cancel"), iCloud storage
+from photos (nobody covers the iOS 27 shared-album change), "delete from iPhone but not iCloud", and two calculators.
+
+- `guides/delete-whatsapp-photos-iphone.html`, `guides/free-up-icloud-storage-photos.html`,
+  `guides/delete-photos-from-iphone-not-icloud.html`, `compare/cleanup-app-alternative.html`,
+  `tools/iphone-video-size-calculator.html` (+ `assets/video-size-calculator.js`),
+  `tools/how-many-photos-iphone-storage.html` (+ `assets/photo-capacity-calculator.js`). Campaign tags in `TAG_OVERRIDES`.
+- **Where the calculator figures come from:** Apple's own text in Settings → Camera (Record Video, Record Slo-mo, Formats)
+  as shipped in iOS 27.2, read on 4 December 2026 from the iOS 27.2 runtime's `CameraSettings.bundle` strings. Three sets
+  per setting: High Efficiency with HDR Video on (what a current iPhone shows), High Efficiency without HDR, Most Compatible.
+  Which set is which is read from Apple's key names (`_HEVC_DOLBY_`, `_HEVC_`, plain) plus one device reading on iOS 27.1;
+  the pages say the reader's own Settings screen is the final word. Re-read the strings after each major iOS release and
+  update both pages and the two TOOL blocks in `llms-full.txt` together. The 12GB to 24GB system figure is the footnote on
+  apple.com's iPhone specifications pages; re-check it each September.
+- Competitor cells on the Cleanup page come from its US App Store page and the iTunes lookup on 4 December 2026; no prices.
+- Quotes from Apple Support and WhatsApp's Help Center were read on the live pages that day. Stated without a primary
+  source, worded plainly: deleting a photo in Photos leaves WhatsApp's chat copy; deleting an app does not cancel its
+  subscription; the album WhatsApp saves into is named WhatsApp (the app matches album titles containing "whatsapp").
+- Fixed on the way: `guides/storage-full-after-deleting-photos-iphone.html` said a deletion frees iCloud space "once the
+  items leave Recently Deleted"; Apple says items in Recently Deleted don't count towards iCloud storage (108922).
+- The home page has a Calculators block (`#tools`) after Compare; the footer About list links all three tools.
+- English only. No fr/de/es copies yet, so the six pages carry no hreflang (same state as the four guides of 3 December).
+- Not done, listed in `topics.md`: Slidebox and Clever Cleaner facts on the older comparison pages are out of date.

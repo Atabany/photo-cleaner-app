@@ -24,15 +24,23 @@ Status: `todo` | `done (date, path)`. Existing pages are listed as done.
 - done (2026-11-04, guides/mass-delete-photos-iphone.html) — how to mass delete photos on iPhone (select many fast)
 - done (2026-10-12, guides/recently-deleted-photos-iphone.html) — how to empty Recently Deleted on iPhone (and recover photos)
 - done (2026-11-09, guides/delete-burst-photos-iphone.html) — how to delete burst photos on iPhone
-- todo — how to delete WhatsApp photos from iPhone gallery → guides/delete-whatsapp-photos-iphone.html
+- done (2026-12-04, guides/delete-whatsapp-photos-iphone.html) — how to delete WhatsApp photos from iPhone and stop WhatsApp saving new ones
 - done (2026-12-03, guides/live-photos-storage-iphone.html) — Live Photos taking up space: turn off, convert or delete (ported from swipeanddelete.app)
 - done (2026-12-03, guides/organize-photos-iphone.html) — how to organize photos on iPhone (albums, folders, favorites; ported from swipeanddelete.app)
 - todo — "Other" / System Data vs Photos in iPhone storage explained → guides/iphone-storage-photos-explained.html
 - todo — best free photo cleaner app for iPhone (no ads, on-device) → compare/free-photo-cleaner-iphone.html
-- todo — Cleanup app alternative → compare/cleanup-app-alternative.html
+- done (2026-12-04, compare/cleanup-app-alternative.html) — Cleanup app alternative (is it legit, how it charges, how to cancel)
 - todo — how to clean up iPad photos → guides/clean-up-ipad-photos.html
 - todo — how to free up space before an iOS update → guides/free-space-for-ios-update.html
 - done (2026-12-03, guides/storage-full-after-deleting-photos-iphone.html) — iPhone storage still full after deleting photos (ported from swipeanddelete.app)
 - done (2026-12-03, guides/limited-photo-access-iphone.html) — Limited Photo Access on iPhone: what a cleanup app can see (ported from swipeanddelete.app)
-- todo — free up iCloud storage from photos (iCloud full, not the iPhone; distinct from the device-storage guides) → guides/free-up-icloud-storage-photos.html
+- done (2026-12-04, guides/free-up-icloud-storage-photos.html) — free up iCloud storage from photos (iCloud full, not the iPhone)
 - todo — back up iPhone photos to a computer or drive before a big cleanup (the guides keep saying "keep a separate copy"; none shows how) → guides/back-up-iphone-photos-before-deleting.html
+- done (2026-12-04, guides/delete-photos-from-iphone-not-icloud.html) — delete photos from iPhone but not iCloud (and the reverse)
+- done (2026-12-04, tools/iphone-video-size-calculator.html) (tool page) — iPhone video size per minute, Apple's figures from Settings → Camera on iOS 27.2
+- done (2026-12-04, tools/how-many-photos-iphone-storage.html) (tool page) — how many photos a 64GB to 2TB iPhone holds
+- todo — are iPhone cleaner apps safe / worth it / necessary (autocomplete 2026-12-04: "are iphone cleaner apps safe", "worth it", "necessary"; page one is vendors) → guides/are-iphone-cleaner-apps-safe.html
+- todo — Optimize iPhone Storage explained (autocomplete: "optimize iphone storage meaning", "or keep originals", "not working") → guides/optimize-iphone-storage-explained.html
+- todo — delete Telegram photos from the iPhone gallery (sibling of the WhatsApp guide; autocomplete: "how to delete telegram photos on iphone") → guides/delete-telegram-photos-iphone.html
+- todo (existing page) — add an "Is Swipewipe free?" FAQ to compare/swipewipe-alternative.html (autocomplete: "is swipewipe free / safe / legit")
+- todo (existing pages, quarterly re-check) — Slidebox is available again on the US App Store and lists a Lifetime purchase; Clever Cleaner now lists a weekly plan and a lifetime purchase (research 2026-12-04): update compare/slidebox-alternative.html, best-photo-cleaner-apps-iphone.html and photo-cleaner-apps-one-time-purchase.html after re-reading each listing

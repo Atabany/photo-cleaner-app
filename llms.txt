@@ -30,6 +30,9 @@ Other App Store apps also use the name "Photo Cleaner". Everything on this site 
 - [iPhone storage still full after deleting photos](https://getphotocleaner.com/guides/storage-full-after-deleting-photos-iphone.html): Seven checks: device vs iCloud storage, Recently Deleted, photos not really deleted, Optimize iPhone Storage, chat app copies, other categories, and a storage screen that has not refreshed.
 - [Limited photo access on iPhone](https://getphotocleaner.com/guides/limited-photo-access-iphone.html): With Limited Access an app sees only the photos you picked; why photos are missing in a cleanup app, how to change the selection in Settings, and how Photo Cleaner shows and handles it.
 - [Organize photos on iPhone](https://getphotocleaner.com/guides/organize-photos-iphone.html): Albums, folders, pinned collections and Favorites without making copies; the difference between Remove from Album, Delete Album and deleting a photo. iOS 17 to 27.
+- [Delete WhatsApp photos on iPhone](https://getphotocleaner.com/guides/delete-whatsapp-photos-iphone.html): Stop WhatsApp saving photos to an iPhone (Settings → Chats → Save to Photos, or Never for one chat), delete the copies already saved in the WhatsApp album in Photos, and clear WhatsApp's own copies with Manage storage.
+- [Free up iCloud storage from photos](https://getphotocleaner.com/guides/free-up-icloud-storage-photos.html): What uses iCloud storage, what a full iCloud stops, why deleting applies on every device, that Recently Deleted items don't count towards iCloud storage, the iOS 27 change that shared albums count towards the owner's storage, and what to remove first.
+- [Delete photos from iPhone but not iCloud](https://getphotocleaner.com/guides/delete-photos-from-iphone-not-icloud.html): With iCloud Photos on a deletion syncs everywhere; the options that work are Optimize iPhone Storage, copying elsewhere first, turning off Sync this iPhone, the reverse case (keep on iPhone, remove from iCloud), and deleting clutter.
 
 ## Comparisons
 
@@ -37,6 +40,7 @@ Other App Store apps also use the name "Photo Cleaner". Everything on this site 
 - [Photo cleaner apps with a one-time purchase](https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html): Which iPhone photo cleaners sell a lifetime purchase instead of a subscription (Photo Cleaner, Clever Cleaner; Cleanup mentions one), checked on the App Store 8 November 2026, with the Trash Bin safety model and a lifetime-vs-subscription FAQ.
 - [Swipewipe alternative](https://getphotocleaner.com/compare/swipewipe-alternative.html): Like swiping to clean photos? Photo Cleaner adds duplicate grouping, blur detection and largest-files sorting, all on-device. A fair comparison.
 - [Slidebox alternative](https://getphotocleaner.com/compare/slidebox-alternative.html): Slidebox is great for sorting albums. Photo Cleaner focuses on clearing space: duplicates, blurry shots and large videos, on-device. Fair comparison.
+- [Cleanup app alternative](https://getphotocleaner.com/compare/cleanup-app-alternative.html): What Cleanup: Phone Storage Cleaner is, how it charges (weekly and yearly subscriptions, no one-time purchase listed), what its privacy label lists, how to cancel or ask Apple for a refund, and how Photo Cleaner and Apple Photos compare (US App Store, read 4 December 2026).
 
 ## Optional
 
@@ -44,9 +48,11 @@ Other App Store apps also use the name "Photo Cleaner". Everything on this site 
 - [Terms of Use](https://getphotocleaner.com/terms.html): Photo Cleaner terms of use: Apple's standard EULA, how Photo Cleaner Pro subscriptions work and how to cancel.
 - [Full text fact sheet](https://getphotocleaner.com/llms-full.txt): Plain-text facts and condensed guide content.
 
-## Author and local tool
+## Author and local tools
 - [About the developer](https://getphotocleaner.com/about.html)
 - [Photo storage calculator](https://getphotocleaner.com/tools/storage-calculator.html): counts × assumed MB per item, divided by 1,000 for decimal GB. No scan or upload; estimates file bytes, not recoverable local storage.
+- [iPhone video size calculator](https://getphotocleaner.com/tools/iphone-video-size-calculator.html): Apple's per-minute iPhone video sizes for every Record Video, Slo-mo and ProRes setting (as shown in Settings → Camera on iOS 27.2), with a calculator for recording size and the minutes that fit in free space.
+- [How many photos can an iPhone hold?](https://getphotocleaner.com/tools/how-many-photos-iphone-storage.html): Photos that fit on a 64GB to 2TB iPhone at each photo setting, from Apple's per-photo sizes and the 12GB to 24GB Apple says a standard configuration uses, with a calculator.
 
 ## Other languages
 The home page, every guide, every comparison, the storage calculator, About and Support are also available in French, German and Spanish at the same paths under /fr/, /de/ and /es/. The facts are identical to the English pages.

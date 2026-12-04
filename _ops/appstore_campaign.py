@@ -18,6 +18,13 @@ TAG_OVERRIDES = {
     "press": "web-press",  # press kit (2026-11-08)
     "compare/photo-cleaner-apps-one-time-purchase": "web-c-onetime",  # (2026-11-08)
     "guides/storage-full-after-deleting-photos-iphone": "web-g-storage-still-full",  # default would be cut at 40 chars (2026-12-03)
+    # 2026-12-04 batch: short tags (App Analytics shows them as typed)
+    "guides/delete-whatsapp-photos-iphone": "web-g-whatsapp-photos",
+    "guides/free-up-icloud-storage-photos": "web-g-icloud-storage-photos",
+    "guides/delete-photos-from-iphone-not-icloud": "web-g-iphone-not-icloud",
+    "compare/cleanup-app-alternative": "web-c-cleanup-alternative",
+    "tools/iphone-video-size-calculator": "web-tool-video-size",
+    "tools/how-many-photos-iphone-storage": "web-tool-photo-capacity",
 }
 
 
