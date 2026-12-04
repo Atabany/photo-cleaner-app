@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How Many Photos Can an iPhone Hold? 128GB to 2TB</title>
+<meta name="description" content="A 128GB iPhone holds about 34,600 to 38,600 photos at 24 MP, a 256GB iPhone about 77,300 to 81,300. Every capacity and format, plus a calculator.">
+<link rel="canonical" href="https://getphotocleaner.com/tools/how-many-photos-iphone-storage.html">
+<!-- hreflang -->
+<!-- /hreflang -->
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6746700862">
+<meta name="author" content="Mohamed Elatabany">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Photo Cleaner">
+<meta property="og:title" content="How Many Photos Can an iPhone Hold? 128GB to 2TB">
+<meta property="og:description" content="A 128GB iPhone holds about 34,600 to 38,600 photos at 24 MP, a 256GB iPhone about 77,300 to 81,300. Every capacity and format, plus a calculator.">
+<meta property="og:url" content="https://getphotocleaner.com/tools/how-many-photos-iphone-storage.html">
+<meta property="og:image" content="https://getphotocleaner.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Photo Cleaner app icon next to a storage-freed ring">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Many Photos Can an iPhone Hold? 128GB to 2TB">
+<meta name="twitter:description" content="A 128GB iPhone holds about 34,600 to 38,600 photos at 24 MP, a 256GB iPhone about 77,300 to 81,300. Every capacity and format, plus a calculator.">
+<meta name="twitter:image" content="https://getphotocleaner.com/assets/og.png">
+<!-- chrome:head -->
+<meta name="theme-color" content="#0B1024">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css?v=7">
+<!-- /chrome:head -->
+<style>
+.article .calc { border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--card); padding: 1.15rem; margin: 1.6rem 0 2rem; }
+.calc fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.calc legend { font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; line-height: 1.2; color: var(--text); padding: 0; margin: 0 0 .9rem; }
+.calc-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: .9rem; align-items: end; }
+.calc label { display: grid; align-content: end; gap: .35rem; min-width: 0; font-size: .95rem; font-weight: 600; color: var(--text); }
+.calc label small { font-weight: 400; font-size: .85rem; color: var(--muted); }
+.article .calc select, .article .calc input {
+  box-sizing: border-box; width: 100%; min-width: 0; min-height: 48px; padding: .55rem .8rem;
+  font: inherit; font-size: 1rem; font-weight: 400; color: var(--text);
+  background-color: #11152E; border: 1px solid var(--line-2); border-radius: 12px;
+}
+.article .calc select {
+  -webkit-appearance: none; appearance: none; padding-right: 2.4rem; text-overflow: ellipsis;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right .9rem center; background-size: 12px 8px;
+}
+.article .calc select:disabled { color: var(--muted); opacity: 1; }
+.calc-out { display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; margin-top: 1.1rem; }
+.calc-res { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card-2); padding: 1rem 1.1rem; min-width: 0; }
+.calc-res .k { margin: 0; font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.calc-res .v { display: block; margin: .25rem 0 .3rem; font-family: var(--font-display); font-weight: 800; font-size: clamp(1.75rem, 8vw, 2.5rem); line-height: 1.12; color: var(--text); }
+.calc-res .n { margin: 0; font-size: .92rem; line-height: 1.5; color: var(--muted); }
+.calc-foot { margin: .9rem 0 0; font-size: .88rem; line-height: 1.5; color: var(--muted); }
+.article table.fitw { min-width: 0; }
+.article table.fitw tbody th { white-space: normal; }
+.article table.scroll { min-width: 600px; }
+.tnote { margin: 1rem 0 -.5rem; font-size: .88rem; line-height: 1.5; color: var(--muted); }
+@media (max-width: 520px) {
+  .article table.fitw { font-size: .86rem; }
+  .article table.fitw th, .article table.fitw td { padding: .6rem .5rem; }
+  .article table.fitw caption { padding: .6rem .5rem; }
+}
+.article td.num, .article th.num { white-space: nowrap; }
+.article td.dash { color: var(--muted); font-size: .86rem; }
+.source-line { font-size: .9rem; color: var(--muted); }
+@media (min-width: 600px) {
+  .article .calc { padding: 1.5rem; }
+  .calc-grid.two, .calc-out.two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .calc-grid .wide { grid-column: 1 / -1; }
+}
+</style>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "name": "How Many Photos Can an iPhone Hold? 128GB to 2TB",
+   "url": "https://getphotocleaner.com/tools/how-many-photos-iphone-storage.html",
+   "description": "A 128GB iPhone holds about 34,600 to 38,600 photos at 24 MP, a 256GB iPhone about 77,300 to 81,300. Every capacity and format, plus a calculator.",
+   "author": {
+    "@type": "Person",
+    "name": "Mohamed Elatabany",
+    "url": "https://getphotocleaner.com/about.html"
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Mohamed Elatabany",
+    "url": "https://getphotocleaner.com/about.html"
+   },
+   "datePublished": "2026-12-04",
+   "dateModified": "2026-12-04",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Photo Cleaner",
+    "url": "https://getphotocleaner.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://getphotocleaner.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Photo capacity calculator",
+     "item": "https://getphotocleaner.com/tools/how-many-photos-iphone-storage.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many photos can a 128GB iPhone hold?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "About 34,600 to 38,600 photos at the default 24 MP (about 3 MB each), if photos were the only thing you added. At 12 MP it is about 52,000 to 58,000, and at 48 MP about 20,800 to 23,200."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many photos can a 256GB iPhone hold?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "About 77,300 to 81,300 photos at 24 MP, about 116,000 to 122,000 at 12 MP and about 46,400 to 48,800 at 48 MP, using Apple's approximate file sizes and the 12GB to 24GB it says a standard configuration uses."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much storage do 10,000 photos take on an iPhone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "About 30 GB at 24 MP, 20 GB at 12 MP and 50 GB at 48 MP in High Efficiency, going by Apple's approximate sizes of 3 MB, 2 MB and 5 MB a photo. In Most Compatible (JPEG) at 24 MP it is about 48 GB."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is 128GB enough for photos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For photos alone, usually: a 128GB iPhone has room for roughly 34,600 to 38,600 of them at 24 MP. Video is what fills an iPhone. By Apple's figures an hour of 4K at 60 fps takes about 26.4 GB."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<!-- chrome:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/app-icon-180.webp" width="32" height="32" alt=""><span>Photo Cleaner</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html#guides">Guides</a></li>
+        <li class="nav-md"><a href="../compare/best-photo-cleaner-apps-iphone.html">Compare</a></li>
+        <li class="nav-lg"><a href="../tools/storage-calculator.html">Storage calculator</a></li>
+        <li class="nav-lg"><a href="../about.html">About</a></li>
+        <li class="nav-md"><a href="../support.html">Support</a></li>
+      </ul>
+    </nav>
+    <a class="store-badge-sm" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-tool-photo-capacity&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
+  </div>
+</header>
+<!-- /chrome:header -->
+<main id="main">
+<div class="wrap narrow">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li aria-current="page">Photo capacity calculator</li></ol></nav>
+<article class="article">
+<h1>How many photos can an iPhone hold?</h1>
+<p class="updated">Updated <time datetime="2026-12-04">December 2026</time> · By <a href="../about.html">Mohamed Elatabany</a></p>
+<p class="lead">A 128GB iPhone has room for about 34,600 to 38,600 photos at 24 MP, the default on recent iPhones, and a 256GB iPhone for about 77,300 to 81,300, if photos were the only thing you added. That uses Apple's own figures: about 3 MB for a 24 MP photo, and approximately 12GB to 24GB taken by iOS and Apple's apps. Choose your capacity and photo setting below for your own number.</p>
+
+<form class="calc" id="pc-form" novalidate>
+<fieldset>
+<legend>How many photos fit on my iPhone?</legend>
+<div class="calc-grid two">
+<label for="pc-capacity">iPhone capacity
+<select id="pc-capacity">
+<option value="64">64 GB</option>
+<option value="128" selected>128 GB</option>
+<option value="256">256 GB</option>
+<option value="512">512 GB</option>
+<option value="1000">1 TB</option>
+<option value="2000">2 TB</option>
+</select></label>
+<label for="pc-other">Space used by apps, videos and other data, in GB <small>Leave 0 for an empty iPhone</small>
+<input id="pc-other" type="number" inputmode="decimal" min="0" max="2000" step="any" value="0"></label>
+<label class="wide" for="pc-format">Photo setting <small>Settings → Camera → Formats</small>
+<select id="pc-format">
+<option value="heif12">High Efficiency (HEIF), 12 MP (2 MB)</option>
+<option value="heif24" selected>High Efficiency (HEIF), 24 MP (3 MB)</option>
+<option value="heif48">High Efficiency (HEIF), 48 MP (5 MB)</option>
+<option value="jpeg12">Most Compatible (JPEG), 12 MP (3 MB)</option>
+<option value="jpeg24">Most Compatible (JPEG), 24 MP (4.8 MB)</option>
+<option value="raw12">ProRAW, 12 MP (25 MB)</option>
+<option value="raw24">ProRAW, 24 MP (35 MB)</option>
+<option value="raw48">ProRAW, 48 MP (75 MB)</option>
+<option value="rawxl12">ProRAW JPEG-XL Lossless, 12 MP (18 MB)</option>
+<option value="rawxl48">ProRAW JPEG-XL Lossless, 48 MP (46 MB)</option>
+<option value="rawxy12">ProRAW JPEG-XL Lossy, 12 MP (11 MB)</option>
+<option value="rawxy48">ProRAW JPEG-XL Lossy, 48 MP (20 MB)</option>
+</select></label>
+</div>
+<div class="calc-out" role="status" aria-live="polite">
+<div class="calc-res"><p class="k">Room for about</p><strong class="v" id="pc-count">34,600 to 38,600 photos</strong><p class="n" id="pc-note">128 GB, less the 12 to 24 GB Apple says iOS and its apps use, at about 3 MB a photo.</p></div>
+</div>
+<p class="calc-foot">Runs in your browser. Nothing you enter is sent or stored. It is a ceiling worked out from Apple's approximate file sizes, not a measurement of your library.</p>
+<noscript><p class="calc-foot">The calculator needs JavaScript. Every figure it uses is in the tables below.</p></noscript>
+</fieldset>
+</form>
+
+<h2>How many photos does each iPhone capacity hold?</h2>
+<p>Each cell is a range, because Apple gives a range for the space the system takes. The low end leaves 24 GB for iOS and Apple's apps, the high end 12 GB, and the rest is filled with photos of one size.</p>
+<p class="tnote">Photos that fit if nothing else is added, rounded down. Per-photo sizes are Apple's figures as shown in Settings → Camera on iOS 27.2, read on 4 December 2026. Scroll the table sideways for the other formats.</p>
+<div class="table-wrap"><table class="scroll">
+<caption class="sr-only">Photos that fit on each iPhone capacity by photo setting, if nothing else is added, rounded down.</caption>
+<thead><tr><th scope="col">Capacity</th><th scope="col">HEIF, 24 MP<br><small>3 MB each</small></th><th scope="col">HEIF, 12 MP<br><small>2 MB each</small></th><th scope="col">HEIF, 48 MP<br><small>5 MB each</small></th><th scope="col">JPEG, 24 MP<br><small>4.8 MB each</small></th><th scope="col">ProRAW, 48 MP<br><small>75 MB each</small></th></tr></thead>
+<tbody>
+<tr><th scope="row">64 GB</th><td class="num">13,300 to 17,300</td><td class="num">20,000 to 26,000</td><td class="num">8,000 to 10,400</td><td class="num">8,300 to 10,800</td><td class="num">530 to 690</td></tr>
+<tr><th scope="row">128 GB</th><td class="num">34,600 to 38,600</td><td class="num">52,000 to 58,000</td><td class="num">20,800 to 23,200</td><td class="num">21,600 to 24,100</td><td class="num">1,300 to 1,500</td></tr>
+<tr><th scope="row">256 GB</th><td class="num">77,300 to 81,300</td><td class="num">116,000 to 122,000</td><td class="num">46,400 to 48,800</td><td class="num">48,300 to 50,800</td><td class="num">3,000 to 3,200</td></tr>
+<tr><th scope="row">512 GB</th><td class="num">162,600 to 166,600</td><td class="num">244,000 to 250,000</td><td class="num">97,600 to 100,000</td><td class="num">101,600 to 104,100</td><td class="num">6,500 to 6,600</td></tr>
+<tr><th scope="row">1 TB</th><td class="num">325,300 to 329,300</td><td class="num">488,000 to 494,000</td><td class="num">195,200 to 197,600</td><td class="num">203,300 to 205,800</td><td class="num">13,000 to 13,100</td></tr>
+<tr><th scope="row">2 TB</th><td class="num">658,600 to 662,600</td><td class="num">988,000 to 994,000</td><td class="num">395,200 to 397,600</td><td class="num">411,600 to 414,100</td><td class="num">26,300 to 26,500</td></tr>
+</tbody></table></div>
+<p>Apple no longer sells a 64GB iPhone, and its 12GB to 24GB figure describes a current iPhone on iOS 27, so read the 64 GB row as a guide for an older phone. A capacity of 1 TB is counted as 1,000 GB.</p>
+
+<h2>How big is one iPhone photo?</h2>
+<p>The iPhone states it under <span class="path">Settings → Camera → Formats</span>. With <span class="path">Photo Mode</span> set to 12 MP or 24 MP it says "A photo will be approximately:" and gives the size. Apple's guide says supported models save at 24 MP by default and can be changed to 12 MP; 48 MP needs Resolution Control turned on.</p>
+<div class="table-wrap"><table class="fitw">
+<caption>Approximate size of one photo. Apple's figures as shown in Settings → Camera on iOS 27.2, read on 4 December 2026.</caption>
+<thead><tr><th scope="col">Photo setting</th><th scope="col">Size of one photo</th><th scope="col">Photos per GB</th></tr></thead>
+<tbody>
+<tr><th scope="row">High Efficiency (HEIF), 12 MP</th><td class="num">2 MB</td><td class="num">500</td></tr>
+<tr><th scope="row">High Efficiency (HEIF), 24 MP</th><td class="num">3 MB</td><td class="num">333</td></tr>
+<tr><th scope="row">High Efficiency (HEIF), 48 MP</th><td class="num">5 MB</td><td class="num">200</td></tr>
+<tr><th scope="row">Most Compatible (JPEG), 12 MP</th><td class="num">3 MB</td><td class="num">333</td></tr>
+<tr><th scope="row">Most Compatible (JPEG), 24 MP</th><td class="num">4.8 MB</td><td class="num">208</td></tr>
+<tr><th scope="row">ProRAW, 12 MP</th><td class="num">25 MB</td><td class="num">40</td></tr>
+<tr><th scope="row">ProRAW, 24 MP</th><td class="num">35 MB</td><td class="num">28</td></tr>
+<tr><th scope="row">ProRAW, 48 MP</th><td class="num">75 MB</td><td class="num">13</td></tr>
+<tr><th scope="row">ProRAW JPEG-XL Lossless, 12 MP</th><td class="num">18 MB</td><td class="num">55</td></tr>
+<tr><th scope="row">ProRAW JPEG-XL Lossless, 48 MP</th><td class="num">46 MB</td><td class="num">21</td></tr>
+<tr><th scope="row">ProRAW JPEG-XL Lossy, 12 MP</th><td class="num">11 MB</td><td class="num">90</td></tr>
+<tr><th scope="row">ProRAW JPEG-XL Lossy, 48 MP</th><td class="num">20 MB</td><td class="num">50</td></tr>
+</tbody></table></div>
+<p>Your iPhone lists only the settings its camera supports. ProRAW and its JPEG-XL options appear on Pro models, and Apple's support page puts a ProRAW file at approximately 25 MB at 12 MP and approximately 75 MB at 48 MP. Screenshots are usually much smaller than camera photos, and a Live Photo is larger than a still because it carries a short video; Apple publishes no size for either, so they are not in the table.</p>
+
+<h2>How much space do 1,000, 10,000 or 50,000 photos take?</h2>
+<p>The same sum the other way round: the number of photos times the size of one.</p>
+<div class="table-wrap"><table class="fitw">
+<caption>Space taken by a number of photos of one size. 1 GB = 1,000 MB.</caption>
+<thead><tr><th scope="col">Photo setting</th><th scope="col">1,000 photos</th><th scope="col">10,000 photos</th><th scope="col">50,000 photos</th></tr></thead>
+<tbody>
+<tr><th scope="row">High Efficiency (HEIF), 12 MP</th><td class="num">2 GB</td><td class="num">20 GB</td><td class="num">100 GB</td></tr>
+<tr><th scope="row">High Efficiency (HEIF), 24 MP</th><td class="num">3 GB</td><td class="num">30 GB</td><td class="num">150 GB</td></tr>
+<tr><th scope="row">High Efficiency (HEIF), 48 MP</th><td class="num">5 GB</td><td class="num">50 GB</td><td class="num">250 GB</td></tr>
+<tr><th scope="row">Most Compatible (JPEG), 12 MP</th><td class="num">3 GB</td><td class="num">30 GB</td><td class="num">150 GB</td></tr>
+<tr><th scope="row">Most Compatible (JPEG), 24 MP</th><td class="num">4.8 GB</td><td class="num">48 GB</td><td class="num">240 GB</td></tr>
+<tr><th scope="row">ProRAW, 12 MP</th><td class="num">25 GB</td><td class="num">250 GB</td><td class="num">1,250 GB</td></tr>
+<tr><th scope="row">ProRAW, 48 MP</th><td class="num">75 GB</td><td class="num">750 GB</td><td class="num">3,750 GB</td></tr>
+</tbody></table></div>
+
+<h2>How is the number worked out?</h2>
+<ol class="steps">
+<li><strong>Start from the capacity.</strong> Storage is counted in decimal units, 1 GB being 1,000 MB, so 128 GB is 128,000 MB.</li>
+<li><strong>Take off the system.</strong> Apple's iPhone specifications say: "Available space is less and varies due to many factors. A standard configuration uses approximately 12GB to 24GB of space, including iOS 27 with its latest features and Apple apps that can be deleted." (apple.com, read on 4 December 2026.) That leaves about 104 to 116 GB on a 128GB iPhone.</li>
+<li><strong>Take off your own data.</strong> Apps, videos, messages and music, if you entered a figure for them.</li>
+<li><strong>Divide by the size of one photo.</strong> 104,000 MB ÷ 3 MB is about 34,600 photos and 116,000 MB ÷ 3 MB about 38,600, rounded down to the hundred.</li>
+</ol>
+<p>The same footnote says Apple Intelligence on-device models use approximately 7GB. It does not say whether that sits inside the 12GB to 24GB, so if you use Apple Intelligence and want the cautious number, add 7 to the box for other data.</p>
+
+<h2>Why will my iPhone hold fewer than this?</h2>
+<p>Because no iPhone holds only photos. The table is a ceiling, and real libraries fall under it for ordinary reasons:</p>
+<ul>
+<li><strong>Videos.</strong> By Apple's figures one minute of 4K at 30 fps takes about 190 MB, the space of about 63 photos at 24 MP. The <a href="iphone-video-size-calculator.html">iPhone video size calculator</a> has every setting.</li>
+<li><strong>Live Photos and bursts.</strong> A Live Photo stores a short video with the still, and a burst stores every frame. See <a href="../guides/live-photos-storage-iphone.html">Live Photos taking up space</a>.</li>
+<li><strong>Everything else on the phone.</strong> Apps, messages with their attachments, downloads and music share the same storage.</li>
+<li><strong>Photos you would not miss.</strong> Duplicates, near-identical shots and old screenshots take room without adding anything.</li>
+</ul>
+<p>One thing works in the other direction. With iCloud Photos and Optimize Storage on, Apple says "your device keeps space-saving versions of your photos and videos" while the originals stay in iCloud, so a library larger than the phone can still be browsed on it. The originals then count against your iCloud storage instead. More in <a href="../guides/iphone-storage-full-icloud-photos.html">iPhone storage full with iCloud Photos</a>.</p>
+
+<h2>How do I check my own numbers?</h2>
+<ol class="steps">
+<li>Open <span class="path">Settings → General → iPhone Storage</span>. The bar at the top shows what is used, and Photos has its own line in the list.</li>
+<li>Open <span class="path">Settings → Camera → Formats</span> to see whether you shoot in High Efficiency or Most Compatible, and at 12 MP or 24 MP.</li>
+<li>For one photo, open it in Photos and swipe up: the panel shows its resolution and file size.</li>
+</ol>
+
+<h2>Running out of room?</h2>
+<p>Start with what you would not miss. Apple's Photos app has a Duplicates collection for exact copies, covered in <a href="../guides/delete-duplicate-photos-iphone.html">delete duplicate photos on iPhone</a>; look-alike shots from the same moment need a different approach, in <a href="../guides/delete-similar-photos-iphone.html">delete similar photos on iPhone</a>. The full checklist is <a href="../guides/free-up-iphone-storage-photos.html">free up iPhone storage from Photos</a>, and for a library of mixed sizes the <a href="storage-calculator.html">photo storage calculator</a> adds up your own figures.</p>
+
+<h2>FAQ</h2>
+<h3>How many photos can a 128GB iPhone hold?</h3>
+<p>About 34,600 to 38,600 photos at the default 24 MP (about 3 MB each), if photos were the only thing you added. At 12 MP it is about 52,000 to 58,000, and at 48 MP about 20,800 to 23,200.</p>
+<h3>How many photos can a 256GB iPhone hold?</h3>
+<p>About 77,300 to 81,300 photos at 24 MP, about 116,000 to 122,000 at 12 MP and about 46,400 to 48,800 at 48 MP, using Apple's approximate file sizes and the 12GB to 24GB it says a standard configuration uses.</p>
+<h3>How much storage do 10,000 photos take on an iPhone?</h3>
+<p>About 30 GB at 24 MP, 20 GB at 12 MP and 50 GB at 48 MP in High Efficiency, going by Apple's approximate sizes of 3 MB, 2 MB and 5 MB a photo. In Most Compatible (JPEG) at 24 MP it is about 48 GB.</p>
+<h3>Is 128GB enough for photos?</h3>
+<p>For photos alone, usually: a 128GB iPhone has room for roughly 34,600 to 38,600 of them at 24 MP. Video is what fills an iPhone. By Apple's figures an hour of 4K at 60 fps takes about 26.4 GB.</p>
+
+<h2>Sources and corrections</h2>
+<p class="source-line">Photo sizes: Apple's text in Settings → Camera → Formats on iOS 27.2, read on 4 December 2026. System space and capacity: the footnotes of Apple's <a href="https://www.apple.com/iphone-18-pro/specs/">iPhone 18 Pro technical specifications</a>, read on 4 December 2026. Settings: Apple's iPhone User Guide, <a href="https://support.apple.com/guide/iphone/change-advanced-camera-settings-iphb362b394e/ios">Change advanced camera settings</a>; <a href="https://support.apple.com/en-us/119916">About Apple ProRAW</a>; <a href="https://support.apple.com/en-us/108782">Set up and use iCloud Photos</a>. Found a figure that differs on your iPhone? <a href="../support.html">Tell us</a>, with your model and iOS version.</p>
+</article>
+
+<aside class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h">Make room without losing the good ones</h2>
+  <p>Photo Cleaner groups duplicate and similar shots and marks the best one, so you keep one photo of each moment and review the rest. Swipe left to delete, right to keep; nothing is removed until you confirm it in the Trash Bin. Free to download, with 100 deletions free, one time.</p>
+  <a class="store-cta" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-tool-photo-capacity&amp;mt=8" aria-label="Download Photo Cleaner on the App Store"><img class="store-icon" src="../assets/apple-touch-icon.png" width="56" height="56" alt="Photo Cleaner app icon"><img class="store-badge" src="../assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
+</aside>
+</div>
+</main>
+<!-- chrome:footer -->
+<div class="sticky-cta">
+  <img class="sticky-icon" src="../assets/app-icon-180.webp" width="40" height="40" alt="">
+  <p class="sticky-text"><strong>Photo Cleaner</strong><span>Free on the App Store</span></p>
+  <a class="sticky-badge" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-tool-photo-capacity&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download Photo Cleaner on the App Store"></a>
+  <button class="sticky-close" type="button" aria-label="Hide the download bar" hidden><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 3.5l9 9m0-9l-9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html"><img src="../assets/app-icon-180.webp" width="32" height="32" alt="" loading="lazy" decoding="async"><span>Photo Cleaner</span></a>
+        <p class="muted small">Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862). Swipe to clean your iPhone photo library: on-device, no account, no uploads.</p>
+        <a class="store-badge-sm" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-tool-photo-capacity&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store" loading="lazy" decoding="async"></a>
+      </div>
+      <nav class="footer-guides" aria-label="Guides">
+        <h2>Guides</h2>
+        <ul>
+          <li><a href="../guides/delete-duplicate-photos-iphone.html">Delete duplicate photos on iPhone</a></li>
+          <li><a href="../guides/free-up-iphone-storage-photos.html">Free up iPhone storage from Photos</a></li>
+          <li><a href="../guides/clean-up-camera-roll-fast.html">Clean up your camera roll fast</a></li>
+          <li><a href="../guides/delete-blurry-photos-iphone.html">Delete blurry photos on iPhone</a></li>
+          <li><a href="../guides/delete-screenshots-iphone.html">Delete screenshots on iPhone</a></li>
+          <li><a href="../guides/find-large-videos-iphone.html">Find large videos on iPhone</a></li>
+          <li><a href="../guides/iphone-storage-full-icloud-photos.html">iPhone storage full with iCloud Photos</a></li>
+          <li><a href="../guides/recently-deleted-photos-iphone.html">Empty or recover Recently Deleted</a></li>
+          <li><a href="../guides/mass-delete-photos-iphone.html">Mass delete photos on iPhone</a></li>
+          <li><a href="../guides/delete-burst-photos-iphone.html">Delete burst photos on iPhone</a></li>
+          <li><a href="../guides/delete-similar-photos-iphone.html">Delete similar photos on iPhone</a></li>
+          <li><a href="../guides/live-photos-storage-iphone.html">Live Photos taking up space</a></li>
+          <li><a href="../guides/storage-full-after-deleting-photos-iphone.html">Storage still full after deleting</a></li>
+          <li><a href="../guides/limited-photo-access-iphone.html">Limited photo access on iPhone</a></li>
+          <li><a href="../guides/organize-photos-iphone.html">Organize photos on iPhone</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Comparisons">
+        <h2>Compare</h2>
+        <ul>
+          <li><a href="../compare/best-photo-cleaner-apps-iphone.html">Best photo cleaner apps (2026)</a></li>
+          <li><a href="../compare/photo-cleaner-apps-one-time-purchase.html">Apps with a one-time purchase</a></li>
+          <li><a href="../compare/swipewipe-alternative.html">Swipewipe alternative</a></li>
+          <li><a href="../compare/slidebox-alternative.html">Slidebox alternative</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="About">
+        <h2>About</h2>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About the developer</a></li>
+          <li><a href="../tools/storage-calculator.html">Storage calculator</a></li>
+          <li><a href="../press.html">Press kit</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="langs"><a href="../tools/how-many-photos-iphone-storage.html" lang="en" hreflang="en" aria-current="true">English</a> · <a href="../fr/index.html" lang="fr" hreflang="fr">Français</a> · <a href="../de/index.html" lang="de" hreflang="de">Deutsch</a> · <a href="../es/index.html" lang="es" hreflang="es">Español</a></p>
+    <p class="legal">© 2026 Mohamed Elatabany. Photo Cleaner is not affiliated with Apple Inc. iPhone, iPad, iCloud and App Store are trademarks of Apple Inc. Other product names belong to their respective owners.</p>
+  </div>
+</footer>
+<script src="../assets/main.js?v=6" defer></script>
+<!-- /chrome:footer -->
+<script src="../assets/photo-capacity-calculator.js" defer></script>
+</body>
+</html>
