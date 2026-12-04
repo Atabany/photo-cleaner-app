@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to Free Up iCloud Storage from Photos (iOS 27)</title>
+<meta name="description" content="iCloud storage full? See what Photos uses, what deleting does on every device, the iOS 27 shared album change, and which photos and videos to remove first.">
+<link rel="canonical" href="https://getphotocleaner.com/guides/free-up-icloud-storage-photos.html">
+<!-- hreflang -->
+<!-- /hreflang -->
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6746700862">
+<meta name="author" content="Mohamed Elatabany">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Photo Cleaner">
+<meta property="og:title" content="How to Free Up iCloud Storage from Photos (iOS 27)">
+<meta property="og:description" content="iCloud storage full? See what Photos uses, what deleting does on every device, the iOS 27 shared album change, and which photos and videos to remove first.">
+<meta property="og:url" content="https://getphotocleaner.com/guides/free-up-icloud-storage-photos.html">
+<meta property="og:image" content="https://getphotocleaner.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Photo Cleaner app icon next to a storage-freed ring">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Free Up iCloud Storage from Photos (iOS 27)">
+<meta name="twitter:description" content="iCloud storage full? See what Photos uses, what deleting does on every device, the iOS 27 shared album change, and which photos and videos to remove first.">
+<meta name="twitter:image" content="https://getphotocleaner.com/assets/og.png">
+<!-- chrome:head -->
+<meta name="theme-color" content="#0B1024">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css?v=7">
+<!-- /chrome:head -->
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "How to free up iCloud storage from photos",
+   "description": "iCloud storage full? See what Photos uses, what deleting does on every device, the iOS 27 shared album change, and which photos and videos to remove first.",
+   "author": {
+    "@type": "Person",
+    "name": "Mohamed Elatabany",
+    "url": "https://getphotocleaner.com/about.html"
+   },
+   "publisher": {
+    "@type": "Person",
+    "name": "Mohamed Elatabany",
+    "url": "https://getphotocleaner.com/about.html"
+   },
+   "datePublished": "2026-12-04",
+   "dateModified": "2026-12-04",
+   "mainEntityOfPage": "https://getphotocleaner.com/guides/free-up-icloud-storage-photos.html",
+   "image": "https://getphotocleaner.com/assets/og.png",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://getphotocleaner.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://getphotocleaner.com/#guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Free up iCloud storage",
+     "item": "https://getphotocleaner.com/guides/free-up-icloud-storage-photos.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why is my iCloud storage still full after deleting photos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "First check that Photos was the large item: backups, Messages and iCloud Drive use the same storage. If iCloud Photos is off, your photos are part of your iCloud Backup instead, and deleting them from the phone does not shrink a backup that was already made. Photos in shared albums you created on iOS 27 count towards your storage too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to my photos if iCloud storage is full?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Apple says new photos and videos won't upload to iCloud Photos and the device won't back up to iCloud. New photos then exist only on the device that took them until there is room again."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I delete photos from iCloud but keep them on my iPhone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not while iCloud Photos is on: a deletion applies to every device on the same Apple Account. To keep photos only on the phone you would have to download the originals and turn off iCloud Photos syncing for that iPhone, which also ends syncing for new photos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does deleting photos in Photo Cleaner free iCloud storage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, with iCloud Photos on. Photos you delete from the app's Trash Bin and confirm in the iOS dialog leave your photo library, and iCloud Photos applies the deletion on your other devices. The app itself never uploads your photos."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+</head>
+<body>
+<!-- chrome:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/app-icon-180.webp" width="32" height="32" alt=""><span>Photo Cleaner</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html#guides">Guides</a></li>
+        <li class="nav-md"><a href="../compare/best-photo-cleaner-apps-iphone.html">Compare</a></li>
+        <li class="nav-lg"><a href="../tools/storage-calculator.html">Storage calculator</a></li>
+        <li class="nav-lg"><a href="../about.html">About</a></li>
+        <li class="nav-md"><a href="../support.html">Support</a></li>
+      </ul>
+    </nav>
+    <a class="store-badge-sm" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-g-icloud-storage-photos&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
+  </div>
+</header>
+<!-- /chrome:header -->
+<main id="main">
+<div class="wrap narrow">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../index.html#guides">Guides</a></li><li aria-current="page">Free up iCloud storage</li></ol></nav>
+<article class="article">
+<h1>How to free up iCloud storage from photos</h1>
+<p class="updated">Updated <time datetime="2026-12-04">December 2026</time> · By <a href="../about.html">Mohamed Elatabany</a></p>
+
+<p class="lead">To free up iCloud storage from photos, delete the photos and videos you no longer need in the Photos app while iCloud Photos is on, starting with the largest videos. The deletion applies on every device signed in to your Apple Account, and Apple says items in Recently Deleted don't count towards your iCloud storage, so there is no 30-day wait for the space. Copy anything you want to keep somewhere else first: iCloud Photos is a sync, not a backup.</p>
+
+<h2>Is it iCloud that is full, or the iPhone?</h2>
+<p>This guide is for the message that <strong>iCloud</strong> storage is full: the free 5 GB or your iCloud+ plan. If the warning is about the iPhone's own storage, the steps are different. Start with <a href="../guides/iphone-storage-full-icloud-photos.html">iPhone storage full with iCloud Photos</a>, which explains the two kinds of storage, or <a href="../guides/storage-full-after-deleting-photos-iphone.html">storage still full after deleting photos</a>.</p>
+
+<h2>How do I see what is using my iCloud storage?</h2>
+<ol class="steps">
+  <li>Open <span class="path">Settings → [your name] → iCloud</span>. The bar at the top shows how much of your plan is used.</li>
+  <li>Tap <span class="ui">Storage</span> (on some versions, <span class="ui">Manage Account Storage</span>) to see how much Photos, Backups, Messages and other apps each use.</li>
+  <li>Go back and tap <span class="ui">Recommended for You</span>, on iOS 17 or later, for Apple's own suggestions of what to remove.</li>
+</ol>
+<p>If Backups or Messages is the large item and Photos is small, deleting photos will not fix it; Apple's page linked below covers the other categories.</p>
+
+<h2>What happens when iCloud storage is full?</h2>
+<p>Apple's wording, from <a href="https://support.apple.com/en-us/108922">Manage your iCloud storage</a>: "If you run out of iCloud storage, your device won't back up to iCloud, new photos and videos won't upload to iCloud Photos, and iCloud Drive and other iCloud apps won't stay up to date across your devices." New photos then exist only on the device that took them, so a full iCloud is worth fixing soon.</p>
+
+<h2>What does deleting a photo from iCloud Photos do?</h2>
+<p>It deletes it everywhere. Apple: "When you delete photos and videos on one device, they're deleted everywhere that you use iCloud Photos" (<a href="https://support.apple.com/en-us/108782">Set up and use iCloud Photos</a>). There is no way to remove a photo from iCloud and keep it on the iPhone while iCloud Photos is on.</p>
+<p>Deleted items go to Recently Deleted for 30 days, and two details matter for iCloud storage:</p>
+<ul>
+  <li><strong>They stop counting straight away.</strong> Apple says "Items in Recently Deleted don't count towards your iCloud storage."</li>
+  <li><strong>Over the limit, there is no safety net.</strong> "If you exceed your iCloud storage limit, your device immediately removes any photos and videos you delete and they won't be available for recovery in your Recently Deleted album."</li>
+</ul>
+<p>So when iCloud is already over its limit, check each selection before you confirm. How the 30 days work on the phone: <a href="../guides/recently-deleted-photos-iphone.html">empty or recover Recently Deleted</a>.</p>
+
+<h2>Do shared albums use iCloud storage?</h2>
+<p>Since iOS 27, yes for the person who created the album. For shared albums created in version 27 or later, Apple says the photos and videos in albums you own "count towards your iCloud storage", and so do the ones participants add. Shared albums created in iOS 26 or earlier are kept in iCloud but "don't count towards your iCloud Storage" (<a href="https://support.apple.com/en-us/148868">Shared Albums limits</a>). Many older guides still say shared albums are free.</p>
+<p>Photos deleted from a shared album are deleted immediately, and deleting the album removes it for everyone, so save what you want to your own library first. An iCloud Shared Photo Library is a different feature: its photos count only towards the storage of the person who created it.</p>
+
+<h2>Which photos and videos free the most iCloud space?</h2>
+<p>iCloud Photos stores every item in its original format at full resolution, so the biggest files on the phone are the biggest in iCloud. Work in this order:</p>
+<ol class="steps">
+  <li><strong>Large videos.</strong> One long 4K video can outweigh hundreds of photos. See <a href="../guides/find-large-videos-iphone.html">find large videos on iPhone</a>.</li>
+  <li><strong>Duplicates.</strong> In Photos, tap <span class="ui">Collections</span>, scroll to <span class="ui">Utilities</span> and open <span class="ui">Duplicates</span> to merge exact copies. Steps: <a href="../guides/delete-duplicate-photos-iphone.html">delete duplicate photos</a>.</li>
+  <li><strong>Screenshots and screen recordings.</strong> Easy to judge quickly, and screen recordings are videos. See <a href="../guides/delete-screenshots-iphone.html">delete screenshots</a>.</li>
+  <li><strong>Live Photos and bursts.</strong> A Live Photo holds a short video beside the still, and a burst holds many frames. See <a href="../guides/live-photos-storage-iphone.html">Live Photos taking up space</a> and <a href="../guides/delete-burst-photos-iphone.html">delete burst photos</a>.</li>
+</ol>
+<p>After each round, compare the Photos figure in <span class="path">Settings → [your name] → iCloud</span> with the one you saw before.</p>
+
+<h2>Does Optimize iPhone Storage free iCloud space?</h2>
+<p>No. <span class="ui">Optimize iPhone Storage</span> (iOS 27 lists it as Optimize Storage under <span class="ui">iPhone Storage</span> in <span class="path">Settings → [your name] → iCloud → Photos</span>) keeps space-saving versions on the phone while the originals stay in iCloud. It saves space on the iPhone and changes nothing in your iCloud total. Neither does <span class="ui">Download and Keep Originals</span>, which only uses more phone space.</p>
+
+<h2>Should I keep a copy before deleting?</h2>
+<p>Yes, for anything you would miss. Apple says of photos in iCloud Photos: "They're not duplicated in your iCloud backup, so keep backup copies of your library." The copy has to live outside iCloud Photos, on a Mac, a PC or a drive. Apple's steps: <a href="https://support.apple.com/en-us/120267">Transfer photos and videos from your iPhone or iPad to your Mac or PC</a> and <a href="https://support.apple.com/en-us/108306">Archive or make copies of the information you store in iCloud</a>.</p>
+
+<h2>When is a bigger iCloud plan the better answer?</h2>
+<p>When you want to keep everything. The free plan is 5 GB, shared with backups, Messages and iCloud Drive. iCloud+ comes with 50 GB, 200 GB, 2 TB, 6 TB or 12 TB (<a href="https://support.apple.com/en-us/108047">Apple</a>). Clean up when the library is full of things you would never look at again; choose a larger plan when it isn't.</p>
+
+<h2>Where does Photo Cleaner fit?</h2>
+<p>Photo Cleaner works on the photo library on your iPhone, so with iCloud Photos on, what you delete through it is deleted from iCloud Photos too. Its Largest Files list puts the biggest videos first, Duplicate Photos and Similar Photos group repeated shots, and there are categories for Screenshots, Live Photos and Bursts. Swipe left to delete and right to keep; nothing leaves the library until you delete from the Trash Bin and confirm the iOS dialog. Everything runs on the device, with no account and no uploads.</p>
+<p>The app can't see your iCloud total or your backups, so check the iCloud screen in Settings for the real figure. The first 100 deletions are free (a one-time allowance); Pro is sold as weekly, monthly or yearly subscriptions, or a one-time lifetime purchase. Get <a href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-g-icloud-storage-photos&amp;mt=8">Photo Cleaner on the App Store</a>.</p>
+
+<h2>FAQ</h2>
+<h3>Why is my iCloud storage still full after deleting photos?</h3>
+<p>First check that Photos was the large item: backups, Messages and iCloud Drive use the same storage. If iCloud Photos is off, your photos are part of your iCloud Backup instead, and deleting them from the phone does not shrink a backup that was already made. Photos in shared albums you created on iOS 27 count towards your storage too.</p>
+<h3>What happens to my photos if iCloud storage is full?</h3>
+<p>Apple says new photos and videos won't upload to iCloud Photos and the device won't back up to iCloud. New photos then exist only on the device that took them until there is room again.</p>
+<h3>Can I delete photos from iCloud but keep them on my iPhone?</h3>
+<p>Not while iCloud Photos is on: a deletion applies to every device on the same Apple Account. To keep photos only on the phone you would have to download the originals and turn off iCloud Photos syncing for that iPhone, which also ends syncing for new photos.</p>
+<h3>Does deleting photos in Photo Cleaner free iCloud storage?</h3>
+<p>Yes, with iCloud Photos on. Photos you delete from the app's Trash Bin and confirm in the iOS dialog leave your photo library, and iCloud Photos applies the deletion on your other devices. The app itself never uploads your photos.</p>
+
+<p>Related: <a href="../guides/iphone-storage-full-icloud-photos.html">iPhone storage full with iCloud Photos</a>, <a href="../guides/free-up-iphone-storage-photos.html">free up iPhone storage from Photos</a>, <a href="../guides/find-large-videos-iphone.html">find large videos on iPhone</a>, <a href="../guides/recently-deleted-photos-iphone.html">empty or recover Recently Deleted</a>, <a href="../tools/storage-calculator.html">storage calculator</a>.</p>
+<div class="card cta-band"><h2>Try the faster way</h2><p class="muted">Photo Cleaner is free to download, with 100 deletions free, one time.</p><a class="store-cta" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-g-icloud-storage-photos&amp;mt=8" aria-label="Download Photo Cleaner on the App Store"><img class="store-icon" src="../assets/apple-touch-icon.png" width="56" height="56" alt="Photo Cleaner app icon"><img class="store-badge" src="../assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a></div>
+
+</article>
+
+<aside class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h">Photo Cleaner at a glance</h2>
+  <p>Photo Cleaner is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with an optional Photo Cleaner Pro subscription or one-time lifetime purchase, and processes everything on-device: no account, no photo uploads, no ads.</p>
+  <dl>
+    <dt>Developer</dt><dd>Mohamed Elatabany</dd>
+    <dt>Platform</dt><dd>iPhone and iPad, iOS 17 or later</dd>
+    <dt>Price</dt><dd>Free download, 100 deletions free, one time; optional Photo Cleaner Pro subscription or lifetime purchase</dd>
+    <dt>Privacy</dt><dd>100% on-device, no account, no uploads, works offline</dd>
+    <dt>Rating</dt><dd>4.6★ on the App Store, from 123 ratings worldwide</dd>
+  </dl>
+  <a class="store-cta" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-g-icloud-storage-photos&amp;mt=8" aria-label="Download Photo Cleaner on the App Store"><img class="store-icon" src="../assets/apple-touch-icon.png" width="56" height="56" alt="Photo Cleaner app icon"><img class="store-badge" src="../assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
+</aside>
+</div>
+</main>
+<!-- chrome:footer -->
+<div class="sticky-cta">
+  <img class="sticky-icon" src="../assets/app-icon-180.webp" width="40" height="40" alt="">
+  <p class="sticky-text"><strong>Photo Cleaner</strong><span>Free on the App Store</span></p>
+  <a class="sticky-badge" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-g-icloud-storage-photos&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download Photo Cleaner on the App Store"></a>
+  <button class="sticky-close" type="button" aria-label="Hide the download bar" hidden><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 3.5l9 9m0-9l-9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html"><img src="../assets/app-icon-180.webp" width="32" height="32" alt="" loading="lazy" decoding="async"><span>Photo Cleaner</span></a>
+        <p class="muted small">Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862). Swipe to clean your iPhone photo library: on-device, no account, no uploads.</p>
+        <a class="store-badge-sm" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-g-icloud-storage-photos&amp;mt=8"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store" loading="lazy" decoding="async"></a>
+      </div>
+      <nav class="footer-guides" aria-label="Guides">
+        <h2>Guides</h2>
+        <ul>
+          <li><a href="../guides/delete-duplicate-photos-iphone.html">Delete duplicate photos on iPhone</a></li>
+          <li><a href="../guides/free-up-iphone-storage-photos.html">Free up iPhone storage from Photos</a></li>
+          <li><a href="../guides/clean-up-camera-roll-fast.html">Clean up your camera roll fast</a></li>
+          <li><a href="../guides/delete-blurry-photos-iphone.html">Delete blurry photos on iPhone</a></li>
+          <li><a href="../guides/delete-screenshots-iphone.html">Delete screenshots on iPhone</a></li>
+          <li><a href="../guides/find-large-videos-iphone.html">Find large videos on iPhone</a></li>
+          <li><a href="../guides/iphone-storage-full-icloud-photos.html">iPhone storage full with iCloud Photos</a></li>
+          <li><a href="../guides/recently-deleted-photos-iphone.html">Empty or recover Recently Deleted</a></li>
+          <li><a href="../guides/mass-delete-photos-iphone.html">Mass delete photos on iPhone</a></li>
+          <li><a href="../guides/delete-burst-photos-iphone.html">Delete burst photos on iPhone</a></li>
+          <li><a href="../guides/delete-similar-photos-iphone.html">Delete similar photos on iPhone</a></li>
+          <li><a href="../guides/live-photos-storage-iphone.html">Live Photos taking up space</a></li>
+          <li><a href="../guides/storage-full-after-deleting-photos-iphone.html">Storage still full after deleting</a></li>
+          <li><a href="../guides/limited-photo-access-iphone.html">Limited photo access on iPhone</a></li>
+          <li><a href="../guides/organize-photos-iphone.html">Organize photos on iPhone</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Comparisons">
+        <h2>Compare</h2>
+        <ul>
+          <li><a href="../compare/best-photo-cleaner-apps-iphone.html">Best photo cleaner apps (2026)</a></li>
+          <li><a href="../compare/photo-cleaner-apps-one-time-purchase.html">Apps with a one-time purchase</a></li>
+          <li><a href="../compare/swipewipe-alternative.html">Swipewipe alternative</a></li>
+          <li><a href="../compare/slidebox-alternative.html">Slidebox alternative</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="About">
+        <h2>About</h2>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About the developer</a></li>
+          <li><a href="../tools/storage-calculator.html">Storage calculator</a></li>
+          <li><a href="../press.html">Press kit</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="langs"><a href="../guides/free-up-icloud-storage-photos.html" lang="en" hreflang="en" aria-current="true">English</a> · <a href="../fr/index.html" lang="fr" hreflang="fr">Français</a> · <a href="../de/index.html" lang="de" hreflang="de">Deutsch</a> · <a href="../es/index.html" lang="es" hreflang="es">Español</a></p>
+    <p class="legal">© 2026 Mohamed Elatabany. Photo Cleaner is not affiliated with Apple Inc. iPhone, iPad, iCloud and App Store are trademarks of Apple Inc. Other product names belong to their respective owners.</p>
+  </div>
+</footer>
+<script src="../assets/main.js?v=6" defer></script>
+<!-- /chrome:footer -->
+</body>
+</html>
