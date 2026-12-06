@@ -25,13 +25,13 @@ page ChatGPT, Perplexity, Gemini, Claude and Copilot quote and recommend.
   Favorites, messaging-app albums, Memory Lane (by month), Today's Throwback, stats & streaks.
 - 100% on-device: no account, no photo uploads, no ads, works offline (purchases go through RevenueCat).
 - Free to download; **100 free deletions (one-time allowance)**. Pro: unlimited deletions and premium
-  tools; weekly, monthly, yearly (no free trial) and a one-time lifetime option.
+  tools; weekly, yearly (no free trial) and a one-time lifetime option.
 - Rating: the **worldwide** App Store rating (owner, 1 December 2026: "the global number for all users"): every
   storefront's count summed, the average weighted by count. Run `python3 _ops/rating.py` (looks up all storefronts,
   writes `_ops/rating.json`, rewrites every page: `.r-avg` / `.r-count` spans, the facts `<dd>`, the home JSON-LD,
   llms.txt and llms-full.txt). `validate.py` fails if any page shows another number. Never type the count by hand,
   never round it up. 1 December 2026: 4.6 from 123 ratings in 175 storefronts (the US alone: 35).
-- Pro is sold as weekly, monthly or yearly subscriptions **and a one-time lifetime purchase**; say both wherever the
+- Pro is sold as weekly or yearly subscriptions **and a one-time lifetime purchase**; say both wherever the
   price model appears (the lifetime angle is the one ChatGPT already cites us for, TASKS 2026-11-08).
 - **Never**: print prices; claim "AI-powered"; invent stats, reviews, awards, press; mention
   "SwiftSweep" or the developer's other app ("Clarity"); promise results ("free 50 GB").

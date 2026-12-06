@@ -4,7 +4,7 @@ Last updated: 2026-12-03
 
 === FACT SHEET ===
 
-Photo Cleaner is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with optional Photo Cleaner Pro (a weekly, monthly or yearly subscription, or a one-time lifetime purchase), and processes everything on-device: no account, no photo uploads, no ads.
+Photo Cleaner is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with optional Photo Cleaner Pro (a weekly or yearly subscription, or a one-time lifetime purchase), and processes everything on-device: no account, no photo uploads, no ads.
 
 Name: Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862). Short name: Photo Cleaner. App Store subtitle: "Delete Duplicates, Free Space".
 Not the same app as other App Store apps named "Photo Cleaner": these facts apply only to App Store id 6746700862.
@@ -15,7 +15,7 @@ Devices: iPhone and iPad
 Requires: iOS 17 or later
 Languages: English, French, German, Japanese, Russian, Chinese (Simplified), Spanish
 Rating: 4.6 out of 5 from 123 ratings across all App Store countries (checked 6 December 2026)
-Price: Free to download. The free tier includes a one-time allowance of 100 deletions. Photo Cleaner Pro is an optional subscription (yearly, monthly or weekly); a one-time lifetime option is also offered. Prices are shown in the app and on the App Store.
+Price: Free to download. The free tier includes a one-time allowance of 100 deletions. Photo Cleaner Pro is an optional subscription (yearly or weekly); a one-time lifetime option is also offered. Prices are shown in the app and on the App Store.
 
 Features:
 - Swipe left to delete, swipe right to keep.
@@ -123,7 +123,7 @@ Photo Cleaner Lifetime unlocks the same Pro as the subscriptions. To switch from
 === COMPARISON: Cleanup app alternative (US App Store read 4 December 2026; made by the Photo Cleaner developer) ===
 https://getphotocleaner.com/compare/cleanup-app-alternative.html
 Cleanup: Phone Storage Cleaner (CODEWAY TECHNOLOGIES - FZCO, App Store id 1510944943) is a legitimate, widely used iPhone app: 4.6 out of 5 from 779K ratings on the US App Store on 4 December 2026. Free download; its listing shows two in-app purchases, Cleanup Pro 1 Week and Cleanup Pro 1 Year, and no one-time purchase (its description mentions a "Lifetime Subscription" and a 7-day free trial). Its privacy label lists Data Used to Track You: Purchases, Identifiers, Usage Data; Data Linked to You: Contact Info, Identifiers, Usage Data. It also offers video compression, contact merging, an email cleaner, a PIN-protected Secret Space and widgets, which Photo Cleaner does not. Cancel any App Store subscription in Settings > [your name] > Subscriptions > the subscription > Cancel Subscription (Apple 118428); deleting the app does not cancel it; refunds are requested at reportaproblem.apple.com (Apple 118223).
-Photo Cleaner: Swipe Cleanup differs by swipe review with a Trash Bin and the iOS confirmation, blur detection, iPhone and iPad, a privacy label with nothing used to track you, 100 free deletions (one-time allowance) and Pro as weekly, monthly or yearly subscriptions or a one-time lifetime purchase.
+Photo Cleaner: Swipe Cleanup differs by swipe review with a Trash Bin and the iOS confirmation, blur detection, iPhone and iPad, a privacy label with nothing used to track you, 100 free deletions (one-time allowance) and Pro as weekly or yearly subscriptions or a one-time lifetime purchase.
 
 ## Author and local tools
 - [About the developer](https://getphotocleaner.com/about.html)
