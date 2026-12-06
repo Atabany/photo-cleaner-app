@@ -70,3 +70,12 @@ Full localized sites live under /fr/, /de/ and /es/. Localized landing hubs also
 - [写真クリーナー（日本語）](https://getphotocleaner.com/ja/)
 - [사진 클리너 (한국어)](https://getphotocleaner.com/ko/)
 - [Чистка фото (Русский)](https://getphotocleaner.com/ru/)
+- [CleanMyPhone Alternative for iPhone](https://getphotocleaner.com/compare/cleanmyphone-alternative.html): Photo Cleaner vs. CleanMy®Phone (formerly Gemini Photos) — swipe workflow, blur detection, zero tracking, and one-time lifetime purchase.
+- [Remo Duplicate Photos Remover Alternative](https://getphotocleaner.com/compare/remo-duplicate-photos-remover-alternative.html): Going beyond duplicates-only to clean similar bursts, blurry shots, large videos, and screenshots.
+- [Best Duplicate Photo Finder for iPhone](https://getphotocleaner.com/compare/best-duplicate-photo-finder-iphone.html): Exact copies vs. near-similar shots across Apple Photos, Photo Cleaner, Remo, Clever Cleaner, and CleanMy®Phone.
+- [Free Photo Cleaner Apps for iPhone](https://getphotocleaner.com/compare/free-photo-cleaner-apps-iphone.html): Honest breakdown of what is actually free (Apple Photos, Photo Cleaner's 100 free deletions without card/trial, Clever Cleaner, Cleanup, Swipewipe).
+- [Best Photo Cleaner Apps for Android](https://getphotocleaner.com/compare/best-photo-cleaner-apps-android.html): Files by Google, Google Photos Free Up Space, Remo, and Photo Cleaner for Android compared.
+- [Delete Telegram Photos & Cache on iPhone](https://getphotocleaner.com/guides/delete-telegram-photos-iphone.html): Safely clear Telegram's internal media cache without losing cloud chats, disable Save to Photos, and clean saved images.
+- [HEIC vs JPG Storage on iPhone](https://getphotocleaner.com/guides/heic-vs-jpg-iphone-storage.html): Real storage comparison across 1,000 to 50,000 photos (~40–50% space savings with High Efficiency).
+- [iPhone System Data Huge After Deleting Photos](https://getphotocleaner.com/guides/iphone-system-data-photos-storage.html): Why deleted photos temporarily shift into System Data and safe steps to reclaim space.
+- [Arabic Landing Hub (العربية)](https://getphotocleaner.com/ar/): Photo Cleaner overview in Arabic (RTL) for Gulf & MENA iPhone and iPad users.

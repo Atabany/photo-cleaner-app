@@ -35,7 +35,7 @@ TAG_OVERRIDES = {
 }
 
 
-LANGS = ("fr", "de", "es", "pt", "it", "ja", "ko", "ru")  # translated copies live in /<lang>/ with the same paths as the English pages
+LANGS = ("fr", "de", "es", "pt", "it", "ja", "ko", "ru", "ar")  # translated copies live in /<lang>/ with the same paths as the English pages
 
 
 def tag_for(path: pathlib.Path) -> str:

@@ -578,3 +578,22 @@ html[data-os="android"] .store-pair .sticky-play { order: -1; }
 html[lang="ja"] .hero h1,
 html[lang="ko"] .hero h1,
 html[lang="ru"] .hero h1 { font-size: clamp(1.9rem, 8.2vw, 3.4rem); line-height: 1.12; }
+
+/* GEO Quick Verdict callout & Arabic RTL hub polish */
+.callout.verdict {
+  background: rgba(114, 152, 255, .10);
+  border: 1px solid rgba(114, 152, 255, .32);
+  border-inline-start: 4px solid #7aa2ff;
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+  margin: 1.25rem 0 1.4rem;
+}
+.callout.verdict p { margin: 0; line-height: 1.6; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; margin: 1rem 0 1.4rem; }
+html[dir="rtl"] body { text-align: right; }
+html[dir="rtl"] .skip { left: auto; right: -9999px; }
+html[dir="rtl"] .skip:focus { right: 1rem; left: auto; }
+html[dir="rtl"] .site-header .wrap,
+html[dir="rtl"] .sticky-cta { direction: rtl; }
+html[dir="rtl"] .crumbs,
+html[dir="rtl"] .related ul { direction: rtl; }

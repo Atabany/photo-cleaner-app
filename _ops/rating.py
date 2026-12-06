@@ -90,16 +90,17 @@ def fmt(state):
         'ja': dict(avg=avg, count=en_n, dd=f"App Store で {avg}★（世界中で {en_n} 件の評価）"),
         'ko': dict(avg=avg, count=en_n, dd=f"App Store 평점 {avg}★ (전 세계 {en_n}개 평가)"),
         'ru': dict(avg=c_avg, count=fr_n, dd=f"{c_avg}★ в App Store по {fr_n} оценкам по всему миру"),
+        'ar': dict(avg=avg, count=en_n, dd=f"{avg}★ على App Store من {en_n} تقييماً عالمياً"),
         'llms': f"rated {avg} out of 5 from {en_n} ratings across all App Store countries (checked {d.day} {MONTHS['en'][d.month-1]} {d.year})",
         'llms_full': f"Rating: {avg} out of 5 from {en_n} ratings across all App Store countries (checked {d.day} {MONTHS['en'][d.month-1]} {d.year})",
         'ld_avg': avg, 'ld_count': str(n),
     }
 
-DT = {'en': 'Rating', 'fr': 'Note', 'de': 'Bewertung', 'es': 'Valoración', 'pt': 'Avaliação', 'it': 'Valutazione', 'ja': '評価', 'ko': '평점', 'ru': 'Оценка'}
+DT = {'en': 'Rating', 'fr': 'Note', 'de': 'Bewertung', 'es': 'Valoración', 'pt': 'Avaliação', 'it': 'Valutazione', 'ja': '評価', 'ko': '평점', 'ru': 'Оценка', 'ar': 'التقييم'}
 
 def lang_of(path):
     rel = path.relative_to(SITE).parts
-    return rel[0] if rel[0] in ('fr', 'de', 'es', 'pt', 'it', 'ja', 'ko', 'ru') else 'en'
+    return rel[0] if rel[0] in ('fr', 'de', 'es', 'pt', 'it', 'ja', 'ko', 'ru', 'ar') else 'en'
 
 def render(text, lang, f):
     L = f[lang]
