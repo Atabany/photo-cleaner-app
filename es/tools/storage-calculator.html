@@ -34,10 +34,59 @@
 <meta name="theme-color" content="#0B1024">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../../assets/style.css?v=7">
+<link rel="stylesheet" href="../../assets/style.css?v=8">
 <!-- /chrome:head -->
 
-<style>#storage-form fieldset {border:1px solid var(--border);border-radius:16px;padding:20px;min-width:0} #storage-form p {display:grid;grid-template-columns:1fr 1fr;gap:16px} #storage-form label {display:grid;gap:6px;min-width:0} #storage-form input {box-sizing:border-box;width:100%;min-width:0;padding:10px;font:inherit} #storage-form button {font:inherit;padding:10px 16px;cursor:pointer} #storage-result {display:block;margin:20px 0} @media(max-width:480px){#storage-form p{grid-template-columns:1fr}}</style><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Calculadora de almacenamiento de fotos del iPhone", "url": "https://getphotocleaner.com/es/tools/storage-calculator.html", "description": "Estima el tamaño de fotos, capturas y vídeos con tus propios supuestos. Calculadora local con ejemplos resueltos.", "inLanguage": "es", "author": {"@type": "Person", "name": "Mohamed Elatabany", "url": "https://getphotocleaner.com/es/about.html"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Photo Cleaner", "item": "https://getphotocleaner.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Calculadora de almacenamiento de fotos del iPhone", "item": "https://getphotocleaner.com/es/tools/storage-calculator.html"}]}]</script></head><body><!-- chrome:header -->
+<style>#storage-form fieldset {border:1px solid var(--border);border-radius:16px;padding:20px;min-width:0} #storage-form p {display:grid;grid-template-columns:1fr 1fr;gap:16px} #storage-form label {display:grid;gap:6px;min-width:0} #storage-form input {box-sizing:border-box;width:100%;min-width:0;padding:10px;font:inherit} #storage-form button {font:inherit;padding:10px 16px;cursor:pointer} #storage-result {display:block;margin:20px 0} @media(max-width:480px){#storage-form p{grid-template-columns:1fr}}</style><script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebPage",
+   "name": "Calculadora de almacenamiento de fotos del iPhone",
+   "url": "https://getphotocleaner.com/es/tools/storage-calculator.html",
+   "description": "Estima el tamaño de fotos, capturas y vídeos con tus propios supuestos. Calculadora local con ejemplos resueltos.",
+   "inLanguage": "es",
+   "author": {
+    "@type": "Person",
+    "name": "Mohamed Elatabany",
+    "url": "https://getphotocleaner.com/es/about.html"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Photo Cleaner",
+     "item": "https://getphotocleaner.com/es/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Calculadora de almacenamiento de fotos del iPhone",
+     "item": "https://getphotocleaner.com/es/tools/storage-calculator.html"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Calculadora de almacenamiento de fotos del iPhone",
+   "url": "https://getphotocleaner.com/es/tools/storage-calculator.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any (runs locally in your browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Estima el tamaño de fotos, capturas y vídeos con tus propios supuestos. Calculadora local con ejemplos resueltos.",
+   "inLanguage": "es"
+  }
+ ]
+}</script></head><body><!-- chrome:header -->
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="site-header">
   <div class="wrap">
@@ -58,6 +107,14 @@
 <main id="main"><div class="wrap narrow"><article class="article"><h1>Calculadora de almacenamiento de fotos del iPhone</h1><p class="updated">Por <a href="../about.html">Mohamed Elatabany</a> · Actualizado el 18 de octubre de 2026</p>
 <p class="lead">Calcula el tamaño de los archivos multiplicando el número de elementos por su tamaño medio en MB y divide el resultado entre 1000 para obtener GB decimales. Esta calculadora no analiza tu fototeca ni mide el espacio que podrías recuperar en el iPhone.</p>
 <form id="storage-form"><fieldset><legend>Introduce grupos que no se solapen</legend><p><label>Fotos, sin contar las capturas de pantalla <input id="photo-count" type="number" min="0" max="1000000" step="1" value="100" required></label> <label>MB de media por elemento <input id="photo-mb" type="number" min="0.001" max="1000000" step="any" value="3" required></label></p><p><label>Capturas de pantalla <input id="shot-count" type="number" min="0" max="1000000" step="1" value="100" required></label> <label>MB de media por elemento <input id="shot-mb" type="number" min="0.001" max="1000000" step="any" value="1" required></label></p><p><label>Vídeos <input id="video-count" type="number" min="0" max="1000000" step="1" value="10" required></label> <label>MB de media por elemento <input id="video-mb" type="number" min="0.001" max="1000000" step="any" value="200" required></label></p><button type="submit">Calcular el tamaño</button></fieldset></form>
+<div class="inline-cta">
+  <div class="inline-cta-copy">
+    <strong>¿Listo para liberar ese espacio en tu iPhone?</strong>
+    <span>Prueba Photo Cleaner gratis (100 eliminaciones gratuitas). En el dispositivo, sin cuenta.</span>
+  </div>
+  <a class="store-cta" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-es-p-storage-calculator&amp;mt=8" aria-label="Descarga Photo Cleaner en el App Store"><img class="store-icon" src="../../assets/apple-touch-icon.png" width="44" height="44" alt="Photo Cleaner app icon"><img class="store-badge" src="../../assets/app-store-badge-es.svg" width="132" height="44" alt="Descargar en el App Store"></a>
+</div>
+
 <output id="storage-result" for="photo-count photo-mb shot-count shot-mb video-count video-mb" aria-live="polite">Ejemplo: 2,4 GB de tamaño total de archivos. Los vídeos suman 2 GB.</output><p>Funciona en tu navegador. No se envía ni se guarda ningún dato. Los valores predeterminados son supuestos ilustrativos, no medias medidas.</p><noscript><p>Para el cálculo interactivo hace falta JavaScript. La fórmula y los ejemplos resueltos de abajo están disponibles sin él.</p></noscript>
 <h2>Ejemplos resueltos sin JavaScript</h2><div class="table-wrap"><table><caption>Unidades decimales: 1 GB = 1000 MB. Cada tamaño es un supuesto.</caption><thead><tr><th scope="col">Grupo</th><th scope="col">Cantidad</th><th scope="col">MB supuestos por elemento</th><th scope="col">Total</th></tr></thead><tbody><tr><th scope="row">Fotos</th><td>100</td><td>3</td><td>300 MB = 0,3 GB</td></tr><tr><th scope="row">Capturas de pantalla</th><td>100</td><td>1</td><td>100 MB = 0,1 GB</td></tr><tr><th scope="row">Vídeos</th><td>10</td><td>200</td><td>2000 MB = 2 GB</td></tr><tr><th scope="row">En total</th><td>210</td><td>Variado</td><td>2400 MB = 2,4 GB</td></tr></tbody></table></div>
 <h2>Usa tamaños de tu propia fototeca</h2><p>Abre la información de un elemento en Fotos y toma como muestra algunos ejemplos de lo que no quieres conservar. La duración, el formato y la resolución de un vídeo pueden cambiar mucho su tamaño. Introduce las fotos y las capturas de pantalla por separado para que el mismo archivo no aparezca en dos grupos.</p>
@@ -115,11 +172,11 @@
         </ul>
       </nav>
     </div>
-    <p class="langs"><a href="../../tools/storage-calculator.html" lang="en" hreflang="en">English</a> · <a href="../../fr/tools/storage-calculator.html" lang="fr" hreflang="fr">Français</a> · <a href="../../de/tools/storage-calculator.html" lang="de" hreflang="de">Deutsch</a> · <a href="../../es/tools/storage-calculator.html" lang="es" hreflang="es" aria-current="true">Español</a></p>
+    <p class="langs"><a href="../../tools/storage-calculator.html" lang="en" hreflang="en">English</a> · <a href="../../fr/tools/storage-calculator.html" lang="fr" hreflang="fr">Français</a> · <a href="../../de/tools/storage-calculator.html" lang="de" hreflang="de">Deutsch</a> · <a href="../../es/tools/storage-calculator.html" lang="es" hreflang="es" aria-current="true">Español</a> · <a href="../../pt/index.html" lang="pt" hreflang="pt">Português</a> · <a href="../../it/index.html" lang="it" hreflang="it">Italiano</a> · <a href="../../ja/index.html" lang="ja" hreflang="ja">日本語</a> · <a href="../../ko/index.html" lang="ko" hreflang="ko">한국어</a> · <a href="../../ru/index.html" lang="ru" hreflang="ru">Русский</a></p>
     <p class="legal">© 2026 Mohamed Elatabany. Photo Cleaner no está afiliada a Apple Inc. iPhone, iPad, iCloud y App Store son marcas comerciales de Apple Inc. Los demás nombres de productos pertenecen a sus respectivos propietarios.</p>
   </div>
 </footer>
-<script src="../../assets/main.js?v=6" defer></script>
+<script src="../../assets/main.js?v=7" defer></script>
 <!-- /chrome:footer -->
 <script>
 "use strict";

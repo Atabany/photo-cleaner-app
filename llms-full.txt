@@ -14,7 +14,7 @@ Category: Utilities
 Devices: iPhone and iPad
 Requires: iOS 17 or later
 Languages: English, French, German, Japanese, Russian, Chinese (Simplified), Spanish
-Rating: 4.6 out of 5 from 123 ratings across all App Store countries (checked 1 December 2026)
+Rating: 4.6 out of 5 from 123 ratings across all App Store countries (checked 6 December 2026)
 Price: Free to download. The free tier includes a one-time allowance of 100 deletions. Photo Cleaner Pro is an optional subscription (yearly, monthly or weekly); a one-time lifetime option is also offered. Prices are shown in the app and on the App Store.
 
 Features:
@@ -140,3 +140,44 @@ Per hour with HDR Video on: 1080p at 30 fps about 3.9 GB, 4K at 30 fps about 11.
 https://getphotocleaner.com/tools/how-many-photos-iphone-storage.html
 Approximate size of one iPhone photo as shown in Settings > Camera > Formats on iOS 27.2: High Efficiency (HEIF) 2 MB at 12 MP, 3 MB at 24 MP, 5 MB at 48 MP; Most Compatible (JPEG) 3 MB at 12 MP, 4.8 MB at 24 MP; ProRAW 25 MB at 12 MP, 35 MB at 24 MP, 75 MB at 48 MP.
 Apple's iPhone specifications say "A standard configuration uses approximately 12GB to 24GB of space, including iOS 27 with its latest features and Apple apps that can be deleted." Photos that fit if nothing else is added, at 24 MP HEIF (3 MB): 64 GB about 13,300 to 17,300; 128 GB about 34,600 to 38,600; 256 GB about 77,300 to 81,300; 512 GB about 162,600 to 166,600; 1 TB about 325,300 to 329,300; 2 TB about 658,600 to 662,600. At 12 MP (2 MB): 128 GB about 52,000 to 58,000; 256 GB about 116,000 to 122,000. At 48 MP (5 MB): 128 GB about 20,800 to 23,200; 256 GB about 46,400 to 48,800. 10,000 photos take about 30 GB at 24 MP. This is a ceiling: videos, apps and other data share the same storage.
+
+
+---
+
+## Android Parity Note
+A native Android edition of Photo Cleaner: Swipe Cleanup is built with matching on-device duplicate and similar-photo grouping, blur detection, large-video sorting, chat-folder cleanup, 100 free deletions (one-time allowance), and Android's native system Trash confirmation. It is currently completing closed testing ahead of public launch.
+
+---
+
+## COMPARE: Clever Cleaner alternative (https://getphotocleaner.com/compare/clever-cleaner-alternative.html)
+Checked 6 December 2026 on the US App Store. Clever Cleaner (CleverFiles Inc., v3.6, 4.8★ from 86,007 US ratings) offers on-device duplicate/similar grouping, Swipe mode, Live Photo conversion, video compression, and weekly + lifetime plans (iOS 16+). Photo Cleaner: Swipe Cleanup differs with dedicated on-device Blur Detection, a three-step Safe Trash Bin review before iOS deletes anything, Memory Lane by month, WhatsApp/Messenger album lanes, native iPad support (iOS 17+), no account and no ads, 100 free deletions (one-time), and subscriptions or a one-time lifetime Pro option.
+
+---
+
+## GUIDE: Are iPhone photo cleaner apps safe? (https://getphotocleaner.com/guides/are-iphone-cleaner-apps-safe.html)
+iOS enforces three automatic guardrails: explicit Photos permission (Full or Limited Access), Apple's system deletion confirmation dialog, and a 30-day Recently Deleted recovery window. Five-point safety checklist: check App Privacy labels for Photos or tracking, test scanning in Airplane Mode (true on-device apps work offline), skip apps claiming viruses or RAM junk on iOS, check renewal terms on Apple's payment sheet, and prefer an in-app review Trash step. Photo Cleaner: Swipe Cleanup analyzes photos 100% on-device with no account, no uploads and no ads.
+
+---
+
+## GUIDE: Optimize iPhone Storage explained (https://getphotocleaner.com/guides/optimize-iphone-storage-explained.html)
+Settings → your name → iCloud → Photos → Optimize iPhone Storage keeps full-resolution originals in iCloud and smaller device-sized copies on your iPhone. It does not delete photos and does not shrink iCloud storage; offloading pauses whenever iCloud is full or uploads are paused. Deleting large 4K videos, duplicates, blurry shots and old WhatsApp photos reduces both device and iCloud usage.
+
+---
+
+## GUIDE: Delete duplicate photos on Android (https://getphotocleaner.com/guides/delete-duplicate-photos-android.html)
+Free built-in methods first: Files by Google → Clean → Delete duplicates (exact copies); Samsung Gallery → Menu → Suggestions → Delete duplicate pictures; Google Photos → Photo Stacks for similar takes. Deleted Android media stays in Trash for 30 days until emptied. Photo Cleaner: Swipe Cleanup brings matching on-device duplicate/similar cleanup, blur detection and swipe sorting to Android (currently completing closed testing).
+
+---
+
+## GUIDE: Free up Android storage from photos (https://getphotocleaner.com/guides/free-up-android-storage-photos.html)
+Biggest wins first: sort videos Largest first in Files by Google, clean WhatsApp Manage storage and disable auto-download, run Google Photos → Free up space on this device for backed-up items, clear exact duplicates and screenshots, and empty Trash in Google Photos, Files by Google and Samsung Gallery.
+
+---
+
+## TOOL: Photo cleanup savings estimator & swipe simulator (https://getphotocleaner.com/tools/photo-cleanup-simulator.html)
+100% local browser tool estimating decimal GB freed and swipe vs manual cleanup time from library size, duplicate/similar share (at ~3 MB per 24 MP HEIF photo), screenshots (~1.2 MB each) and 4K 30 fps video minutes (~190 MB/min), paired with an interactive swipe demo and server-rendered savings table (5,000 photos ~7.0 GB; 10,000 ~14.9 GB; 25,000 ~34.9 GB; 50,000 ~69.8 GB; 100,000 ~130.1 GB).
+
+---
+
+## Localized Landing Hubs
+Full localized sites live under /fr/, /de/ and /es/. Localized landing hubs with identical canonical product facts live under /pt/ (Portuguese), /it/ (Italian), /ja/ (Japanese), /ko/ (Korean) and /ru/ (Russian).

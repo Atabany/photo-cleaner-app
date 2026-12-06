@@ -511,11 +511,28 @@ tr.ours { background: rgba(255, 255, 255, 0.07); }
   .sticky-cta { justify-content: space-between; }
 }
 
+/* ---------- Inline CRO CTA (below calculator results and after opening summaries) ---------- */
+.inline-cta {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.25rem;
+  margin: 1.5rem 0 1.8rem; padding: 1.05rem 1.2rem;
+  border-radius: var(--radius-sm); border: 1px solid var(--line-2); background: var(--night);
+}
+.inline-cta-copy { flex: 1 1 240px; min-width: 0; }
+.inline-cta-copy strong { display: block; color: var(--text); font-family: var(--font-display); font-size: 1.04rem; line-height: 1.25; margin-bottom: .2rem; }
+.inline-cta-copy span { display: block; color: var(--muted); font-size: .9rem; line-height: 1.45; }
+.inline-cta .store-cta { gap: 10px; flex: none; }
+.inline-cta .store-icon { width: 44px; height: 44px; border-radius: 10px; }
+.inline-cta .store-badge { height: 44px; }
+.inline-cta .play-badge { height: 44px; width: auto; }
+
 /* ---------- Google Play beside the App Store (_ops/config.json google_play; off until the Android app is live) ----------
    sync_chrome.py wraps each App Store badge and its Play badge in .store-pair. Both stay visible on every device and at
-   the same height, App Store first (owner rule, 2026-11-26). Never hide one of them. */
+   the same height (owner rule, 2026-11-26). Android visitors see Google Play ordered first via html[data-os="android"]. Never hide one of them. */
 .store-pair { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
 .play-badge-sm img, .sticky-play img { height: 40px; width: auto; display: block; }
+html[data-os="android"] .store-pair .play-cta,
+html[data-os="android"] .store-pair .play-badge-sm,
+html[data-os="android"] .store-pair .sticky-play { order: -1; }
 @media (max-width: 760px) {
   .site-header .wrap:has(.store-pair) { flex-wrap: wrap; row-gap: 8px; padding-top: 8px; padding-bottom: 8px; }
   .site-header .store-pair { order: 3; flex-basis: 100%; justify-content: center; }
@@ -557,3 +574,7 @@ tr.ours { background: rgba(255, 255, 255, 0.07); }
   .rating-pill { font-size: .84rem; }
   .rating-pill .stars-more { display: none; }
 }
+/* Keep CJK and Cyrillic hero headlines comfortably inside 360-390px viewports. */
+html[lang="ja"] .hero h1,
+html[lang="ko"] .hero h1,
+html[lang="ru"] .hero h1 { font-size: clamp(1.9rem, 8.2vw, 3.4rem); line-height: 1.12; }

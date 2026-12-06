@@ -1,93 +1,689 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://getphotocleaner.com/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>1.0</priority>
+    <loc>https://getphotocleaner.com/about.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/about.html"/>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/support.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/compare/cleanup-app-alternative.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/privacy.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/terms.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://getphotocleaner.com/compare/clever-cleaner-alternative.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/guides/free-up-iphone-storage-photos.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/compare/slidebox-alternative.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/slidebox-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/compare/swipewipe-alternative.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/swipewipe-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/about.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/compare/best-photo-cleaner-apps-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/compare/photo-cleaner-apps-one-time-purchase.html</loc>
+    <lastmod>2026-11-08</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/compare/slidebox-alternative.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/slidebox-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/compare/swipewipe-alternative.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/swipewipe-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/guides/clean-up-camera-roll-fast.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/guides/delete-blurry-photos-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-blurry-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/guides/delete-burst-photos-iphone.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-burst-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/guides/delete-duplicate-photos-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/guides/delete-screenshots-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-screenshots-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/guides/find-large-videos-iphone.html</loc>
+    <lastmod>2026-10-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/find-large-videos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/guides/free-up-iphone-storage-photos.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/free-up-iphone-storage-photos.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/guides/iphone-storage-full-icloud-photos.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/iphone-storage-full-icloud-photos.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/guides/mass-delete-photos-iphone.html</loc>
+    <lastmod>2026-11-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/mass-delete-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/guides/recently-deleted-photos-iphone.html</loc>
+    <lastmod>2026-10-12</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/recently-deleted-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://getphotocleaner.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getphotocleaner.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getphotocleaner.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getphotocleaner.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getphotocleaner.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/support.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/support.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/de/tools/storage-calculator.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/tools/storage-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/about.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/compare/best-photo-cleaner-apps-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/compare/photo-cleaner-apps-one-time-purchase.html</loc>
+    <lastmod>2026-11-08</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/compare/slidebox-alternative.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/slidebox-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/compare/swipewipe-alternative.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/swipewipe-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/guides/clean-up-camera-roll-fast.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/guides/delete-blurry-photos-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-blurry-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/guides/delete-burst-photos-iphone.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-burst-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/guides/delete-duplicate-photos-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/guides/delete-screenshots-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-screenshots-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/guides/find-large-videos-iphone.html</loc>
+    <lastmod>2026-10-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/find-large-videos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/guides/free-up-iphone-storage-photos.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/free-up-iphone-storage-photos.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/guides/iphone-storage-full-icloud-photos.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/iphone-storage-full-icloud-photos.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/guides/mass-delete-photos-iphone.html</loc>
+    <lastmod>2026-11-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/mass-delete-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/guides/recently-deleted-photos-iphone.html</loc>
+    <lastmod>2026-10-12</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/recently-deleted-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://getphotocleaner.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getphotocleaner.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getphotocleaner.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getphotocleaner.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getphotocleaner.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/support.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/support.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/es/tools/storage-calculator.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/tools/storage-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/about.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/compare/best-photo-cleaner-apps-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/best-photo-cleaner-apps-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/compare/photo-cleaner-apps-one-time-purchase.html</loc>
+    <lastmod>2026-11-08</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/photo-cleaner-apps-one-time-purchase.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/compare/slidebox-alternative.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/slidebox-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/slidebox-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/compare/swipewipe-alternative.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/compare/swipewipe-alternative.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/compare/swipewipe-alternative.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/guides/clean-up-camera-roll-fast.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/guides/delete-blurry-photos-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-blurry-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/guides/delete-burst-photos-iphone.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-burst-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/guides/delete-duplicate-photos-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/guides/delete-screenshots-iphone.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-screenshots-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/guides/find-large-videos-iphone.html</loc>
+    <lastmod>2026-10-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/find-large-videos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/guides/free-up-iphone-storage-photos.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/free-up-iphone-storage-photos.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/guides/iphone-storage-full-icloud-photos.html</loc>
+    <lastmod>2026-10-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/iphone-storage-full-icloud-photos.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/guides/mass-delete-photos-iphone.html</loc>
+    <lastmod>2026-11-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/mass-delete-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/guides/recently-deleted-photos-iphone.html</loc>
+    <lastmod>2026-10-12</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/recently-deleted-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://getphotocleaner.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getphotocleaner.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getphotocleaner.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getphotocleaner.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getphotocleaner.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/support.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/support.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/fr/tools/storage-calculator.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/tools/storage-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/are-iphone-cleaner-apps-safe.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/clean-up-camera-roll-fast.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html"/>
   </url>
   <url>
     <loc>https://getphotocleaner.com/guides/delete-blurry-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-blurry-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-blurry-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/delete-burst-photos-iphone.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-burst-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-burst-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/delete-duplicate-photos-android.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-duplicate-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/delete-photos-from-iphone-not-icloud.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://getphotocleaner.com/guides/delete-screenshots-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/guides/find-large-videos-iphone.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/guides/iphone-storage-full-icloud-photos.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/guides/recently-deleted-photos-iphone.html</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/guides/delete-burst-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/delete-screenshots-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/delete-screenshots-iphone.html"/>
   </url>
   <url>
     <loc>https://getphotocleaner.com/guides/delete-similar-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/guides/live-photos-storage-iphone.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/guides/storage-full-after-deleting-photos-iphone.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/guides/limited-photo-access-iphone.html</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/guides/organize-photos-iphone.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -96,57 +692,204 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://getphotocleaner.com/guides/find-large-videos-iphone.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/find-large-videos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/find-large-videos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/free-up-android-storage-photos.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://getphotocleaner.com/guides/free-up-icloud-storage-photos.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/guides/delete-photos-from-iphone-not-icloud.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://getphotocleaner.com/guides/free-up-iphone-storage-photos.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/free-up-iphone-storage-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/free-up-iphone-storage-photos.html"/>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/guides/mass-delete-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://getphotocleaner.com/guides/iphone-storage-full-icloud-photos.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/iphone-storage-full-icloud-photos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/iphone-storage-full-icloud-photos.html"/>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/compare/swipewipe-alternative.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/compare/slidebox-alternative.html</loc>
+    <loc>https://getphotocleaner.com/guides/limited-photo-access-iphone.html</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/compare/cleanup-app-alternative.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://getphotocleaner.com/guides/live-photos-storage-iphone.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/about.html</loc>
+    <loc>https://getphotocleaner.com/guides/mass-delete-photos-iphone.html</loc>
+    <lastmod>2026-11-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/mass-delete-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/mass-delete-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/optimize-iphone-storage-explained.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/organize-photos-iphone.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/recently-deleted-photos-iphone.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/recently-deleted-photos-iphone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/recently-deleted-photos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/storage-full-after-deleting-photos-iphone.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://getphotocleaner.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getphotocleaner.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getphotocleaner.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getphotocleaner.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getphotocleaner.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/it/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://getphotocleaner.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getphotocleaner.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getphotocleaner.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getphotocleaner.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getphotocleaner.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/ja/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://getphotocleaner.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getphotocleaner.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getphotocleaner.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getphotocleaner.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getphotocleaner.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/ko/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://getphotocleaner.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getphotocleaner.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getphotocleaner.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getphotocleaner.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getphotocleaner.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/press.html</loc>
+    <lastmod>2026-11-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/privacy.html</loc>
     <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/tools/storage-calculator.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://getphotocleaner.com/pt/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://getphotocleaner.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getphotocleaner.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getphotocleaner.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getphotocleaner.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getphotocleaner.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/"/>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/tools/iphone-video-size-calculator.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
+    <loc>https://getphotocleaner.com/ru/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://getphotocleaner.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://getphotocleaner.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://getphotocleaner.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://getphotocleaner.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getphotocleaner.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/support.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/support.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/terms.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://getphotocleaner.com/tools/how-many-photos-iphone-storage.html</loc>
@@ -154,277 +897,23 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/press.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://getphotocleaner.com/tools/iphone-video-size-calculator.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/fr/about.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
+    <loc>https://getphotocleaner.com/tools/photo-cleanup-simulator.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://getphotocleaner.com/fr/compare/best-photo-cleaner-apps-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/compare/photo-cleaner-apps-one-time-purchase.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/compare/slidebox-alternative.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/compare/swipewipe-alternative.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/guides/clean-up-camera-roll-fast.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/guides/delete-blurry-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/guides/delete-burst-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/guides/delete-duplicate-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/guides/delete-screenshots-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/guides/find-large-videos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/guides/free-up-iphone-storage-photos.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/guides/iphone-storage-full-icloud-photos.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/guides/mass-delete-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/guides/recently-deleted-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/support.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/fr/tools/storage-calculator.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/about.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/compare/best-photo-cleaner-apps-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/compare/photo-cleaner-apps-one-time-purchase.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/compare/slidebox-alternative.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/compare/swipewipe-alternative.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/guides/clean-up-camera-roll-fast.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/guides/delete-blurry-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/guides/delete-burst-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/guides/delete-duplicate-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/guides/delete-screenshots-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/guides/find-large-videos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/guides/free-up-iphone-storage-photos.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/guides/iphone-storage-full-icloud-photos.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/guides/mass-delete-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/guides/recently-deleted-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/support.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/de/tools/storage-calculator.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/about.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/compare/best-photo-cleaner-apps-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/compare/photo-cleaner-apps-one-time-purchase.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/compare/slidebox-alternative.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/compare/swipewipe-alternative.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/guides/clean-up-camera-roll-fast.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/guides/delete-blurry-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/guides/delete-burst-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/guides/delete-duplicate-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/guides/delete-screenshots-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/guides/find-large-videos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/guides/free-up-iphone-storage-photos.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/guides/iphone-storage-full-icloud-photos.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/guides/mass-delete-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/guides/recently-deleted-photos-iphone.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/support.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://getphotocleaner.com/es/tools/storage-calculator.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.5</priority>
+    <loc>https://getphotocleaner.com/tools/storage-calculator.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/tools/storage-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/tools/storage-calculator.html"/>
   </url>
 </urlset>

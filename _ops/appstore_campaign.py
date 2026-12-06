@@ -25,10 +25,17 @@ TAG_OVERRIDES = {
     "compare/cleanup-app-alternative": "web-c-cleanup-alternative",
     "tools/iphone-video-size-calculator": "web-tool-video-size",
     "tools/how-many-photos-iphone-storage": "web-tool-photo-capacity",
+    # 2026-12-06 growth overhaul batch
+    "compare/clever-cleaner-alternative": "web-c-clever-cleaner",
+    "guides/are-iphone-cleaner-apps-safe": "web-g-cleaner-apps-safe",
+    "guides/optimize-iphone-storage-explained": "web-g-optimize-storage",
+    "guides/delete-duplicate-photos-android": "web-g-android-duplicates",
+    "guides/free-up-android-storage-photos": "web-g-android-storage",
+    "tools/photo-cleanup-simulator": "web-tool-cleanup-sim",
 }
 
 
-LANGS = ("fr", "de", "es")  # translated copies live in /<lang>/ with the same paths as the English pages
+LANGS = ("fr", "de", "es", "pt", "it", "ja", "ko", "ru")  # translated copies live in /<lang>/ with the same paths as the English pages
 
 
 def tag_for(path: pathlib.Path) -> str:

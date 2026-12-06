@@ -84,7 +84,8 @@ for f in sorted(ROOT.rglob("*.html")):
     if lang != "en" and rel != "404.html":
         og = dict(re.findall(r'<meta property="(og:url|og:locale)" content="([^"]*)"', html))
         if og.get("og:url") != p.canon: problems.append(f"{rel}: og:url differs from the canonical")
-        if og.get("og:locale") != {"fr": "fr_FR", "de": "de_DE", "es": "es_ES"}[lang]: problems.append(f"{rel}: og:locale should match {lang}")
+        og_map = {"fr": "fr_FR", "de": "de_DE", "es": "es_ES", "pt": "pt_BR", "it": "it_IT", "ja": "ja_JP", "ko": "ko_KR", "ru": "ru_RU"}
+        if og.get("og:locale") != og_map[lang]: problems.append(f"{rel}: og:locale should match {lang}")
         if f'"inLanguage": "{lang}"' not in html: problems.append(f"{rel}: JSON-LD has no inLanguage {lang}")
     apple, play = len(re.findall(APPLE_BADGES, html)), len(re.findall(PLAY_BADGES, html))
     if not PLAY.get("enabled"):

@@ -10,10 +10,17 @@
 (function () {
   "use strict";
   var doc = document.documentElement;
+  var ua = navigator.userAgent || "";
+  doc.dataset.os = /android/i.test(ua) ? "android" : /iphone|ipad|ipod/i.test(ua) ? "ios" : "desktop";
   var T = ({
     fr: { pause: "Mettre en pause", play: "Lire l’aperçu", prev: "Captures précédentes", next: "Captures suivantes" },
     de: { pause: "Vorschau anhalten", play: "Vorschau abspielen", prev: "Vorherige Screenshots", next: "Nächste Screenshots" },
-    es: { pause: "Pausar la vista previa", play: "Reproducir la vista previa", prev: "Capturas anteriores", next: "Capturas siguientes" }
+    es: { pause: "Pausar la vista previa", play: "Reproducir la vista previa", prev: "Capturas anteriores", next: "Capturas siguientes" },
+    pt: { pause: "Pausar prévia", play: "Reproduzir prévia", prev: "Capturas anteriores", next: "Próximas capturas" },
+    it: { pause: "Metti in pausa", play: "Riproduci anteprima", prev: "Schermate precedenti", next: "Schermate successive" },
+    ja: { pause: "プレビューを一時停止", play: "プレビューを再生", prev: "前のスクリーンショット", next: "次のスクリーンショット" },
+    ko: { pause: "미리보기 일시정지", play: "미리보기 재생", prev: "이전 스크린샷", next: "다음 스크린샷" },
+    ru: { pause: "Пауза", play: "Показать превью", prev: "Предыдущие скриншоты", next: "Следующие скриншоты" }
   })[(doc.lang || "en").slice(0, 2)] || { pause: "Pause preview", play: "Play preview", prev: "Previous screenshots", next: "Next screenshots" };
   var hasIO = "IntersectionObserver" in window;
   var reduceMotion = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };

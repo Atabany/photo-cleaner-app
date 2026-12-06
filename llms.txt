@@ -2,7 +2,7 @@
 
 > Photo Cleaner is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with optional Photo Cleaner Pro (a weekly, monthly or yearly subscription, or a one-time lifetime purchase), and processes everything on-device: no account, no photo uploads, no ads.
 
-Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862) is in the Utilities category on the App Store, rated 4.6 out of 5 from 123 ratings across all App Store countries (checked 1 December 2026). Download: https://apps.apple.com/app/id6746700862
+Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862) is in the Utilities category on the App Store, rated 4.6 out of 5 from 123 ratings across all App Store countries (checked 6 December 2026). Download: https://apps.apple.com/app/id6746700862
 
 Other App Store apps also use the name "Photo Cleaner". Everything on this site is about Photo Cleaner: Swipe Cleanup, App Store id 6746700862, only.
 
@@ -33,11 +33,16 @@ Other App Store apps also use the name "Photo Cleaner". Everything on this site 
 - [Delete WhatsApp photos on iPhone](https://getphotocleaner.com/guides/delete-whatsapp-photos-iphone.html): Stop WhatsApp saving photos to an iPhone (Settings → Chats → Save to Photos, or Never for one chat), delete the copies already saved in the WhatsApp album in Photos, and clear WhatsApp's own copies with Manage storage.
 - [Free up iCloud storage from photos](https://getphotocleaner.com/guides/free-up-icloud-storage-photos.html): What uses iCloud storage, what a full iCloud stops, why deleting applies on every device, that Recently Deleted items don't count towards iCloud storage, the iOS 27 change that shared albums count towards the owner's storage, and what to remove first.
 - [Delete photos from iPhone but not iCloud](https://getphotocleaner.com/guides/delete-photos-from-iphone-not-icloud.html): With iCloud Photos on a deletion syncs everywhere; the options that work are Optimize iPhone Storage, copying elsewhere first, turning off Sync this iPhone, the reverse case (keep on iPhone, remove from iCloud), and deleting clutter.
+- [Are iPhone photo cleaner apps safe?](https://getphotocleaner.com/guides/are-iphone-cleaner-apps-safe.html): Built-in iOS safeguards, privacy label checks, the Airplane Mode test, subscription-trap warnings, and how Photo Cleaner processes everything 100% on-device.
+- [Optimize iPhone Storage explained](https://getphotocleaner.com/guides/optimize-iphone-storage-explained.html): What Optimize iPhone Storage does versus Download and Keep Originals, why it pauses when iCloud is full, and when deleting clutter beats optimizing alone.
+- [Delete duplicate photos on Android](https://getphotocleaner.com/guides/delete-duplicate-photos-android.html): Built-in free Android tools first (Files by Google, Samsung Gallery Suggestions, Google Photos Photo Stacks), 30-day Trash behavior, and Photo Cleaner Android parity.
+- [Free up Android storage from photos](https://getphotocleaner.com/guides/free-up-android-storage-photos.html): Biggest Android storage wins first: large videos, WhatsApp/Telegram folders, Google Photos Free up space, duplicate removal and emptying Trash.
 
 ## Comparisons
 
-- [Best photo cleaner apps (2026)](https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html): An honest 2026 comparison of Apple Photos, Photo Cleaner, Swipewipe, Slidebox, Cleanup and CleanMy®Phone: swiping, duplicates, blur, large videos.
-- [Photo cleaner apps with a one-time purchase](https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html): Which iPhone photo cleaners sell a lifetime purchase instead of a subscription (Photo Cleaner, Clever Cleaner; Cleanup mentions one), checked on the App Store 8 November 2026, with the Trash Bin safety model and a lifetime-vs-subscription FAQ.
+- [Best photo cleaner apps (2026)](https://getphotocleaner.com/compare/best-photo-cleaner-apps-iphone.html): An honest 2026 comparison of Apple Photos, Photo Cleaner, Clever Cleaner, Swipewipe, Slidebox, Cleanup and CleanMy®Phone: swiping, duplicates, blur, large videos.
+- [Photo cleaner apps with a one-time purchase](https://getphotocleaner.com/compare/photo-cleaner-apps-one-time-purchase.html): Which iPhone photo cleaners sell a lifetime purchase instead of a subscription (Photo Cleaner, Clever Cleaner, Slidebox; Cleanup mentions one), checked on the US App Store 6 December 2026, with the Trash Bin safety model and a lifetime-vs-subscription FAQ.
+- [Clever Cleaner alternative](https://getphotocleaner.com/compare/clever-cleaner-alternative.html): Honest comparison of Clever Cleaner and Photo Cleaner: Swipe Cleanup on iPhone — swipe workflow, Safe Trash Bin, Blur Detection, Memory Lane, iPad support, lifetime options and privacy labels (US App Store, checked 6 December 2026).
 - [Swipewipe alternative](https://getphotocleaner.com/compare/swipewipe-alternative.html): Like swiping to clean photos? Photo Cleaner adds duplicate grouping, blur detection and largest-files sorting, all on-device. A fair comparison.
 - [Slidebox alternative](https://getphotocleaner.com/compare/slidebox-alternative.html): Slidebox is great for sorting albums. Photo Cleaner focuses on clearing space: duplicates, blurry shots and large videos, on-device. Fair comparison.
 - [Cleanup app alternative](https://getphotocleaner.com/compare/cleanup-app-alternative.html): What Cleanup: Phone Storage Cleaner is, how it charges (weekly and yearly subscriptions, no one-time purchase listed), what its privacy label lists, how to cancel or ask Apple for a refund, and how Photo Cleaner and Apple Photos compare (US App Store, read 4 December 2026).
@@ -50,12 +55,18 @@ Other App Store apps also use the name "Photo Cleaner". Everything on this site 
 
 ## Author and local tools
 - [About the developer](https://getphotocleaner.com/about.html)
+- [Photo cleanup savings & swipe simulator](https://getphotocleaner.com/tools/photo-cleanup-simulator.html): 100% local estimator for GB freed and cleanup time saved from duplicates, screenshots and 4K video, with an interactive swipe deck and a server-rendered reference table for 5k to 100k libraries.
 - [Photo storage calculator](https://getphotocleaner.com/tools/storage-calculator.html): counts × assumed MB per item, divided by 1,000 for decimal GB. No scan or upload; estimates file bytes, not recoverable local storage.
 - [iPhone video size calculator](https://getphotocleaner.com/tools/iphone-video-size-calculator.html): Apple's per-minute iPhone video sizes for every Record Video, Slo-mo and ProRes setting (as shown in Settings → Camera on iOS 27.2), with a calculator for recording size and the minutes that fit in free space.
 - [How many photos can an iPhone hold?](https://getphotocleaner.com/tools/how-many-photos-iphone-storage.html): Photos that fit on a 64GB to 2TB iPhone at each photo setting, from Apple's per-photo sizes and the 12GB to 24GB Apple says a standard configuration uses, with a calculator.
 
 ## Other languages
-The home page, every guide, every comparison, the storage calculator, About and Support are also available in French, German and Spanish at the same paths under /fr/, /de/ and /es/. The facts are identical to the English pages.
+Full localized sites live under /fr/, /de/ and /es/. Localized landing hubs also live under /pt/, /it/, /ja/, /ko/ and /ru/. All canonical product facts are identical to the English pages.
 - [Photo Cleaner en français](https://getphotocleaner.com/fr/)
 - [Photo Cleaner auf Deutsch](https://getphotocleaner.com/de/)
 - [Photo Cleaner en español](https://getphotocleaner.com/es/)
+- [Photo Cleaner em português](https://getphotocleaner.com/pt/)
+- [Photo Cleaner in italiano](https://getphotocleaner.com/it/)
+- [写真クリーナー（日本語）](https://getphotocleaner.com/ja/)
+- [사진 클리너 (한국어)](https://getphotocleaner.com/ko/)
+- [Чистка фото (Русский)](https://getphotocleaner.com/ru/)

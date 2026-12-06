@@ -15,7 +15,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 BASE = "https://getphotocleaner.com/"
-LANGS = ("fr", "de", "es")
+LANGS = ("fr", "de", "es", "pt", "it", "ja", "ko", "ru")
 START, END = "<!-- hreflang -->", "<!-- /hreflang -->"
 
 

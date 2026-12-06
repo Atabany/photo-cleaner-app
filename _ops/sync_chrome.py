@@ -102,7 +102,17 @@ def mark_current(html, rel):
     return re.sub(r'<a (?:class="[^"]*" )?href="([^"]+)"', fix, html)
 
 
-LANG_NAMES = (("en", "English"), ("fr", "Français"), ("de", "Deutsch"), ("es", "Español"))
+LANG_NAMES = (
+    ("en", "English"),
+    ("fr", "Français"),
+    ("de", "Deutsch"),
+    ("es", "Español"),
+    ("pt", "Português"),
+    ("it", "Italiano"),
+    ("ja", "日本語"),
+    ("ko", "한국어"),
+    ("ru", "Русский"),
+)
 
 
 def lang_links(rel, root):
