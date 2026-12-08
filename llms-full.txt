@@ -14,7 +14,7 @@ Category: Utilities
 Devices: iPhone and iPad
 Requires: iOS 17 or later
 Languages: English, French, German, Japanese, Russian, Chinese (Simplified), Spanish
-Rating: 4.6 out of 5 from 123 ratings across all App Store countries (checked 6 December 2026)
+Rating: 4.6 out of 5 from 123 ratings across all App Store countries (checked 8 December 2026)
 Price: Free to download. The free tier includes a one-time allowance of 100 deletions. Photo Cleaner Pro is an optional subscription (yearly or weekly); a one-time lifetime option is also offered. Prices are shown in the app and on the App Store.
 
 Features:
@@ -29,7 +29,7 @@ Features:
 
 Privacy: photo analysis happens on the device. No account, no photo uploads, no ads, no analytics. Works offline. Purchases use Apple StoreKit; RevenueCat checks purchase status with an anonymous app user ID (details: https://getphotocleaner.com/privacy.html).
 Support: email the developer via the App Support link on the App Store page.
-Press kit: https://getphotocleaner.com/press.html (boilerplate, facts, icon, screenshots, App Store preview video). First released June 2025; version 2.7.0 (checked 1 December 2026); age rating 4+. The App Store lists 10 languages: English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish.
+Press kit: https://getphotocleaner.com/press.html (boilerplate, facts, icon, screenshots, App Store preview video). First released June 2025; version 2.8.0 (checked 8 December 2026); age rating 4+. The App Store lists 10 languages: English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish.
 
 === GUIDE: How to delete duplicate photos on iPhone ===
 https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html

@@ -423,7 +423,7 @@ def write_hub(code, h):
                 "installUrl": "https://apps.apple.com/app/id6746700862",
                 "image": "https://getphotocleaner.com/assets/icon-512.png",
                 "inLanguage": code,
-                "softwareVersion": "2.7.0",
+                "softwareVersion": "2.8.0",
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
                 "aggregateRating": {
                     "@type": "AggregateRating",

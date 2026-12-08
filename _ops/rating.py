@@ -15,7 +15,7 @@ Where the rating appears (all rewritten by this script):
   - the home pages' MobileApplication JSON-LD aggregateRating;
   - llms.txt and llms-full.txt.
 Never round the count up, never type it by hand."""
-import json, re, ssl, sys, urllib.error, urllib.request
+import http.client, json, re, ssl, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
@@ -39,13 +39,14 @@ MONTHS = {
 
 def lookup(country, ctx):
     last = None
-    for _ in range(3):
+    for attempt in range(5):
         try:
             with urllib.request.urlopen(f'https://itunes.apple.com/lookup?id={APP_ID}&country={country}', context=ctx, timeout=30) as r:
                 res = json.load(r)['results']
             return res[0] if res else None
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+        except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError, json.JSONDecodeError) as e:
             last = e
+            time.sleep(0.4 * (attempt + 1))
     raise SystemExit(f'Lookup failed for storefront {country}: {last}; nothing written.')
 
 def refresh():
@@ -53,7 +54,7 @@ def refresh():
         ctx = ssl.create_default_context(cafile='/etc/ssl/cert.pem')
     except Exception:
         ctx = ssl.create_default_context()
-    with ThreadPoolExecutor(12) as pool:
+    with ThreadPoolExecutor(6) as pool:
         found = [x for x in pool.map(lambda c: lookup(c, ctx), STOREFRONTS) if x]
     if not found or any(x.get('bundleId') != BUNDLE for x in found):
         raise SystemExit('A storefront answered with another app (or none answered); nothing written.')
