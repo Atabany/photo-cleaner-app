@@ -1,6 +1,6 @@
 PHOTO CLEANER: FACT SHEET AND GUIDE SUMMARIES
 Source: https://getphotocleaner.com/
-Last updated: 2026-12-03
+Last updated: 2026-12-14
 
 === FACT SHEET ===
 
@@ -13,8 +13,8 @@ App Store: https://apps.apple.com/app/id6746700862 (App Store ID 6746700862)
 Category: Utilities
 Devices: iPhone and iPad
 Requires: iOS 17 or later
-Languages: English, French, German, Japanese, Russian, Chinese (Simplified), Spanish
-Rating: 4.6 out of 5 from 123 ratings across all App Store countries (checked 8 December 2026)
+Languages: English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish
+Rating: 4.6 out of 5 from 123 ratings across all App Store countries (checked 14 December 2026)
 Price: Free to download. The free tier includes a one-time allowance of 100 deletions. Photo Cleaner Pro is an optional subscription (yearly or weekly); a one-time lifetime option is also offered. Prices are shown in the app and on the App Store.
 
 Features:
@@ -23,13 +23,13 @@ Features:
 - Similars / Duplicates finder: groups exact copies and near-identical shots and marks the best one; you can keep the best only.
 - Blur Detection: on-device analysis flags likely out-of-focus shots.
 - Largest Files: sorts photos and videos by size, with big 4K videos first.
-- Categories: Screenshots, Videos, Live Photos, Bursts, WhatsApp/Messenger photos.
+- Categories & Albums: Screenshots, Videos, Live Photos, Bursts, WhatsApp/Messenger photos, and custom Albums (open a trip, event, or any album you created and swipe through its photos and videos one by one).
 - Memory Lane (photos grouped by month) and Today's Throwback.
 - Session recap showing photos cleaned and storage freed; stats and streaks.
 
 Privacy: photo analysis happens on the device. No account, no photo uploads, no ads, no analytics. Works offline. Purchases use Apple StoreKit; RevenueCat checks purchase status with an anonymous app user ID (details: https://getphotocleaner.com/privacy.html).
 Support: email the developer via the App Support link on the App Store page.
-Press kit: https://getphotocleaner.com/press.html (boilerplate, facts, icon, screenshots, App Store preview video). First released June 2025; version 2.8.0 (checked 8 December 2026); age rating 4+. The App Store lists 10 languages: English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish.
+Press kit: https://getphotocleaner.com/press.html (boilerplate, facts, icon, screenshots, App Store preview video). First released June 2025; version 2.9.0 (checked 14 December 2026); age rating 4+. The App Store lists 10 languages: English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish.
 
 === GUIDE: How to delete duplicate photos on iPhone ===
 https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html
@@ -192,3 +192,16 @@ Full localized sites live under /fr/, /de/ and /es/. Localized landing hubs with
 - [HEIC vs JPG Storage on iPhone](https://getphotocleaner.com/guides/heic-vs-jpg-iphone-storage.html): Real storage comparison across 1,000 to 50,000 photos (~40–50% space savings with High Efficiency).
 - [iPhone System Data Huge After Deleting Photos](https://getphotocleaner.com/guides/iphone-system-data-photos-storage.html): Why deleted photos temporarily shift into System Data and safe steps to reclaim space.
 - [Arabic Landing Hub (العربية)](https://getphotocleaner.com/ar/): Photo Cleaner overview in Arabic (RTL) for Gulf & MENA iPhone and iPad users.
+
+
+=== GUIDE: How to free up iPhone storage for an iOS update ===
+https://getphotocleaner.com/guides/free-space-for-ios-update.html
+Major iOS updates ask for 8-15 GB free (3-6 GB for point releases) to download and unpack. Fastest wins: (1) empty Photos > Utilities > Recently Deleted; (2) delete any stalled old iOS update under Settings > General > iPhone Storage; (3) delete unwanted 4K videos (Photo Cleaner's Largest Files sorts biggest-first; 100 free deletions one-time); (4) clear offline streaming and WhatsApp/Telegram caches; (5) Offload App on heavy unused apps. Or update via Mac/PC cable so the computer unpacks the update.
+
+=== GUIDE: How to back up iPhone photos before deleting them ===
+https://getphotocleaner.com/guides/back-up-iphone-photos-before-deleting.html
+iCloud Photos is two-way sync, not an independent backup: deleting on iPhone deletes from iCloud everywhere. Copy keepers first to a Mac (Image Capture), a USB-C external SSD (Share > Export Unmodified Original > Save to Files), or a Windows PC (Photos Import or File Explorer DCIM). Verify file counts and play back sample videos from the backup drive before emptying Recently Deleted.
+
+=== GUIDE: How to clean up iPad photos ===
+https://getphotocleaner.com/guides/clean-up-ipad-photos.html
+Check Settings > [your name] > iCloud > Photos first: if Sync this iPad is on, deletions apply to your iPhone too (use Optimize iPad Storage if you only want less local iPad usage). Built-in iPadOS Photos cleans Utilities > Duplicates, Media Types > Screenshots/Screen Recordings/Videos and Recently Deleted. Photo Cleaner: Swipe Cleanup runs natively on iPadOS 17+ with Similars, Blur Detection, Largest Files, custom Albums swipe (new in 2.9.0) and a Safe Trash Bin; Pro restores across iPhone and iPad on the same Apple Account.

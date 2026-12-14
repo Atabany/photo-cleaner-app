@@ -30,12 +30,12 @@ Status: `todo` | `done (date, path)`. Existing pages are listed as done.
 - todo — "Other" / System Data vs Photos in iPhone storage explained → guides/iphone-storage-photos-explained.html
 - todo — best free photo cleaner app for iPhone (no ads, on-device) → compare/free-photo-cleaner-iphone.html
 - done (2026-12-04, compare/cleanup-app-alternative.html) — Cleanup app alternative (is it legit, how it charges, how to cancel)
-- todo — how to clean up iPad photos → guides/clean-up-ipad-photos.html
-- todo — how to free up space before an iOS update → guides/free-space-for-ios-update.html
+- done (2026-12-14, guides/clean-up-ipad-photos.html) — how to clean up iPad photos
+- done (2026-12-14, guides/free-space-for-ios-update.html) — how to free up space before an iOS update
 - done (2026-12-03, guides/storage-full-after-deleting-photos-iphone.html) — iPhone storage still full after deleting photos (ported from swipeanddelete.app)
 - done (2026-12-03, guides/limited-photo-access-iphone.html) — Limited Photo Access on iPhone: what a cleanup app can see (ported from swipeanddelete.app)
 - done (2026-12-04, guides/free-up-icloud-storage-photos.html) — free up iCloud storage from photos (iCloud full, not the iPhone)
-- todo — back up iPhone photos to a computer or drive before a big cleanup (the guides keep saying "keep a separate copy"; none shows how) → guides/back-up-iphone-photos-before-deleting.html
+- done (2026-12-14, guides/back-up-iphone-photos-before-deleting.html) — back up iPhone photos to a computer or drive before a big cleanup
 - done (2026-12-04, guides/delete-photos-from-iphone-not-icloud.html) — delete photos from iPhone but not iCloud (and the reverse)
 - done (2026-12-04, tools/iphone-video-size-calculator.html) (tool page) — iPhone video size per minute, Apple's figures from Settings → Camera on iOS 27.2
 - done (2026-12-04, tools/how-many-photos-iphone-storage.html) (tool page) — how many photos a 64GB to 2TB iPhone holds

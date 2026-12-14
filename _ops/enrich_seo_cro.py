@@ -52,6 +52,118 @@ TOP_GUIDES_INLINE_CTA = {
         "Try Photo Cleaner: Swipe Cleanup",
         "100 deletions free, one time. Subscriptions or a one-time lifetime option. 100% on-device."
     ),
+    "compare/best-photo-cleaner-apps-iphone.html": (
+        "Try Photo Cleaner: Swipe Cleanup free",
+        "Swipe left to delete, right to keep — plus duplicates, blur detection, largest videos and a one-time lifetime option."
+    ),
+    "compare/photo-cleaner-apps-one-time-purchase.html": (
+        "Pay once, own Photo Cleaner Pro forever",
+        "100 free deletions to try first, plus a one-time lifetime purchase alongside weekly and yearly plans. Zero ads."
+    ),
+    "compare/clever-cleaner-alternative.html": (
+        "Try swipe cleanup with a Safe Trash Bin",
+        "Photo Cleaner adds swipe-by-month Memory Lane, custom Albums swipe, blur detection and iPad support. 100 free deletions."
+    ),
+    "compare/swipewipe-alternative.html": (
+        "Swipe cleanup plus automatic duplicates &amp; blur detection",
+        "Keep the month-by-month swipe habit and add Largest Files sorting plus a one-time lifetime option. 100 free deletions."
+    ),
+    "compare/slidebox-alternative.html": (
+        "Reclaim gigabytes fast with on-device cleanup",
+        "Swipe through duplicates, blurry shots, screenshots, custom albums and huge 4K videos safely. 100 free deletions."
+    ),
+    "compare/cleanmyphone-alternative.html": (
+        "Private on-device cleanup with a one-time lifetime option",
+        "No account, no photo uploads, no ads — with swipe review, blur detection and a Safe Trash Bin. 100 free deletions."
+    ),
+    "compare/remo-duplicate-photos-remover-alternative.html": (
+        "Clean duplicates, similar shots, blur and huge videos in one app",
+        "Go beyond exact copies with on-device Similars, Blur Detection and Largest Files. 100 free deletions."
+    ),
+    "compare/best-duplicate-photo-finder-iphone.html": (
+        "Find exact duplicates and near-identical shots on-device",
+        "Photo Cleaner marks the sharpest shot and queues the rest in a Safe Trash Bin for review. 100 free deletions."
+    ),
+    "compare/free-photo-cleaner-apps-iphone.html": (
+        "Start with 100 free deletions — no card or trial required",
+        "Test swipe cleanup, duplicates, blur detection and largest videos offline on your iPhone. Optional Lifetime Pro."
+    ),
+    "compare/best-photo-cleaner-apps-android.html": (
+        "Cleaning an iPhone or iPad too?",
+        "Photo Cleaner: Swipe Cleanup is live on the App Store with 100 free deletions, on-device analysis and a Safe Trash Bin."
+    ),
+    "guides/delete-screenshots-iphone.html": (
+        "Swipe through every screenshot in minutes",
+        "Photo Cleaner puts your Screenshots in a fast swipe deck with a Safe Trash Bin before deletion. 100 free deletions."
+    ),
+    "guides/mass-delete-photos-iphone.html": (
+        "Build a safe delete batch one swipe at a time",
+        "Swipe left to queue unwanted shots, review your Trash Bin, then confirm once in iOS. 100 free deletions."
+    ),
+    "guides/recently-deleted-photos-iphone.html": (
+        "Add a second safety net before Recently Deleted",
+        "Photo Cleaner holds every left swipe in its own Trash Bin until you review and confirm. 100 free deletions."
+    ),
+    "guides/delete-burst-photos-iphone.html": (
+        "Clear burst clutter and keep only the sharpest take",
+        "Review Bursts and near-identical shots side by side on-device with a Safe Trash Bin. 100 free deletions."
+    ),
+    "guides/live-photos-storage-iphone.html": (
+        "Swipe through Live Photos with motion preview",
+        "Photo Cleaner plays each Live Photo card so you keep real moments and drop accidental clips. 100 free deletions."
+    ),
+    "guides/storage-full-after-deleting-photos-iphone.html": (
+        "Find the biggest space hogs first",
+        "Largest Files ranks heavy 4K videos and huge files top-down so every deletion frees real gigabytes. 100 free deletions."
+    ),
+    "guides/limited-photo-access-iphone.html": (
+        "Works with Full Access or Limited Photo Access",
+        "Photo Cleaner runs 100% on-device with zero uploads — share your whole library or only chosen albums. 100 free deletions."
+    ),
+    "guides/organize-photos-iphone.html": (
+        "Clean any custom album before you organize",
+        "New in 2.9.0: open a trip or event album in Photo Cleaner and swipe away duds one by one. 100 free deletions."
+    ),
+    "guides/delete-photos-from-iphone-not-icloud.html": (
+        "Clear true clutter so both iPhone and iCloud shrink safely",
+        "Remove duplicates, screenshots and oversized videos on-device with a Safe Trash Bin. 100 free deletions."
+    ),
+    "guides/iphone-storage-full-icloud-photos.html": (
+        "Reclaim iPhone and iCloud space without losing favorites",
+        "Swipe away large videos, blurry shots and similar takes on-device before emptying Recently Deleted. 100 free deletions."
+    ),
+    "guides/are-iphone-cleaner-apps-safe.html": (
+        "100% on-device photo cleanup — test it in Airplane Mode",
+        "Photo Cleaner requires no account, uploads zero photos and reviews every deletion in a Safe Trash Bin. 100 free deletions."
+    ),
+    "guides/optimize-iphone-storage-explained.html": (
+        "Delete real clutter alongside Optimize iPhone Storage",
+        "Clear huge videos, duplicates and screenshots on-device so iCloud stays below its cap. 100 free deletions."
+    ),
+    "guides/delete-telegram-photos-iphone.html": (
+        "Clean saved Telegram &amp; WhatsApp images in one swipe lane",
+        "Photo Cleaner groups messaging-app albums so you drop memes and keep memories safely. 100 free deletions."
+    ),
+    "guides/heic-vs-jpg-iphone-storage.html": (
+        "Spot your heaviest photos and videos regardless of format",
+        "Largest Files surfaces oversized files and duplicates on-device so you free gigabytes fast. 100 free deletions."
+    ),
+    "guides/iphone-system-data-photos-storage.html": (
+        "Clear bulky videos and duplicates cleanly before rebooting",
+        "Review your heaviest media in Largest Files and confirm once in Photo Cleaner’s Safe Trash Bin. 100 free deletions."
+    ),
+    "guides/free-space-for-ios-update.html": (
+        "Free gigabytes for an iOS update in five minutes",
+        "Open Largest Files in Photo Cleaner to clear heavy 4K videos, duplicates and screenshots safely. 100 free deletions."
+    ),
+    "guides/back-up-iphone-photos-before-deleting.html": (
+        "Backed up? Now clear duplicates and blur fast",
+        "Swipe left to delete, right to keep, with a Safe Trash Bin before iOS removes anything. 100 free deletions."
+    ),
+    "guides/clean-up-ipad-photos.html": (
+        "Native swipe photo cleanup on iPad and iPhone",
+        "Photo Cleaner runs on iPadOS 17+ and iOS 17+ on-device with zero uploads and a Safe Trash Bin. 100 free deletions."
+    ),
 }
 
 TOOL_CTA_COPY = {
@@ -136,6 +248,15 @@ def add_to_jsonld(html, rel):
             "inLanguage": lang,
         })
         changed = True
+
+    # 3. Add SpeakableSpecification on Article nodes for AI/voice extraction
+    for item in graph:
+        if isinstance(item, dict) and item.get("@type") == "Article" and "speakable" not in item:
+            item["speakable"] = {
+                "@type": "SpeakableSpecification",
+                "cssSelector": ["h1", ".lead"],
+            }
+            changed = True
 
     if not changed:
         return html, False

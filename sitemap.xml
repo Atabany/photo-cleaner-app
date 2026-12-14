@@ -666,6 +666,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://getphotocleaner.com/guides/back-up-iphone-photos-before-deleting.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
@@ -674,6 +679,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/clean-up-camera-roll-fast.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/clean-up-camera-roll-fast.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/clean-up-camera-roll-fast.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/clean-up-ipad-photos.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://getphotocleaner.com/guides/delete-blurry-photos-iphone.html</loc>
@@ -749,6 +759,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://getphotocleaner.com/de/guides/find-large-videos-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://getphotocleaner.com/es/guides/find-large-videos-iphone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getphotocleaner.com/guides/find-large-videos-iphone.html"/>
+  </url>
+  <url>
+    <loc>https://getphotocleaner.com/guides/free-space-for-ios-update.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://getphotocleaner.com/guides/free-up-android-storage-photos.html</loc>
@@ -837,7 +852,7 @@
   </url>
   <url>
     <loc>https://getphotocleaner.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://getphotocleaner.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://getphotocleaner.com/fr/"/>

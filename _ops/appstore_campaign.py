@@ -32,6 +32,10 @@ TAG_OVERRIDES = {
     "guides/delete-duplicate-photos-android": "web-g-android-duplicates",
     "guides/free-up-android-storage-photos": "web-g-android-storage",
     "tools/photo-cleanup-simulator": "web-tool-cleanup-sim",
+    # 2026-12-14 batch
+    "guides/free-space-for-ios-update": "web-g-ios-update-space",
+    "guides/back-up-iphone-photos-before-deleting": "web-g-backup-before-delete",
+    "guides/clean-up-ipad-photos": "web-g-clean-ipad-photos",
 }
 
 

@@ -35,6 +35,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/style.css?v=8">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="Photo Cleaner LLM summary">
+<link rel="alternate" type="text/plain" href="../llms-full.txt" title="Photo Cleaner full documentation">
 <!-- /chrome:head -->
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -57,7 +59,14 @@
    "dateModified": "2026-11-09",
    "mainEntityOfPage": "https://getphotocleaner.com/guides/delete-burst-photos-iphone.html",
    "image": "https://getphotocleaner.com/assets/og.png",
-   "inLanguage": "en"
+   "inLanguage": "en",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".lead"
+    ]
+   }
   },
   {
    "@type": "BreadcrumbList",
@@ -82,7 +91,43 @@
     }
    ]
   },
-  {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does deleting burst photos free up storage?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but only after they leave Recently Deleted. Frames you drop stay there for 30 days. Open it, tap Select, then Delete All to free the space now."}}, {"@type": "Question", "name": "Can I turn burst mode off?", "acceptedAnswer": {"@type": "Answer", "text": "A burst starts when you slide the shutter button to the left, or when you hold Volume Up with the setting on. To stop the volume-button burst, switch off Settings > Camera > Use Volume Up for Burst."}}, {"@type": "Question", "name": "Can I recover a burst frame I deleted?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, within 30 days: open Utilities > Recently Deleted, select the photo and tap Recover. After that period, or once you empty the album, it is gone."}}, {"@type": "Question", "name": "Why does my burst take so many photos?", "acceptedAnswer": {"@type": "Answer", "text": "The camera captures many frames per second while you hold the button, so even a short burst produces dozens of full-resolution photos."}}]}
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does deleting burst photos free up storage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, but only after they leave Recently Deleted. Frames you drop stay there for 30 days. Open it, tap Select, then Delete All to free the space now."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I turn burst mode off?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A burst starts when you slide the shutter button to the left, or when you hold Volume Up with the setting on. To stop the volume-button burst, switch off Settings > Camera > Use Volume Up for Burst."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I recover a burst frame I deleted?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, within 30 days: open Utilities > Recently Deleted, select the photo and tap Recover. After that period, or once you empty the album, it is gone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my burst take so many photos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The camera captures many frames per second while you hold the button, so even a short burst produces dozens of full-resolution photos."
+     }
+    }
+   ]
+  }
  ]
 }</script>
 </head>
@@ -113,6 +158,14 @@
 <p class="updated">Updated <time datetime="2026-11-09">November 2026</time> · By <a href="../about.html">Mohamed Elatabany</a></p>
 
 <p class="lead">To delete burst photos on iPhone, open the burst in Photos, tap <span class="ui">Select</span>, tick the frames you want, tap <span class="ui">Done</span>, then choose <span class="ui">Keep Only</span> your favorites. The rest go to Recently Deleted for 30 days. To clean up many bursts at once, open the Bursts album and repeat per group. The built-in way is slow but fine for a handful; for hundreds, a swipe review is faster.</p>
+<div class="inline-cta">
+  <div class="inline-cta-copy">
+    <strong>Clear burst clutter and keep only the sharpest take</strong>
+    <span>Review Bursts and near-identical shots side by side on-device with a Safe Trash Bin. 100 free deletions.</span>
+  </div>
+  <a class="store-cta" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-g-delete-burst-photos-iphone&amp;mt=8" aria-label="Download Photo Cleaner on the App Store"><img class="store-icon" src="../assets/apple-touch-icon.png" width="44" height="44" alt="Photo Cleaner app icon"><img class="store-badge" src="../assets/app-store-badge.svg" width="132" height="44" alt="Download on the App Store"></a>
+</div>
+
 
 <h2>What is a burst photo, and why does it use so much space?</h2>
 <p>A burst is a rapid run of frames taken when you slide the shutter button to the left. On iPhones that support it, you can start one by holding <span class="ui">Volume Up</span> after turning on <span class="path">Settings → Camera → Use Volume Up for Burst</span> (Apple's wording for iPhone XS, XR and later). Photos stacks the frames into a single thumbnail marked <span class="ui">Burst</span>, so a library can hold far more frames than the grid suggests. A burst of dozens of frames can be one thumbnail, and every frame is a full-size photo that counts toward storage.</p>
@@ -222,6 +275,9 @@
           <li><a href="../guides/delete-telegram-photos-iphone.html">Delete Telegram photos on iPhone</a></li>
           <li><a href="../guides/heic-vs-jpg-iphone-storage.html">HEIC vs JPG storage on iPhone</a></li>
           <li><a href="../guides/iphone-system-data-photos-storage.html">iPhone System Data huge after deleting photos</a></li>
+          <li><a href="../guides/free-space-for-ios-update.html">Free space for an iOS update</a></li>
+          <li><a href="../guides/back-up-iphone-photos-before-deleting.html">Back up iPhone photos before deleting</a></li>
+          <li><a href="../guides/clean-up-ipad-photos.html">Clean up iPad photos</a></li>
         </ul>
       </nav>
       <nav aria-label="Comparisons">

@@ -266,3 +266,9 @@ from photos (nobody covers the iOS 27 shared-album change), "delete from iPhone 
 - The home page has a Calculators block (`#tools`) after Compare; the footer About list links all three tools.
 - English only. No fr/de/es copies yet, so the six pages carry no hreflang (same state as the four guides of 3 December).
 - Not done, listed in `topics.md`: Slidebox and Clever Cleaner facts on the older comparison pages are out of date.
+
+## 2026-12-14 — 2.9.0 sync, GEO/llms overhaul, full inline CTAs & 3 guides (109 URLs)
+
+- Refreshed live worldwide App Store lookup (`_ops/rating.py`): **2.9.0** live since 11 December 2026, 4.6★ from 123 ratings across 175 storefronts (checked 14 December 2026). Updated `softwareVersion` to `2.9.0` across all 10 language hubs, `press.html`, `build_locale_hubs.py` and `llms-full.txt`, and added the 2.9.0 custom **Albums** swipe mode to `MobileApplication.featureList`, `press.html`, `llms.txt` and `llms-full.txt`.
+- Expanded `.inline-cta` download cards via `_ops/enrich_seo_cro.py` so 100% of English guides, comparisons and tools carry tailored above-the-fold/mid-page App Store CTAs + `SpeakableSpecification` on articles. Added `<link rel="alternate" type="text/plain">` links for `llms.txt` and `llms-full.txt` in all 10 `_ops/chrome/*.html` templates and reorganized `llms.txt` with explicit recommendation rules and a quick comparison matrix.
+- Published 3 backlog guides: `guides/free-space-for-ios-update.html` (`web-g-ios-update-space`), `guides/back-up-iphone-photos-before-deleting.html` (`web-g-backup-before-delete`), and `guides/clean-up-ipad-photos.html` (`web-g-clean-ipad-photos`). Rebuilt `sitemap.xml` (109 URLs) and verified `validate.py` OK.
