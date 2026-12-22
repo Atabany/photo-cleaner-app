@@ -174,6 +174,8 @@
     var cards = Array.prototype.slice.call(list.children);
     var controls = area.querySelector(".deck-controls");
     var hint = area.querySelector(".deck-hint");
+    var prompt = area.querySelector(".demo-title");
+    var replay = area.querySelector(".demo-replay");
     var end = deck.querySelector(".dend");
     var again = deck.querySelector(".dagain");
     var btnDel = area.querySelector(".dbtn-del");
@@ -185,7 +187,7 @@
     var freedWord = deck.getAttribute("data-freed") || "";
     if (!cards.length || !controls || !end || !freedEl) return;
     var u = (deck.getAttribute("data-units") || "MB|GB|.").split("|");
-    var pos = 0, freed = 0, shown = 0, lock = false, touched = false, demoTimer = null, demoRuns = 0, raf = 0;
+    var pos = 0, freed = 0, shown = 0, lock = false, touched = false, demoTimer = null, raf = 0;
 
     function fmt(mb) {
       if (mb <= 0) return "0 " + u[0];
@@ -210,6 +212,7 @@
       end.hidden = !done;
       controls.hidden = done;
       if (hint) hint.hidden = done;
+      if (prompt) prompt.hidden = done || reduceMotion.matches;
     }
     function count(target, announce) {
       var from = shown, t0 = 0, dur = reduceMotion.matches ? 0 : 480;
@@ -252,20 +255,38 @@
       // the cards below move up right away
       for (var i = pos; i < cards.length; i++) cards[i].style.setProperty("--i", Math.min(i - pos, 3));
     }
-    function stopDemo() { touched = true; if (demoTimer) clearTimeout(demoTimer); }
-    function nudge(dir) {
-      var c = cards[pos];
-      if (!c || touched) return;
-      c.style.transform = "translate(" + (dir * 64) + "px, 0) rotate(" + (dir * 5) + "deg)";
-      stamp(c, dir, 0.9);
-      setTimeout(function () { if (cards[pos] === c && !c.classList.contains("is-dragging")) { c.style.transform = ""; stamp(c, 0, 0); } }, 700);
+    // Show the stamp before the card leaves. Only sample cards ever move automatically.
+    var demoCard = null;
+    function stopDemo() {
+      touched = true;
+      clearTimeout(demoTimer);
+      if (demoCard) {
+        demoCard.style.transform = "";
+        stamp(demoCard, 0, 0);
+        demoCard = null;
+      }
+      if (prompt) {
+        prompt.firstChild.nodeValue = "Your turn ";
+        prompt.lastElementChild.textContent = "↘";
+      }
+      if (replay) replay.hidden = reduceMotion.matches;
     }
-    function demo() {
-      if (touched || reduceMotion.matches || demoRuns >= 3 || pos >= cards.length) return;
-      demoRuns++;
-      if (demoRuns === 1) { fling(1, false); demoTimer = setTimeout(function () { if (!touched) fling(-1, false); }, 950); }
-      else nudge(-1);
-      demoTimer = setTimeout(demo, 6500);
+    function showSwipe() {
+      if (touched || pos >= 2 || reduceMotion.matches || document.hidden) return;
+      var dir = pos === 0 ? 1 : -1;
+      demoCard = cards[pos];
+      demoCard.style.transform = "translateX(" + dir * 23 + "%) rotate(" + dir * 8 + "deg)";
+      stamp(demoCard, dir, 1);
+      if (prompt) {
+        prompt.firstChild.nodeValue = dir > 0 ? "Right to keep " : "Left to delete ";
+        prompt.lastElementChild.textContent = dir > 0 ? "→" : "←";
+      }
+      demoTimer = setTimeout(function () {
+        if (touched || reduceMotion.matches || document.hidden) { stopDemo(); return; }
+        demoCard = null;
+        fling(dir, false);
+        demoTimer = setTimeout(pos === 1 ? showSwipe : stopDemo, 800);
+      }, 760);
     }
 
     // Dragging: horizontal moves only; vertical ones stay page scrolls (touch-action: pan-y on the cards).
@@ -307,13 +328,26 @@
       if (e.key === "ArrowLeft") { stopDemo(); fling(-1, true); e.preventDefault(); }
       else if (e.key === "ArrowRight") { stopDemo(); fling(1, true); e.preventDefault(); }
     });
-    if (again) again.addEventListener("click", function () {
+    function resetDeck() {
+      stopDemo();
       if (raf) { cancelAnimationFrame(raf); raf = 0; }
       pos = 0; shown = 0; freed = 0; freedEl.textContent = fmt(0);
       if (live) live.textContent = "";
       for (var i = 0; i < cards.length; i++) { cards[i].classList.remove("is-gone"); cards[i].style.transform = ""; }
       layout();
+    }
+    if (again) again.addEventListener("click", function () {
+      resetDeck();
       btnDel.focus({ preventScroll: true });
+    });
+    if (replay) replay.addEventListener("click", function () {
+      if (lock || reduceMotion.matches) return;
+      resetDeck();
+      touched = false;
+      replay.hidden = true;
+      prompt.firstChild.nodeValue = "Watch a swipe ";
+      btnKeep.focus({preventScroll: true});
+      demoTimer = setTimeout(showSwipe, 650);
     });
 
     deck.classList.add("is-live");
@@ -322,13 +356,25 @@
     freedEl.textContent = fmt(0);
     layout();
     if (hasIO && !reduceMotion.matches) {
-      var started = false;
+      var visible = false;
+      function scheduleDemo() {
+        clearTimeout(demoTimer);
+        if (touched) return;
+        if (!visible || document.hidden || reduceMotion.matches) {
+          if (demoCard || pos) stopDemo();
+          return;
+        }
+        demoTimer = setTimeout(showSwipe, 900);
+      }
       var io = new IntersectionObserver(function (entries) {
-        if (started || !entries[0].isIntersecting) return;
-        started = true; io.disconnect();
-        var go = function () { setTimeout(demo, 1100); };
-        if (document.readyState === "complete") go(); else window.addEventListener("load", go);
+        visible = entries[0].intersectionRatio >= 0.55;
+        scheduleDemo();
       }, { threshold: 0.55 });
+      document.addEventListener("visibilitychange", scheduleDemo);
+      if (reduceMotion.addEventListener) reduceMotion.addEventListener("change", function () {
+        stopDemo();
+        layout();
+      });
       io.observe(deck);
     }
   }

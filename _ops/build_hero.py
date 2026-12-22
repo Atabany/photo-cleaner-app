@@ -24,17 +24,17 @@ STRINGS = {
  'en': dict(
   root='', ct='web-home', dec='.', mb='MB', gb='GB',
   rating_tail='ratings on the App Store', sr_stars=' out of 5 stars',
-  kicker='Photo Cleaner: Swipe Cleanup', l1='Swipe left.', l2='Free up space.',
-  lead='Duplicates, blurry shots, screenshots and huge videos, one swipe each. Nothing is deleted until you check the Trash Bin.',
+  kicker='Photo Cleaner: Swipe Cleanup', l1='Keep the shot.', l2='Lose the clutter.',
+  lead='Free up iPhone storage one swipe at a time. Compare similar photos, find big videos and review every deletion.',
   cta_aria='Download Photo Cleaner on the App Store', icon_alt='Photo Cleaner app icon', badge_alt='Download on the App Store',
-  chips_label='At a glance', chips=['Free to download', '100% on-device', 'No account'],
-  deck_label='Try the swipe: a demo with sample photos', hint='Try it: drag the photo left to delete, right to keep.',
-  note='Demo with sample photos and sizes', del_='Delete', keep='Keep', freed='freed',
+  chips_label='At a glance', chips=['100 free deletions', 'No ads', 'No account'],
+  deck_label='Try the swipe: a demo with sample photos', hint='Swipe left to delete or right to keep.',
+  note='Sample photos and file sizes', del_='Delete', keep='Keep', freed='freed',
   kinds=dict(shot='Screenshot', photo='Photo', blur='Blurry', video='Video'),
   alts=dict(receipt='Sample screenshot: a shop receipt', cat='Sample photo: an orange cat', blurry='Sample blurry photo: a dog',
             lake='Sample photo: a mountain lake', video='Sample 4K video: a waterfall', meme='Sample screenshot: a meme',
             pancakes='Sample photo: pancakes with syrup', ticket='Sample screenshot: a boarding pass'),
-  end_h="That’s how fast it is.", end_p='Now do it with your own camera roll. Nothing is deleted until you check the Trash Bin.',
+  end_h="Your turn.", end_p='Try your own photos. You can always review the Trash Bin before you confirm.',
   again='Start over'),
  'fr': dict(
   root='../', ct='web-fr-home', badge='app-store-badge-fr.svg', badge_w=158, dec=',', mb='Mo', gb='Go',
@@ -129,9 +129,13 @@ def nbsp_fr(v):
 
 def hero(lang):
     s = STRINGS[lang] if lang != 'fr' else {k: nbsp_fr(v) for k, v in STRINGS[lang].items()}
-    cards = '\n'.join(card(i, n, k, mb, s) for i, (n, k, mb) in enumerate(CARDS))
+    # Show a sharp landscape when the guided example hands over.
+    order = [0, 1, 3, 2, 4, 5, 6, 7] if lang == 'en' else range(len(CARDS))
+    cards = '\n'.join(card(i, *CARDS[n], s) for i, n in enumerate(order))
     chips = ''.join(f'<li>{c}</li>' for c in s['chips'])
     units = f'{s["mb"]}|{s["gb"]}|{s["dec"]}'
+    prompt = '<p class="demo-title" hidden>Watch a swipe <span aria-hidden="true">↘</span></p>' if lang == 'en' else ''
+    replay = '<button class="demo-replay" type="button" hidden>Replay demo</button>' if lang == 'en' else ''
     return f'''<section class="hero" aria-labelledby="hero-h">
   <div class="hero-copy">
   <a class="rating-pill" href="#reviews"><span class="stars" aria-hidden="true">★<span class="stars-more">★★★★</span></span> <span><strong class="r-avg">4.6</strong><span class="sr-only">{s["sr_stars"]}</span> · <span class="r-count">123</span> {s["rating_tail"]}</span></a>
@@ -143,7 +147,7 @@ def hero(lang):
   <ul class="chips hero-chips" aria-label="{s["chips_label"]}">{chips}</ul>
   </div>
   <div class="deck-area">
-    <div class="deck" data-deck data-units="{units}" data-freed="{s["freed"]}" role="group" aria-label="{s["deck_label"]}">
+    {prompt}<div class="deck" data-deck data-units="{units}" data-freed="{s["freed"]}" role="group" aria-label="{s["deck_label"]}">
       <ul class="deck-cards">
 {cards}
       </ul>
@@ -162,7 +166,7 @@ def hero(lang):
       <button class="dbtn dbtn-keep" type="button" aria-label="{s["keep"]}">{HEART}</button>
     </div>
     <p class="deck-hint" hidden>{s["hint"]}</p>
-    <p class="deck-note">{s["note"]}</p>
+    <p class="deck-note">{s["note"]}</p>{replay}
   </div>
 </section>'''
 
@@ -172,9 +176,9 @@ def build(lang):
     t = p.read_text(encoding='utf-8')
     t, n = re.subn(r'<section class="hero".*?\n</section>', lambda m: hero(lang), t, count=1, flags=re.S)
     assert n == 1, f'{p}: hero not found'
-    # Reviews right after the hero.
+    # Preserve the English product tour before reviews.
     m = re.search(r'\n<section class="section" id="reviews".*?\n</section>\n', t, flags=re.S)
-    if m:
+    if m and lang != "en":
         block = m.group(0)
         t = t[:m.start()] + '\n' + t[m.end():]
         i = t.index('</section>', t.index('<section class="hero"')) + len('</section>')

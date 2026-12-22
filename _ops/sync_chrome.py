@@ -133,6 +133,8 @@ def render(block, rel):
     root = "../" * rel.count("/")
     out = block.replace("{root}", root).replace("{ct}", tag_for(ROOT / rel))
     out = mark_current(out, rel)
+    if rel == "index.html":
+        out = out.replace("assets/main.js?v=7", "assets/main.js?v=8")
     return out.replace("{langs}", lang_links(rel, root))
 
 

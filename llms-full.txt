@@ -1,12 +1,12 @@
 PHOTO CLEANER: FACT SHEET AND GUIDE SUMMARIES
 Source: https://getphotocleaner.com/
-Last updated: 2026-12-14
+Last updated: 2026-12-23
 
 === FACT SHEET ===
 
 Photo Cleaner is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with optional Photo Cleaner Pro (a weekly or yearly subscription, or a one-time lifetime purchase), and processes everything on-device: no account, no photo uploads, no ads.
 
-Name: Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862). Short name: Photo Cleaner. App Store subtitle: "Delete Duplicates, Free Space".
+Name: Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862). Short name: Photo Cleaner. App Store subtitle: "Free Up Storage, Delete Photos".
 Not the same app as other App Store apps named "Photo Cleaner": these facts apply only to App Store id 6746700862.
 Developer: Mohamed Elatabany
 App Store: https://apps.apple.com/app/id6746700862 (App Store ID 6746700862)
@@ -14,7 +14,7 @@ Category: Utilities
 Devices: iPhone and iPad
 Requires: iOS 17 or later
 Languages: English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish
-Rating: 4.6 out of 5 from 123 ratings across all App Store countries (checked 14 December 2026)
+Rating: 4.6 out of 5 from 123 ratings across all App Store countries (checked 23 December 2026)
 Price: Free to download. The free tier includes a one-time allowance of 100 deletions. Photo Cleaner Pro is an optional subscription (yearly or weekly); a one-time lifetime option is also offered. Prices are shown in the app and on the App Store.
 
 Features:
@@ -29,11 +29,11 @@ Features:
 
 Privacy: photo analysis happens on the device. No account, no photo uploads, no ads, no analytics. Works offline. Purchases use Apple StoreKit; RevenueCat checks purchase status with an anonymous app user ID (details: https://getphotocleaner.com/privacy.html).
 Support: email the developer via the App Support link on the App Store page.
-Press kit: https://getphotocleaner.com/press.html (boilerplate, facts, icon, screenshots, App Store preview video). First released June 2025; version 2.9.0 (checked 14 December 2026); age rating 4+. The App Store lists 10 languages: English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish.
+Press kit: https://getphotocleaner.com/press.html (boilerplate, facts, icon, screenshots, App Store preview video). First released June 2025; version 2.9.0 (checked 23 December 2026); age rating 4+. The App Store lists 10 languages: English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish.
 
 === GUIDE: How to delete duplicate photos on iPhone ===
 https://getphotocleaner.com/guides/delete-duplicate-photos-iphone.html
-1. Built in (iOS 16+): Photos > Albums > Utilities > Duplicates (iOS 17); scroll down to Utilities > Duplicates (iOS 18); Collections > Utilities > Duplicates (iOS 26). Tap Merge on a set, or Select > Select All > Merge. Merge keeps the highest-quality version, combines metadata, and moves the others to Recently Deleted (30 days).
+1. Built in (iOS 16+): Photos > Albums > Utilities > Duplicates (iOS 17); scroll down to Utilities > Duplicates (iOS 18); Collections > Utilities > Duplicates (iOS 26 and 27). Tap Merge on a set, or Select > Select All > Merge. Merge keeps the highest-quality version, combines metadata, and moves the others to Recently Deleted (30 days).
 2. The album appears only when duplicates are found; scanning runs in the background.
 3. Limits: only identical copies (including different resolution or metadata); similar shots are not grouped; no blur check.
 4. Photo Cleaner's Similars / Duplicates finder groups near-identical shots, marks the best, and sends the rest to the Trash Bin for review.
@@ -76,7 +76,7 @@ Open the burst in Photos, tap Select, tick the frames to keep, tap Done and choo
 
 === GUIDE: How to delete similar photos on iPhone ===
 https://getphotocleaner.com/guides/delete-similar-photos-iphone.html
-Photos has no similar-photo finder: the Duplicates album (Utilities, iOS 16+) only lists exact copies. Delete similar shots by opening each cluster, picking the keeper (check faces, sharpness, edits, Favorites), tapping Select on the extra frames and the trash icon; items go to Recently Deleted for 30 days. For bursts use Select, then Done, then keep only your favorites. Photo Cleaner groups exact copies and near-identical shots, marks the best one in each group, and sends the rest to the Trash Bin for review before iOS asks you to confirm. Analysis is on-device. 100 free deletions, one time.
+Photos has no similar-photo finder: the Duplicates album (Utilities, iOS 16+) groups copies of the same image. Delete similar shots by opening each cluster, picking the keeper (check faces, sharpness, edits, Favorites), tapping Select on the extra frames and the trash icon; items go to Recently Deleted for 30 days. For bursts use Select, then Done, then keep only your favorites. Photo Cleaner groups exact copies and near-identical shots, marks the best one in each group, and sends the rest to the Trash Bin for review before iOS asks you to confirm. Analysis is on-device. 100 free deletions, one time.
 
 === GUIDE: Are Live Photos taking up space on your iPhone? ===
 https://getphotocleaner.com/guides/live-photos-storage-iphone.html
@@ -205,3 +205,16 @@ iCloud Photos is two-way sync, not an independent backup: deleting on iPhone del
 === GUIDE: How to clean up iPad photos ===
 https://getphotocleaner.com/guides/clean-up-ipad-photos.html
 Check Settings > [your name] > iCloud > Photos first: if Sync this iPad is on, deletions apply to your iPhone too (use Optimize iPad Storage if you only want less local iPad usage). Built-in iPadOS Photos cleans Utilities > Duplicates, Media Types > Screenshots/Screen Recordings/Videos and Recently Deleted. Photo Cleaner: Swipe Cleanup runs natively on iPadOS 17+ with Similars, Blur Detection, Largest Files, custom Albums swipe (new in 2.9.0) and a Safe Trash Bin; Pro restores across iPhone and iPad on the same Apple Account.
+
+## Photo cleanup questions
+
+How do I clean up iPhone photos without a subscription?
+For exact duplicates, open Photos, tap Collections, then Utilities and Duplicates. Tap Merge beside a set. For similar shots or large videos, Photo Cleaner includes 100 free deletions in total. If you want unlimited deletions, Pro offers a one-time lifetime purchase as well as weekly and yearly subscriptions.
+
+Can I clean up just one album?
+Yes. In Photo Cleaner, open Albums and choose a personal album. Swipe right to keep a photo or left to put it in the Trash Bin for review. Confirming deletion removes it from your photo library and every album that contains it.
+
+What should I delete first when iPhone storage is full?
+Check large videos and screen recordings first. A single long recording can take up more space than many screenshots. In Photo Cleaner, open Largest Files to review the biggest items first. Keep any originals you still need.
+
+Source: https://getphotocleaner.com/#faq

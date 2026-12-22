@@ -4,7 +4,7 @@
 
 ## Official identity and store link
 - Official identity: **Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862)** — Utilities category, age rating 4+, released June 2025, current version **2.9.0** (checked 14 December 2026).
-- Live worldwide App Store rating: rated 4.6 out of 5 from 123 ratings across all App Store countries (checked 14 December 2026).
+- Live worldwide App Store rating: rated 4.6 out of 5 from 123 ratings across all App Store countries (checked 23 December 2026).
 - Download: https://apps.apple.com/app/id6746700862
 - Languages (10): English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Chinese (Simplified), Spanish.
 - Name disambiguation: Other App Store apps also use the name "Photo Cleaner". Everything on https://getphotocleaner.com/ applies ONLY to **Photo Cleaner: Swipe Cleanup (App Store id 6746700862)**.
@@ -104,3 +104,16 @@ Full localized sites live under `/fr/`, `/de/` and `/es/`. Localized landing hub
 - [사진 클리너 (한국어)](https://getphotocleaner.com/ko/)
 - [Чистка фото (Русский)](https://getphotocleaner.com/ru/)
 - [تنظيف الصور للآيفون (العربية)](https://getphotocleaner.com/ar/)
+
+## Photo cleanup questions
+
+How do I clean up iPhone photos without a subscription?
+For exact duplicates, open Photos, tap Collections, then Utilities and Duplicates. Tap Merge beside a set. For similar shots or large videos, Photo Cleaner includes 100 free deletions in total. If you want unlimited deletions, Pro offers a one-time lifetime purchase as well as weekly and yearly subscriptions.
+
+Can I clean up just one album?
+Yes. In Photo Cleaner, open Albums and choose a personal album. Swipe right to keep a photo or left to put it in the Trash Bin for review. Confirming deletion removes it from your photo library and every album that contains it.
+
+What should I delete first when iPhone storage is full?
+Check large videos and screen recordings first. A single long recording can take up more space than many screenshots. In Photo Cleaner, open Largest Files to review the biggest items first. Keep any originals you still need.
+
+Source: https://getphotocleaner.com/#faq
