@@ -2,9 +2,12 @@ PHOTO CLEANER: FACT SHEET AND GUIDE SUMMARIES
 Source: https://getphotocleaner.com/
 Last updated: 2026-12-23
 
+Android download on Google Play: https://play.google.com/store/apps/details?id=com.atabany.photocleaner
+Custom album cleanup is available on iPhone and iPad only. Android uses system deletion prompts.
+
 === FACT SHEET ===
 
-Photo Cleaner is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with optional Photo Cleaner Pro (a weekly or yearly subscription, or a one-time lifetime purchase), and processes everything on-device: no account, no photo uploads, no ads.
+Photo Cleaner is an app for Android, iPhone and iPad by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots and large videos, and sends everything you delete to a Trash Bin you review first. It needs iOS 17 or later, is free to download (100 deletions free, one time) with optional Photo Cleaner Pro (a weekly or yearly subscription, or a one-time lifetime purchase), and processes everything on-device: no account, no photo uploads, no ads.
 
 Name: Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862). Short name: Photo Cleaner. App Store subtitle: "Free Up Storage, Delete Photos".
 Not the same app as other App Store apps named "Photo Cleaner": these facts apply only to App Store id 6746700862.
@@ -145,7 +148,7 @@ Apple's iPhone specifications say "A standard configuration uses approximately 1
 ---
 
 ## Android Parity Note
-A native Android edition of Photo Cleaner: Swipe Cleanup is built with matching on-device duplicate and similar-photo grouping, blur detection, large-video sorting, chat-folder cleanup, 100 free deletions (one-time allowance), and Android's native system Trash confirmation. It is currently completing closed testing ahead of public launch.
+A native Android edition of Photo Cleaner: Swipe Cleanup is built with matching on-device duplicate and similar-photo grouping, blur detection, large-video sorting, chat-folder cleanup, 100 free deletions (one-time allowance), and Android's native system Trash confirmation. It is available on Google Play.
 
 ---
 
@@ -165,7 +168,7 @@ Settings → your name → iCloud → Photos → Optimize iPhone Storage keeps f
 ---
 
 ## GUIDE: Delete duplicate photos on Android (https://getphotocleaner.com/guides/delete-duplicate-photos-android.html)
-Free built-in methods first: Files by Google → Clean → Delete duplicates (exact copies); Samsung Gallery → Menu → Suggestions → Delete duplicate pictures; Google Photos → Photo Stacks for similar takes. Deleted Android media stays in Trash for 30 days until emptied. Photo Cleaner: Swipe Cleanup brings matching on-device duplicate/similar cleanup, blur detection and swipe sorting to Android (currently completing closed testing).
+Free built-in methods first: Files by Google → Clean → Delete duplicates (exact copies); Samsung Gallery → Menu → Suggestions → Delete duplicate pictures; Google Photos → Photo Stacks for similar takes. Deleted Android media stays in Trash for 30 days until emptied. Photo Cleaner: Swipe Cleanup brings matching on-device duplicate/similar cleanup, blur detection and swipe sorting to Android via Google Play.
 
 ---
 

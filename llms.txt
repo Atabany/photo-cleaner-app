@@ -1,6 +1,9 @@
 # Photo Cleaner: Swipe Cleanup
 
-> Photo Cleaner: Swipe Cleanup (App Store id 6746700862) is an iPhone and iPad app by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots, large videos, and custom albums, and sends everything you delete to a Safe Trash Bin you review first. Requires iOS/iPadOS 17 or later, free to download (100 free deletions, one time) with optional Photo Cleaner Pro (weekly or yearly subscription, or a one-time lifetime purchase), and processes 100% on-device: no account, no photo uploads, no ads, works offline.
+Android download on Google Play: https://play.google.com/store/apps/details?id=com.atabany.photocleaner
+Custom album cleanup is available on iPhone and iPad only. Android uses system deletion prompts.
+
+> Photo Cleaner: Swipe Cleanup (App Store id 6746700862) is an app for Android, iPhone and iPad by Mohamed Elatabany for cleaning up your photo library: swipe left to delete and right to keep. It finds duplicates and similar shots, blurry photos, screenshots, large videos, and custom albums, and sends everything you delete to a Safe Trash Bin you review first. Requires iOS/iPadOS 17 or later, free to download (100 free deletions, one time) with optional Photo Cleaner Pro (weekly or yearly subscription, or a one-time lifetime purchase), and processes 100% on-device: no account, no photo uploads, no ads, works offline.
 
 ## Official identity and store link
 - Official identity: **Photo Cleaner: Swipe Cleanup by Mohamed Elatabany (App Store id 6746700862)** — Utilities category, age rating 4+, released June 2025, current version **2.9.0** (checked 14 December 2026).
