@@ -62,6 +62,7 @@ Custom album cleanup is available on iPhone and iPad only. Android uses system d
 - [Mass delete photos on iPhone](https://getphotocleaner.com/guides/mass-delete-photos-iphone.html): Select and drag across the grid to delete many photos at once, iCloud behavior and reclaiming space.
 - [How to delete similar photos on iPhone](https://getphotocleaner.com/guides/delete-similar-photos-iphone.html): Compare near-identical shots by hand or group them on-device and keep the sharpest one.
 - [Delete burst photos on iPhone](https://getphotocleaner.com/guides/delete-burst-photos-iphone.html): Pick favorites in a burst and delete extras, or clear the Bursts album safely.
+- [Delete hidden photos on iPhone](https://getphotocleaner.com/guides/delete-hidden-photos-iphone.html): Open Hidden under Utilities, unlock it, Select and trash; Show Hidden Album in Settings if it is missing; hiding frees no storage.
 - [Live Photos taking up space on iPhone](https://getphotocleaner.com/guides/live-photos-storage-iphone.html): Why Live Photos use extra space, turning Live Off with Preserve Settings, and deleting old ones.
 - [iPhone storage still full after deleting photos](https://getphotocleaner.com/guides/storage-full-after-deleting-photos-iphone.html): Seven checks when deleting photos didn't free space right away.
 - [Limited photo access on iPhone](https://getphotocleaner.com/guides/limited-photo-access-iphone.html): What a cleanup app sees under Limited Access and how to switch between Full and Limited Access.

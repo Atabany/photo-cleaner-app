@@ -36,6 +36,8 @@ TAG_OVERRIDES = {
     "guides/free-space-for-ios-update": "web-g-ios-update-space",
     "guides/back-up-iphone-photos-before-deleting": "web-g-backup-before-delete",
     "guides/clean-up-ipad-photos": "web-g-clean-ipad-photos",
+    # 2026-12-28
+    "guides/delete-hidden-photos-iphone": "web-g-delete-hidden",
 }
 
 

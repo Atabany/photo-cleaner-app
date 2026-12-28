@@ -27,8 +27,8 @@ Status: `todo` | `done (date, path)`. Existing pages are listed as done.
 - done (2026-12-04, guides/delete-whatsapp-photos-iphone.html) — how to delete WhatsApp photos from iPhone and stop WhatsApp saving new ones
 - done (2026-12-03, guides/live-photos-storage-iphone.html) — Live Photos taking up space: turn off, convert or delete (ported from swipeanddelete.app)
 - done (2026-12-03, guides/organize-photos-iphone.html) — how to organize photos on iPhone (albums, folders, favorites; ported from swipeanddelete.app)
-- todo — "Other" / System Data vs Photos in iPhone storage explained → guides/iphone-storage-photos-explained.html
-- todo — best free photo cleaner app for iPhone (no ads, on-device) → compare/free-photo-cleaner-iphone.html
+- done (2026-12-28 check, guides/iphone-system-data-photos-storage.html) — System Data vs Photos in iPhone storage explained
+- done (checked 2026-12-28, compare/free-photo-cleaner-apps-iphone.html) — best free photo cleaner app for iPhone
 - done (2026-12-04, compare/cleanup-app-alternative.html) — Cleanup app alternative (is it legit, how it charges, how to cancel)
 - done (2026-12-14, guides/clean-up-ipad-photos.html) — how to clean up iPad photos
 - done (2026-12-14, guides/free-space-for-ios-update.html) — how to free up space before an iOS update
@@ -39,8 +39,12 @@ Status: `todo` | `done (date, path)`. Existing pages are listed as done.
 - done (2026-12-04, guides/delete-photos-from-iphone-not-icloud.html) — delete photos from iPhone but not iCloud (and the reverse)
 - done (2026-12-04, tools/iphone-video-size-calculator.html) (tool page) — iPhone video size per minute, Apple's figures from Settings → Camera on iOS 27.2
 - done (2026-12-04, tools/how-many-photos-iphone-storage.html) (tool page) — how many photos a 64GB to 2TB iPhone holds
-- todo — are iPhone cleaner apps safe / worth it / necessary (autocomplete 2026-12-04: "are iphone cleaner apps safe", "worth it", "necessary"; page one is vendors) → guides/are-iphone-cleaner-apps-safe.html
-- todo — Optimize iPhone Storage explained (autocomplete: "optimize iphone storage meaning", "or keep originals", "not working") → guides/optimize-iphone-storage-explained.html
-- todo — delete Telegram photos from the iPhone gallery (sibling of the WhatsApp guide; autocomplete: "how to delete telegram photos on iphone") → guides/delete-telegram-photos-iphone.html
+- done (checked 2026-12-28, guides/are-iphone-cleaner-apps-safe.html) — are iPhone cleaner apps safe / worth it / necessary (autocomplete 2026-12-04: "are iphone cleaner apps safe", "worth it", "necessary"; page one is vendors) → guides/are-iphone-cleaner-apps-safe.html
+- done (checked 2026-12-28, guides/optimize-iphone-storage-explained.html) — Optimize iPhone Storage explained (autocomplete: "optimize iphone storage meaning", "or keep originals", "not working") → guides/optimize-iphone-storage-explained.html
+- done (checked 2026-12-28, guides/delete-telegram-photos-iphone.html) — delete Telegram photos from the iPhone gallery (sibling of the WhatsApp guide; autocomplete: "how to delete telegram photos on iphone") → guides/delete-telegram-photos-iphone.html
 - todo (existing page) — add an "Is Swipewipe free?" FAQ to compare/swipewipe-alternative.html (autocomplete: "is swipewipe free / safe / legit")
 - todo (existing pages, quarterly re-check) — Slidebox is available again on the US App Store and lists a Lifetime purchase; Clever Cleaner now lists a weekly plan and a lifetime purchase (research 2026-12-04): update compare/slidebox-alternative.html, best-photo-cleaner-apps-iphone.html and photo-cleaner-apps-one-time-purchase.html after re-reading each listing
+- done (2026-12-28, guides/delete-hidden-photos-iphone.html) — delete hidden photos on iPhone, find the Hidden album, Show Hidden Album
+- todo — delete photos from Shared Albums / iCloud Shared Photo Library on iPhone (who can delete, what leaves for others) → guides/delete-shared-library-photos-iphone.html
+- todo — iPhone 'Recently Deleted' album missing or empty / not showing (Settings > Photos lock, iCloud sync) → guides/recently-deleted-missing-iphone.html
+- todo — how to delete photos from the Messages app / 'Shared with You' on iPhone → guides/delete-messages-photos-iphone.html
