@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Photo Cleaner for Android &amp; iPhone | Free Up Space</title>
-<meta name="description" content="Find similar photos, big videos and old screenshots on Android and iPhone. Review before deleting. Try 100 deletions free, with no ads or account.">
+<meta name="description" content="Free up space on iPhone and Android. Swipe through sample photos, find large videos and compare a screen recording before and after compression.">
 <link rel="canonical" href="https://getphotocleaner.com/">
 <!-- hreflang -->
 <link rel="alternate" hreflang="en" href="https://getphotocleaner.com/">
@@ -25,17 +25,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Photo Cleaner">
 <meta property="og:title" content="Photo Cleaner for Android &amp; iPhone | Free Up Space">
-<meta property="og:description" content="Find similar photos, big videos and old screenshots on Android and iPhone. Review before deleting. Try 100 deletions free, with no ads or account.">
+<meta property="og:description" content="Free up space on iPhone and Android. Swipe through sample photos, find large videos and compare a screen recording before and after compression.">
 <meta property="og:url" content="https://getphotocleaner.com/">
-<meta property="og:image" content="https://getphotocleaner.com/assets/og-2026-11.png">
+<meta property="og:image" content="https://getphotocleaner.com/assets/og-recording.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Photo Cleaner app icon and the headline Clean up your iPhone photos with a swipe, next to the app's swipe screen">
+<meta property="og:image:alt" content="Photo Cleaner reduced an eight-second test recording from 9.4 MB to 2.8 MB.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Photo Cleaner for Android &amp; iPhone | Free Up Space">
-<meta name="twitter:description" content="Find similar photos, big videos and old screenshots on Android and iPhone. Review before deleting. Try 100 deletions free, with no ads or account.">
-<meta name="twitter:image" content="https://getphotocleaner.com/assets/og-2026-11.png">
+<meta name="twitter:description" content="Free up space on iPhone and Android. Swipe through sample photos, find large videos and compare a screen recording before and after compression.">
+<meta name="twitter:image" content="https://getphotocleaner.com/assets/og-recording.png">
 <!-- chrome:head -->
 <meta name="theme-color" content="#0B1024">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -44,8 +44,10 @@
 <link rel="alternate" type="text/plain" href="llms.txt" title="Photo Cleaner LLM summary">
 <link rel="alternate" type="text/plain" href="llms-full.txt" title="Photo Cleaner full documentation">
 <!-- /chrome:head -->
-<link rel="stylesheet" href="assets/home.css?v=1">
-<link rel="preload" as="image" href="assets/deck/cat-600.webp" imagesrcset="assets/deck/cat-360.webp 360w, assets/deck/cat-600.webp 600w" imagesizes="(min-width: 900px) 340px, 74vw" fetchpriority="high">
+<link rel="stylesheet" href="assets/home.css?v=2">
+<link rel="stylesheet" href="assets/recording.css?v=1">
+<script src="assets/recording.js?v=1" defer></script>
+<link rel="preload" as="image" href="assets/recording/sky-Album.webp" fetchpriority="high">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -107,7 +109,7 @@
    ],
    "softwareVersion": "2.9.0",
    "datePublished": "2025-06",
-   "dateModified": "2026-12-14",
+   "dateModified": "2026-12-30",
    "featureList": [
     "Swipe left to delete, right to keep",
     "Trash Bin review before anything is deleted",
@@ -295,10 +297,53 @@
 <main id="main">
 <div class="wrap">
 
+<section class="cut" aria-labelledby="cut-head">
+  <div class="cut-copy">
+    <p class="cut-intro"><span aria-hidden="true"></span> Coming to iPhone <b>/</b> Video compression</p>
+    <h1 id="cut-head">Keep the video.<br><em>Cut the size.</em></h1>
+    <p class="cut-lead">We compressed a screen recording of a travel album. Drag across a balloon, a feather or a reflection to compare the details.</p>
+    <div class="cut-numbers" role="img" aria-label="Original 9.4 megabytes. Compressed 2.8 megabytes.">
+      <span>9.4<small> MB</small></span>
+      <svg width="74" height="46" viewBox="0 0 74 46" aria-hidden="true"><path d="M3 23h65M50 5l18 18-18 18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>2.8<small> MB</small></span>
+    </div>
+    <p class="cut-proof">Same 8 seconds. <strong>71% smaller in this test.</strong></p>
+    <div class="cut-links">
+      <a class="cut-primary" href="guides/compress-iphone-screen-recording.html#size-check">Check your video size <span aria-hidden="true">↗</span></a>
+      <a href="#swipe">Try photo cleanup <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+  <figure class="cut-demo" data-compare>
+    <div class="cut-stage">
+      <div class="cut-frame">
+        <img class="cut-before" src="assets/recording/sky-Album.webp" alt="Hot air balloons over a blue sky" width="800" height="960" fetchpriority="high">
+        <img class="cut-after" src="assets/recording/sky-Smaller.webp" alt="" width="800" height="960" fetchpriority="high">
+        <div class="cut-tags" aria-hidden="true"><span>Original</span><span>Compressed</span></div>
+        <div class="cut-divider" aria-hidden="true"><svg width="54" height="54" viewBox="0 0 54 54"><path d="m21 19-8 8 8 8m12-16 8 8-8 8" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <video class="cut-player" hidden muted playsinline controls preload="none" aria-label="Original eight-second silent recording of a scrolling photo album"></video>
+        <input type="range" min="0" max="100" value="50" step="1" aria-label="Compare the original and compressed frames" aria-describedby="cut-tip">
+      </div>
+    </div>
+    <div class="cut-strip" role="group" aria-label="Pick a frame from the recording">
+        <button type="button" data-frame="sky" aria-label="Hot air balloons over a blue sky" aria-pressed="true"><img src="assets/recording/sky-thumb.webp" alt="" width="128" height="154"></button>
+        <button type="button" data-frame="kayak" aria-label="Bow of a yellow kayak on the water" aria-pressed="false"><img src="assets/recording/kayak-thumb.webp" alt="" width="128" height="154"></button>
+        <button type="button" data-frame="bird" aria-label="A scarlet macaw" aria-pressed="false"><img src="assets/recording/bird-thumb.webp" alt="" width="128" height="154"></button>
+        <button type="button" data-frame="lake" aria-label="A mountain reflected in a lake" aria-pressed="false"><img src="assets/recording/lake-thumb.webp" alt="" width="128" height="154"></button>
+        <button type="button" data-frame="flowers" aria-label="Bright yellow sunflowers" aria-pressed="false"><img src="assets/recording/flowers-thumb.webp" alt="" width="128" height="154"></button>
+        <button type="button" data-frame="falls" aria-label="Waterfall among green cliffs" aria-pressed="false"><img src="assets/recording/falls-thumb.webp" alt="" width="128" height="154"></button>
+        <button type="button" data-frame="peak" aria-label="A snowy peak at sunrise" aria-pressed="false"><img src="assets/recording/peak-thumb.webp" alt="" width="128" height="154"></button>
+    </div>
+    <figcaption id="cut-tip"><button type="button" data-watch aria-pressed="false"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16"><path d="M1 1 13 8 1 15Z" fill="currentColor"/></svg><span>Play 8s</span></button><span data-hint>Drag the line or pick a frame.</span></figcaption>
+    <span class="sr-only" aria-live="polite" data-frame-status></span>
+  </figure>
+</section>
+
+<p class="cut-note">Cropped frames from a test in the iPhone simulator. Your results will vary. <a href="guides/compress-iphone-screen-recording.html#example">See how we tested it</a>.</p>
+<div id="swipe"></div>
 <section class="hero" aria-labelledby="hero-h">
   <div class="hero-copy">
   <a class="rating-pill" href="#reviews"><span class="stars" aria-hidden="true">★<span class="stars-more">★★★★</span></span> <span><strong class="r-avg">4.6</strong><span class="sr-only"> out of 5 stars</span> · <span class="r-count">123</span> ratings on the App Store</span></a>
-  <h1 id="hero-h"><span class="kicker">Photo Cleaner: Swipe Cleanup</span> <span class="h1-a">Keep the shot.</span> <span class="h1-b">Lose the clutter.</span></h1>
+  <h2 id="hero-h"><span class="kicker">Photo Cleaner: Swipe Cleanup</span> <span class="h1-a">Keep the shot.</span> <span class="h1-b">Lose the clutter.</span></h2>
   <p class="lead hero-lead">Free up space on Android and iPhone one swipe at a time. Compare similar photos, find big videos and review every deletion.</p>
   <div class="hero-cta">
     <span class="store-pair"><a class="store-cta" href="https://apps.apple.com/app/apple-store/id6746700862?pt=127826363&amp;ct=web-home&amp;mt=8" aria-label="Download Photo Cleaner on the App Store"><img class="store-icon" src="assets/app-icon-180.webp" width="56" height="56" alt="Photo Cleaner app icon"><img class="store-badge" src="assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a><a class="store-cta play-cta" href="https://play.google.com/store/apps/details?id=com.atabany.photocleaner&amp;referrer=utm_source%3Dgetphotocleaner.com%26utm_medium%3Dweb%26utm_campaign%3Dweb-home" aria-label="Get it on Google Play"><img class="store-badge play-badge" src="assets/google-play-badge-en.svg" width="189" height="56" alt="Get it on Google Play"></a></span>
@@ -491,6 +536,7 @@
 <a class="card guide-card" href="guides/clean-up-camera-roll-fast.html"><h3>Clean up your camera roll fast</h3><p>The swipe method: one decision per photo, ten minutes a day.</p></a>
 <a class="card guide-card" href="guides/delete-blurry-photos-iphone.html"><h3>Delete blurry photos on iPhone</h3><p>Photos has no blur filter. Find them by hand, or flag them on-device.</p></a>
 <a class="card guide-card" href="guides/delete-screenshots-iphone.html"><h3>Delete screenshots on iPhone</h3><p>Bulk-delete from the Screenshots album, then stop them piling up again.</p></a>
+<a class="card guide-card" href="guides/compress-iphone-screen-recording.html"><h3>Compress an iPhone screen recording</h3><p>Check a size limit, compare two real files and decide when trimming is enough.</p></a>
 <a class="card guide-card" href="guides/find-large-videos-iphone.html"><h3>Find large videos on iPhone</h3><p>Photos can't sort by size. How to find the biggest videos anyway.</p></a>
   </div>
   <details class="library"><summary>Browse all 28 guides</summary>
@@ -606,6 +652,7 @@
           <li><a href="guides/clean-up-camera-roll-fast.html">Clean up your camera roll fast</a></li>
           <li><a href="guides/delete-blurry-photos-iphone.html">Delete blurry photos on iPhone</a></li>
           <li><a href="guides/delete-screenshots-iphone.html">Delete screenshots on iPhone</a></li>
+          <li><a href="guides/compress-iphone-screen-recording.html">Make a screen recording smaller</a></li>
           <li><a href="guides/find-large-videos-iphone.html">Find large videos on iPhone</a></li>
           <li><a href="guides/iphone-storage-full-icloud-photos.html">iPhone storage full with iCloud Photos</a></li>
           <li><a href="guides/recently-deleted-photos-iphone.html">Empty or recover Recently Deleted</a></li>

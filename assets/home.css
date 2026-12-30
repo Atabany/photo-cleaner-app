@@ -1,9 +1,9 @@
 /* English product tour. Keep the demo usable without a pointer or motion. */
 .hero { isolation: isolate; padding-block: 2.3rem 3rem; overflow: clip; }
-.hero h1, .tour h2 { font-family: var(--font); font-weight: 750; letter-spacing: -.048em; word-spacing: .045em; line-height: 1; }
-.hero h1 { font-size: clamp(2rem, 11.45vw, 4.3rem); }
-.hero h1 .kicker { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.hero h1 .h1-b { font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #f5e9d9; }
+.hero #hero-h, .tour h2 { font-family: var(--font); font-weight: 750; letter-spacing: -.048em; word-spacing: .045em; line-height: 1; }
+.hero #hero-h { font-size: clamp(2rem, 11.45vw, 4.3rem); }
+.hero #hero-h .kicker { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.hero #hero-h .h1-b { font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #f5e9d9; }
 .hero .rating-pill { border: 0; background: none; padding: 0; font-weight: 500; }
 .hero .rating-pill .stars { color: #ffcb78; }
 .hero .hero-chips li { padding: 0; background: none; border: 0; font-weight: 500; }
@@ -62,7 +62,7 @@
 }
 @media (min-width:900px) {
   .hero { grid-template-columns: 1.04fr 1fr; gap: .5rem; padding-block: 3.2rem 4rem; }
-  .hero h1 { font-size: clamp(3.8rem, 6.4vw, 5.25rem); }
+  .hero #hero-h { font-size: clamp(3.8rem, 6.4vw, 5.25rem); }
   .hero-lead { max-width: 38ch; }
   .hero .store-badge { width: 186px; }
   .deck { --w: min(25vw, 308px); }
@@ -76,7 +76,7 @@
 .deck-area .stamp-keep { left: 12%; }
 .deck-area .stamp-del { right: 12%; }
 @media (max-width: 365px) {
-  .hero h1 .kicker { position: static; width: auto; height: auto; clip-path: none; }
+  .hero #hero-h .kicker { position: static; width: auto; height: auto; clip-path: none; }
 }
 
 .deck-area .stamp { background: #0b1024ed; }

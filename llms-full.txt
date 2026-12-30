@@ -1,6 +1,6 @@
 PHOTO CLEANER: FACT SHEET AND GUIDE SUMMARIES
 Source: https://getphotocleaner.com/
-Last updated: 2026-12-23
+Last updated: 2026-12-30
 
 Android download on Google Play: https://play.google.com/store/apps/details?id=com.atabany.photocleaner
 Custom album cleanup is available on iPhone and iPad only. Android uses system deletion prompts.
@@ -56,6 +56,11 @@ Photos has no blur filter. Manually: enlarge thumbnails, check low-light and mov
 === GUIDE: How to delete all screenshots on iPhone ===
 https://getphotocleaner.com/guides/delete-screenshots-iphone.html
 Photos > Media Types > Screenshots > Select, then tap the first screenshot and drag across rows to select many; tap the trash icon and confirm. Screen recordings are in Media Types > Screen Recordings. Check for tickets, receipts and codes first. After taking a screenshot, tap the preview and choose Done > Delete Screenshot (or Copy and Delete) to avoid saving it.
+
+=== GUIDE: How to compress an iPhone screen recording ===
+https://getphotocleaner.com/guides/compress-iphone-screen-recording.html
+Check the file size with Info in Photos. Trim either end in Photos and save a new clip, or export at a lower resolution using iMovie. Check the smallest text, speech and final frame. A local size checker calculates the reduction required for a chosen attachment limit. It uses the file size without uploading the video.
+Photo Cleaner 2.10 for iPhone is a preview. The Smaller files setting reduced a silent 8-second 900 × 1600 sample recording from 9,407,554 to 2,765,518 bytes in an iPhone simulator. This is a single example. Both samples are downloadable. Keeping both adds the size of the copy. Replacing synced originals affects other devices using iCloud Photos.
 
 === GUIDE: How to find large videos on iPhone ===
 https://getphotocleaner.com/guides/find-large-videos-iphone.html

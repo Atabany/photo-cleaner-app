@@ -1,0 +1,24 @@
+.article #size-check { margin: 2rem 0; padding: clamp(1rem,4.4vw,2.15rem); background:#f8f4e8; border-radius:24px; color:#11172c; scroll-margin-top: 8rem; }
+.article #size-check :is(h2,p,button,label,output) { color: inherit; }
+.article #size-check h2 { font-family:var(--font); margin:0 0 .7rem; line-height:1.08; letter-spacing:-.04em; }
+#size-check .meter-row { display:flex; align-items:center; gap:.5rem 1rem; flex-wrap:wrap; margin-block: 1.1rem; }
+#size-check .meter-row label { background:#11172c; color:white; border-radius:3rem; font-weight:680; padding:.75rem 1.2rem; display:inline-flex; position:relative; cursor:pointer; }
+#size-check .meter-row label:focus-within { outline:3px solid #1247b8; outline-offset:4px; }
+#size-check .meter-row input { opacity:0; cursor:pointer; width:100%; height:100%; position:absolute; inset:0; margin:0; }
+#size-check .meter-fields { display:grid; grid-template-columns:1fr 1fr; gap:1rem; font-weight:650; }
+#size-check .meter-fields input { color:#0b1024; background:white; border-radius:11px; border:1px solid #747886; font:700 clamp(1.2rem,4vw,1.6rem) var(--font); margin-top:.3rem; min-width:0; width:100%; padding:.65rem; }
+#size-check .meter-fields label { min-width:0; }
+#size-check :is(button,input):focus-visible { outline:3px solid #1247b8; outline-offset:3px; }
+#size-check output { font:800 clamp(1.75rem,7vw,3rem)/1.1 var(--font-display); letter-spacing:-.04em; display:block; margin-top:1.4rem; }
+#size-check [data-summary] { margin: .45rem 0; }
+#size-check .meter-track { background:#ffb8d9; height:15px; overflow:hidden; border-radius:20px; margin: 1.2rem 0; }
+#size-check .meter-track div { background:#174ebd; height:100%; }
+#size-check button { border:none; background:none; font:650 .96rem var(--font); color:#11172c; padding: .65rem 0; min-height:44px; text-decoration:underline; text-underline-offset:4px; cursor:pointer; }
+#size-check small {font-size:.94rem;line-height:1.5}
+.sample-download { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-block: 1.25rem; }
+.sample-download a { display:block; padding:1rem; background:var(--card-2); border-radius:18px; color:var(--text); text-decoration:none; }
+.sample-download img { width:100%; aspect-ratio:1.38; object-fit:cover; border-radius:9px; margin:0 auto .8rem; }
+.sample-download strong { display:block; font-size:clamp(1rem,3.6vw,1.4rem); text-decoration:underline; text-underline-offset:.2em; }
+.sample-download a:last-child strong { color:#ffdf86; }
+#example { scroll-margin-top:8rem; }
+@media(max-width:420px) { .sample-download {gap:.6rem} .sample-download a { padding:.64rem; font-size:.8rem; } #size-check .meter-fields { gap:.65rem; font-size:.94rem; } }

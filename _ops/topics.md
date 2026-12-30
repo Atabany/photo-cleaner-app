@@ -48,3 +48,7 @@ Status: `todo` | `done (date, path)`. Existing pages are listed as done.
 - todo — delete photos from Shared Albums / iCloud Shared Photo Library on iPhone (who can delete, what leaves for others) → guides/delete-shared-library-photos-iphone.html
 - todo — iPhone 'Recently Deleted' album missing or empty / not showing (Settings > Photos lock, iCloud sync) → guides/recently-deleted-missing-iphone.html
 - todo — how to delete photos from the Messages app / 'Shared with You' on iPhone → guides/delete-messages-photos-iphone.html
+
+- done (2026-12-30, guides/compress-iphone-screen-recording.html) — Compress a screen recording on iPhone, with a local size check and matched downloadable examples.
+- todo — Why is my compressed video bigger? Explain re-encoding, overhead on small files and how to spot an unnecessary copy.
+- todo — How to share a large iPhone video without reducing quality. Compare sending a file and sharing a temporary link, including who can see it and how to revoke access.

@@ -174,7 +174,7 @@ def hero(lang):
 def build(lang):
     p = SITE / ('index.html' if lang == 'en' else f'{lang}/index.html')
     t = p.read_text(encoding='utf-8')
-    t, n = re.subn(r'<section class="hero".*?\n</section>', lambda m: hero(lang), t, count=1, flags=re.S)
+    t, n = re.subn(r'<section class="hero".*?\n</section>', lambda m: hero(lang).replace("<h1 ", "<h2 ").replace("</h1>", "</h2>") if lang == "en" else hero(lang), t, count=1, flags=re.S)
     assert n == 1, f'{p}: hero not found'
     # Preserve the English product tour before reviews.
     m = re.search(r'\n<section class="section" id="reviews".*?\n</section>\n', t, flags=re.S)
@@ -183,9 +183,9 @@ def build(lang):
         t = t[:m.start()] + '\n' + t[m.end():]
         i = t.index('</section>', t.index('<section class="hero"')) + len('</section>')
         t = t[:i] + '\n' + block.rstrip('\n') + t[i:]
-    # The first deck card is the hero image now (phones and desktops).
+    # English preloads the comparison frame. Localized pages start with the swipe deck.
     r = STRINGS[lang]['root']
-    t = re.sub(r'<link rel="preload" as="image"[^>]*>',
+    t = re.sub(r'<link rel="preload" as="image"[^>]*>', '<link rel="preload" as="image" href="assets/recording/sky-Album.webp" fetchpriority="high">' if lang == 'en' else
                f'<link rel="preload" as="image" href="{r}assets/deck/cat-600.webp" imagesrcset="{r}assets/deck/cat-360.webp 360w, {r}assets/deck/cat-600.webp 600w" imagesizes="(min-width: 900px) 340px, 74vw" fetchpriority="high">', t, count=1)
     # Calm icons: the privacy icons were lavender.
     t = t.replace('stroke="#B094FF"', 'stroke="#FFFFFF"')
